@@ -462,7 +462,7 @@ def related_services(current):
 
 def doctors_rail(title='Meet our doctors', lead='An experienced and caring team of doctors who put your health and wellbeing first.', doctors=None):
     docs = doctors or S.DOCTORS
-    items = ''.join(f'''<li class="mate"><a class="mate__link" href="{d["href"]}">{img(d["img"])}<div><h3>{e(d["name"])}</h3><p>{e(d["interest"])}</p></div></a></li>''' for d in docs)
+    items = ''.join(f'''<li class="mate"><a class="mate__link" href="{d["href"]}">{img(d["img"])}<div><h3>{e(d["name"])}</h3><p>{e(d["interest"])}</p>{f'<p class="mate__days">{e(d["days"])}</p>' if d.get("days") else ''}</div></a></li>''' for d in docs)
     return f'''
 <section class="drail ps ps--mist" aria-labelledby="drail-title">
   <div class="wrap">

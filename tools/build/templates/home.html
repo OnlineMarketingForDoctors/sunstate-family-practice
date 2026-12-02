@@ -379,17 +379,8 @@
     </div>
 
     <ul class="team" data-rail="team" aria-label="Sunstate doctors">
-      <li class="mate"><a class="mate__link" href="/our-team/dr-randal-johnson/"><img src="/assets/img/doctors/randal-johnson.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Randal Johnson</h3><p>Skin cancer detection and removal</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-lisa-scupham/"><img src="/assets/img/doctors/lisa-scupham.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Lisa Scupham</h3><p>Skin cancer screening and management</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-eugenia-haller/"><img src="/assets/img/doctors/eugenia-haller.webp" alt="" width="800" height="800" loading="lazy"><div><h3>Dr Eugenia Haller</h3><p>Skin cancer medicine and excisions</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-chau-vu-2/"><img src="/assets/img/doctors/chau-vu.webp" alt="" width="400" height="400" loading="lazy"><div><h3>Dr Chau Vu</h3><p>Skin checks and excisions</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-tegan-stein/"><img src="/assets/img/doctors/tegan-stein.webp" alt="" width="400" height="400" loading="lazy"><div><h3>Dr Tegan Stein</h3><p>Paediatrics, adolescent health and antenatal care</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-ben-ierna/"><img src="/assets/img/doctors/ben-ierna.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Ben Ierna</h3><p>Skin checks and minor procedures</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-jenny-buteri/"><img src="/assets/img/doctors/jenny-buteri.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Jenny Buteri</h3><p>Women’s health and paediatrics. Currently on maternity leave</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-willard-jones/"><img src="/assets/img/doctors/james-willard-jones.webp" alt="" width="600" height="600" loading="lazy"><div><h3>Dr James Willard-Jones</h3><p>All aspects of general practice</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-harriet-ruffin/"><img src="/assets/img/doctors/harriet-ruffin.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Harriet Ruffin</h3><p>Women’s health, families and preventive health</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-makayla-hamilton/"><img src="/assets/img/doctors/makayla-hamilton.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Makayla Hamilton</h3><p>All aspects of general practice</p></div></a></li>
-      <li class="mate"><a class="mate__link" href="/our-team/dr-hannah-witenden/"><img src="/assets/img/doctors/hannah-witenden.webp" alt="" width="500" height="500" loading="lazy"><div><h3>Dr Hannah Witenden</h3><p>All aspects of general practice</p></div></a></li>
+      {% for d in site.DOCTORS[1:] %}<li class="mate"><a class="mate__link" href="/our-team/{{ d.slug }}/"><img src="/assets/img/doctors/{{ d.photo }}.webp" alt="" width="600" height="600" loading="lazy"><div><h3>{{ d.name }}</h3><p>{{ d.interest }}</p><p class="mate__days">{{ d.days }}</p></div></a></li>
+      {% endfor %}
       <li class="mate mate--more">
         <a href="/our-team/">
           <svg class="mate__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>

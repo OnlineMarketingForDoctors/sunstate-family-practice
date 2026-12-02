@@ -497,7 +497,7 @@ def build_doctor(d):
     thumb = thumb if os.path.exists(os.path.join(ROOT, thumb.lstrip('/'))) else None
     video_html = f'<div class="doc-video">{video_card(vids[0], f"Meet {d["name"]}", thumb)}</div>' if vids else ''
     others = [x for x in S.DOCTORS if x is not d]
-    note = f'<p class="doc-hero__note">{e(d["note"])}</p>' if d.get('note') else ''
+    note = f'<p class="doc-hero__note">{e(d["note"])}</p>' if d.get('note') and 'leave' not in d.get('days', '') else ''
     body = f'''
 <section class="doc-hero">
   <div class="wrap doc-hero__grid">
@@ -507,6 +507,10 @@ def build_doctor(d):
       {f'<p class="doc-hero__quals">{e(quals)}</p>' if quals else ''}
       {f'<p class="doc-hero__role">{e(d["role"])}</p>' if d.get('role') else ''}
       <p class="doc-hero__interest"><span>Interests</span>{e(d['interest'])}</p>
+      <dl class="doc-facts">
+        <div><dt>Consulting days</dt><dd>{e(d['days'])}</dd></div>
+        <div><dt>New patients</dt><dd>{e(d['new'])}</dd></div>
+      </dl>
       {note}
       {book_buttons(book_label=f'Book with Dr {first}')}
     </div>
@@ -542,7 +546,7 @@ def build_team():
     h2b = next(b for b in bs if b['t'] == 'h2')
     intro = next(b for b in bs if b['t'] == 'p')
     principal = S.DOCTORS[0]
-    cards = ''.join(f'''<li class="mate"><a class="mate__link" href="{d["href"]}">{img(d["img"], "")}<div><h3>{e(d["name"])}</h3>{f'<p class="mate__quals">{e(d["quals"])}</p>' if d["quals"] else ''}<p>{e(d["interest"])}</p>{f'<p class="mate__note">{e(d["note"])}</p>' if d.get("note") else ''}</div></a></li>''' for d in S.DOCTORS)
+    cards = ''.join(f'''<li class="mate"><a class="mate__link" href="{d["href"]}">{img(d["img"], "")}<div><h3>{e(d["name"])}</h3>{f'<p class="mate__quals">{e(d["quals"])}</p>' if d["quals"] else ''}<p>{e(d["interest"])}</p><p class="mate__days">{e(d["days"])}</p>{f'<p class="mate__note">{e(d["note"])}</p>' if d.get("note") and 'leave' not in d["days"] else ''}</div></a></li>''' for d in S.DOCTORS)
     body = f'''
 {page_hero('Doctors', prose([intro]), '/assets/img/team.webp', [('Doctors', None)], chip='A GP training practice since 2009')}
 <section class="ps team-page">
