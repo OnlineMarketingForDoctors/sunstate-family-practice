@@ -33,7 +33,7 @@ NAV = [
 DOCTORS = [
     {'slug': 'dr-andrew-ganter-2', 'name': 'Dr Andrew Ganter', 'photo': 'andrew-ganter', 'quals': 'MBBS, FRACGP', 'role': 'Principal Doctor',
      'interest': 'Skin cancer screening and treatment, children and adolescents',
-     'days': 'Monday, Tuesday and Wednesday (2026)', 'new': 'Skin checks and Total Body Mapping only'},
+     'days': 'Monday, Tuesday and Wednesday', 'new': 'Skin checks and Total Body Mapping only'},
     {'slug': 'dr-randal-johnson', 'name': 'Dr Randal Johnson', 'photo': 'randal-johnson', 'quals': 'BSc, MD, SCHP, FRACGP',
      'interest': 'Skin cancer screening and treatment, including flaps and grafts',
      'days': 'Monday, Tuesday, Thursday and Friday', 'new': 'Skin checks and Total Body Mapping only'},
