@@ -40,7 +40,20 @@ export default defineType({
       type: 'image',
       title: 'Image',
       options: {hotspot: true},
-      fields: [defineField({name: 'alt', type: 'string', title: 'Description for screen readers'})],
+      fields: [
+        defineField({name: 'alt', type: 'string', title: 'Description for screen readers'}),
+        defineField({name: 'link', type: 'string', title: 'Link (optional)', description: 'Makes the image clickable: a page on this site (e.g. /fees/), a full web address or a PDF'}),
+      ],
+    }),
+    defineArrayMember({
+      type: 'object',
+      name: 'button',
+      title: 'Button link',
+      fields: [
+        defineField({name: 'text', type: 'string', title: 'Button text', validation: (r) => r.required()}),
+        defineField({name: 'href', type: 'string', title: 'Link', description: 'A page on this site (e.g. /fees/) or a full web address', validation: (r) => r.required()}),
+      ],
+      preview: {select: {title: 'text', subtitle: 'href'}},
     }),
     defineArrayMember({
       type: 'object',
