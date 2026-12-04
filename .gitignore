@@ -1,6 +1,8 @@
 __pycache__/
 node_modules/
 studio/dist/
-public/
+out/
+.next/
 tools/sanity/seed.json
 studio/.sanity/
+public/studio/

@@ -1,11 +1,11 @@
 # Not part of the website: source files, client documents and drafts
-# tools/ is needed to build the site; public/ holds the only files that are served
+# out/ holds the only files that are served
 node_modules/
 *.docx
 *.pdf
 # public patient forms and leaflets linked from the site
-!assets/docs/
-!assets/docs/*.pdf
+!public/assets/docs/
+!public/assets/docs/*.pdf
 *.zip
 CLAUDE.md
 .claude/
