@@ -18,6 +18,8 @@ export default defineType({
     defineField({name: 'bio', type: 'richText', title: 'Biography'}),
     defineField({name: 'video', type: 'url', title: 'Introduction video (YouTube)'}),
     defineField({name: 'videoThumbnail', type: 'image', title: 'Video thumbnail', description: 'Optional; YouTube’s own still is used otherwise'}),
+    defineField({name: 'seoTitle', type: 'string', title: 'Search result title', description: 'The profile’s title in the browser tab and in search results'}),
+    defineField({name: 'seoDescription', type: 'text', rows: 3, title: 'Search result description'}),
   ],
   orderings: [{title: 'Team page order', name: 'order', by: [{field: 'order', direction: 'asc'}]}],
   preview: {select: {title: 'name', subtitle: 'interests', media: 'photo'}},

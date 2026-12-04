@@ -1,0 +1,496 @@
+{
+ "hero": {
+  "pill": "New Patients Welcome",
+  "title": "Welcome to Sunstate Family Practice & Skin Cancer Clinic, Victoria Point Doctors",
+  "text": "Our friendly doctors offer a traditional style of family care, with longer standard appointments and a proactive patient-centred approach that leads to far better health outcomes. Experience the difference.",
+  "videoLabel": "Watch Total Body Mapping at Sunstate",
+  "video": "https://www.youtube.com/watch?v=MJl57qPpsfQ"
+ },
+ "stages": {
+  "title": "A family doctor for every stage of life",
+  "lead": "Many of our families have three and four generations in our care. We see general practice as one continuing consultation, from pregnancy and newborns, through school and adolescence, to parenthood, healthy ageing and later life.",
+  "items": [
+   {
+    "title": "Pregnancy",
+    "text": "Antenatal care and Mater shared care, with support from your first appointment.",
+    "image": {
+     "src": "/assets/img/life-pregnancy.webp",
+     "alt": "A pregnant woman having her blood pressure checked by a GP",
+     "w": 1195,
+     "h": 1600
+    }
+   },
+   {
+    "title": "Babies and toddlers",
+    "text": "Immunisations and bulk billed developmental checks as your child grows.",
+    "image": {
+     "src": "/assets/img/life-baby.webp",
+     "alt": "A GP playing with a baby on her mother’s lap during a check-up",
+     "w": 1195,
+     "h": 1600
+    }
+   },
+   {
+    "title": "School years",
+    "text": "Coughs, cuts and sport injuries, with children 12 and under bulk billed on weekdays.",
+    "image": {
+     "src": "/assets/img/life-child.webp",
+     "alt": "A school girl high-fiving a nurse after having her knee dressed",
+     "w": 1195,
+     "h": 1600
+    }
+   },
+   {
+    "title": "Teens and young adults",
+    "text": "A confidential place to talk about health, mood and the changes of growing up.",
+    "image": {
+     "src": "/assets/img/life-teen.webp",
+     "alt": "A teenage boy talking with a GP",
+     "w": 1195,
+     "h": 1600
+    }
+   },
+   {
+    "title": "Midlife",
+    "text": "Health assessments, skin checks and catching changes in your 40s and 50s early.",
+    "image": {
+     "src": "/assets/img/life-midlife.webp",
+     "alt": "A man in his fifties reviewing health check results with his GP",
+     "w": 1195,
+     "h": 1600
+    }
+   },
+   {
+    "title": "Later life",
+    "text": "Care plans, medication reviews and support to stay independent for longer.",
+    "image": {
+     "src": "/assets/img/life-older.webp",
+     "alt": "An older couple holding hands across the desk from their family GP",
+     "w": 1195,
+     "h": 1600
+    }
+   }
+  ]
+ },
+ "tbm": {
+  "intro": "Introducing our new service",
+  "title": "Mole Mapping & Advanced Total Body Photography",
+  "lead": "Track your skin’s story with precision. If you have fair skin, a history of sunburns, or many moles, Total Body Mapping creates a consistent baseline so your GP can spot changes over time.",
+  "points": [
+   "Head-to-toe imaging with the FotoFinder ATBM master",
+   "New and changed spots flagged at every follow-up",
+   "Biopsies and excisions in our on-site procedure room"
+  ],
+  "images": [
+   {
+    "src": "/assets/img/video-body-imaging.webp",
+    "alt": "A patient standing in front of the FotoFinder ATBM master at Sunstate while his full-body images appear on screen",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "src": "/assets/img/dermoscopy-mole.webp",
+    "alt": "A dermoscopic close-up of a mole",
+    "w": 900,
+    "h": 900
+   },
+   {
+    "src": "/assets/img/video-mosaic-view.webp",
+    "alt": "The mosaic view showing every mole from a total body scan side by side",
+    "w": 1280,
+    "h": 720
+   }
+  ]
+ },
+ "services": {
+  "title": "Our services",
+  "lead": "Everyday medical issues for all ages, long-term care and skin cancer medicine under one roof.",
+  "items": [
+   {
+    "key": "skin",
+    "name": "Skin Checks",
+    "text": "Yearly skin checks are essential as Queensland has one of the highest skin cancer rates in the world.",
+    "href": "/skin-checks/",
+    "linkLabel": "About skin checks",
+    "image": {
+     "src": "/assets/img/woman-sun-hat.webp",
+     "alt": "A smiling woman in a sun hat on a Redlands beach",
+     "w": 1000,
+     "h": 1250
+    }
+   },
+   {
+    "key": "travel",
+    "name": "Travel Medicine",
+    "text": "Travel is exciting, but it’s important to protect yourself and your family from contracting disease and infection.",
+    "href": "/travel-medicine/",
+    "linkLabel": "About travel medicine",
+    "image": {
+     "src": "/assets/img/svc-travel.webp",
+     "alt": "A passport, vaccination booklet, hat and first aid kit laid out for a trip",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "ear",
+    "name": "Ear Micro Suction",
+    "text": "Microscopic ear suction is the safest way to remove a buildup of wax or other objects from your ear canal.",
+    "href": "/ear-micro-suction/",
+    "linkLabel": "About ear micro suction",
+    "image": {
+     "src": "/assets/img/svc-ear.webp",
+     "alt": "A GP using a microscope headset to clear a patient’s ear canal",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "prev",
+    "name": "Preventive Health",
+    "text": "Sunstate Family Practice staff adopt a proactive, collaborative, patient-centred approach to health care.",
+    "href": "/preventive-health/",
+    "linkLabel": "About preventive health",
+    "image": {
+     "src": "/assets/img/svc-preventive.webp",
+     "alt": "A woman walking her golden retriever along the Victoria Point foreshore",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "iron",
+    "name": "Iron Infusions",
+    "text": "We have doctors who are experienced in performing Iron Infusions at our practice. Make an appointment to learn more.",
+    "href": "/iron-infusions/",
+    "linkLabel": "About iron infusions",
+    "image": {
+     "src": "/assets/img/svc-iron.webp",
+     "alt": "A woman reading in a recliner during an iron infusion while a nurse checks the drip",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "chronic",
+    "name": "Chronic Disease Management",
+    "text": "Bulk billed Chronic Condition Management Plans and health assessments, coordinated by our nurses with your GP, allied health professionals and specialists.",
+    "href": "/chronic-disease-management/",
+    "linkLabel": "About chronic disease management",
+    "image": {
+     "src": "/assets/img/svc-chronic.webp",
+     "alt": "A practice nurse going through a care plan with an older man",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "imm",
+    "name": "Immunisations",
+    "text": "Childhood, adult and travel vaccines. Our immunisation clinics are bulk billed.",
+    "href": "/our-services/",
+    "linkLabel": "About immunisations",
+    "image": {
+     "src": "/assets/img/svc-immunisation.webp",
+     "alt": "A young boy on his dad’s lap getting a sticker after his vaccination",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "kids",
+    "name": "Children’s health",
+    "text": "Bulk billed developmental checks when immunisations are due, and GPs with a special interest in paediatrics.",
+    "href": "/our-services/",
+    "linkLabel": "About children’s health",
+    "image": {
+     "src": "/assets/img/svc-children.webp",
+     "alt": "A GP listening to a giggling toddler’s chest with a stethoscope",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "women",
+    "name": "Women’s health",
+    "text": "Contraception, pregnancy, menopause and preventive care with our female GPs.",
+    "href": "/our-services/",
+    "linkLabel": "About women’s health",
+    "image": {
+     "src": "/assets/img/svc-womens.webp",
+     "alt": "A woman in her fifties talking with a female GP",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "mind",
+    "name": "Mental health",
+    "text": "Mental health treatment and care plans, with Medicare rebateable referrals to psychologists and mental health services.",
+    "href": "/our-services/",
+    "linkLabel": "About mental health care",
+    "image": {
+     "src": "/assets/img/svc-mental.webp",
+     "alt": "A young man in conversation with a GP who is listening closely",
+     "w": 1289,
+     "h": 1600
+    }
+   },
+   {
+    "key": "proc",
+    "name": "Minor procedures",
+    "text": "Biopsies and excisions to diagnose and treat skin cancer, plus suturing and dressings for injuries.",
+    "href": "/our-services/",
+    "linkLabel": "About procedures",
+    "image": {
+     "src": "/assets/img/video-dermatoscope.webp",
+     "alt": "A Sunstate GP examining a patient’s shoulder with a dermatoscope",
+     "w": 1280,
+     "h": 720
+    }
+   }
+  ]
+ },
+ "about": {
+  "title": "About Sunstate Family Practice",
+  "body": [
+   "At Sunstate Family Practice, we offer a traditional style of family care, with longer standard appointments and a proactive patient-centred approach that leads to far better health outcomes. Working from our well-equipped Victoria Point surgery, our highly trained doctors share our passion for long term preventative health care. Learn more about our <a href=\"/faqs/#bulkbill\">billing policy</a>.",
+   "Dr Andrew and Helen Ganter opened the practice in 2009. In November 2024 we moved into a renovated building with more consulting rooms and treatment areas."
+  ],
+  "images": [
+   {
+    "src": "/assets/img/reception.webp",
+    "alt": "A bright, renovated family practice reception with a timber desk and plants",
+    "w": 1600,
+    "h": 893
+   },
+   {
+    "src": "/assets/img/visit-nurse.webp",
+    "alt": "A practice nurse taking a patient’s blood pressure",
+    "w": 1600,
+    "h": 1195
+   }
+  ],
+  "minutesTitle": "Long Standard Appointments",
+  "minutesText": [
+   "We allow 15 minutes for standard appointments. Make an appointment by calling <a href=\"tel:+61732077744\">(07) 3207 7744</a> or <a href=\"https://www.hotdoc.com.au/medical-centres/victoria-point-QLD-4165/sunstate-family-practice/doctors\">Book Online</a>."
+  ]
+ },
+ "local": {
+  "title": "Your Redlands family practice",
+  "intro": [
+   "We provide medical services to <a href=\"https://en.wikipedia.org/wiki/Victoria_Point,_Queensland\">Victoria Point</a>, and <a href=\"https://en.wikipedia.org/wiki/Redland_City\">surrounding communities</a>, including:"
+  ],
+  "background": {
+   "src": "/assets/img/coochiemudlo-aerial.webp",
+   "alt": ""
+  },
+  "image": {
+   "src": "/assets/img/jetty-victoria-point.webp",
+   "alt": "Sunrise over the Victoria Point jetty and Moreton Bay",
+   "w": 1400,
+   "h": 781
+  },
+  "captionTitle": "From the mainland to the bay islands",
+  "captionText": "Patients also join us from Mount Cotton, Ormiston, Birkdale, Cornubia, Carbrook, and Coochiemudlo, Macleay, Karragarra, Lamb and Russell Islands."
+ },
+ "visit": {
+  "title": "Your first visit, step by step",
+  "lead": "New to Sunstate? Here is what to expect, from booking to your follow-up.",
+  "steps": [
+   {
+    "title": "Book online or call",
+    "text": "Book with HotDoc at any time, or call our reception team on (07) 3207 7744.",
+    "image": {
+     "src": "/assets/img/reception.webp",
+     "alt": "The practice reception",
+     "w": 1600,
+     "h": 893
+    }
+   },
+   {
+    "title": "Fill in your new patient forms",
+    "text": "HotDoc sends you any forms you need before your visit. If you prefer, you can complete them in person when you arrive.",
+    "image": {
+     "src": "/assets/img/hands.webp",
+     "alt": "A doctor holding an older patient’s hands",
+     "w": 1600,
+     "h": 1195
+    }
+   },
+   {
+    "title": "Meet our nurse",
+    "text": "Most new patients see a nurse first. They check your forms, record your baseline observations and allergies, and tell you about all our services.",
+    "image": {
+     "src": "/assets/img/visit-nurse.webp",
+     "alt": "A nurse taking a new patient’s blood pressure",
+     "w": 1600,
+     "h": 1195
+    }
+   },
+   {
+    "title": "See your doctor",
+    "text": "Your GP has time to listen, examine and explain. You decide together on any tests, treatment or follow-up appointments.",
+    "image": {
+     "src": "/assets/img/patient-consult.webp",
+     "alt": "A patient chatting with her doctor",
+     "w": 1000,
+     "h": 1339
+    }
+   },
+   {
+    "title": "Book ahead and claim on the spot",
+    "text": "Reception helps you book your next appointment and processes your Medicare claim on the spot, so if you pay by debit card your rebate is paid back the same day.",
+    "image": {
+     "src": "/assets/img/visit-frontdesk.webp",
+     "alt": "A receptionist booking a patient’s next appointment",
+     "w": 1600,
+     "h": 1195
+    }
+   }
+  ]
+ },
+ "values": {
+  "title": "Caring professionally, since 2009",
+  "panels": [
+   {
+    "title": "Our Mission",
+    "text": "Our mission is to provide the highest standard of patient care whilst incorporating a holistic approach toward diagnosis and management of illness. We are committed to promoting health, wellbeing and disease prevention to all patients. We do not discriminate in the provision of excellent care, and we aim to treat all patients with dignity and respect.",
+    "image": {
+     "src": "/assets/img/hands.webp",
+     "alt": ""
+    }
+   },
+   {
+    "title": "Our Vision",
+    "text": "Our vision is to provide comprehensive and continuing, safe, high-quality, patient-centred health care, in a respectful, ethical and caring environment to Victoria Point and surrounding areas. We have longer standard appointments to enable us to provide the best possible care to our patients.",
+    "image": {
+     "src": "/assets/img/family-generations.webp",
+     "alt": ""
+    }
+   },
+   {
+    "title": "Our Values",
+    "text": "Our values centre around building and maintaining a patient focused culture and reputation as an “Employer of Choice” nurturing a team of highly motivated health care professionals focused on delivering exceptional patient service in all areas, working in a collaborative and supportive environment which is continually evolving. We are focused on improving patient outcomes by applying Collaborative methodology (PDSA model) to target gaps in care.",
+    "image": {
+     "src": "/assets/img/team.webp",
+     "alt": ""
+    }
+   }
+  ]
+ },
+ "doctors": {
+  "title": "Our Doctors",
+  "lead": "Our friendly and professional team of doctors are here to help the Victoria Point community.",
+  "principalRole": "MBBS, FRACGP. Principal Doctor",
+  "principalText": "After graduating from the University of Queensland in 1993, Dr Ganter ran his own practice in his home town of Gladstone for 10 years before establishing Sunstate in 2009. He has a special interest in children’s health and skin cancer, and has mentored the next generation of GPs as a registrar supervisor for 25 years. Many of the doctors he trained have returned to work at Sunstate.",
+  "teamImage": {
+   "src": "/assets/img/team.webp",
+   "alt": "A group of GPs and nurses talking together in a staff room",
+   "w": 1600,
+   "h": 893
+  },
+  "training": "Sunstate is a GP training practice. Supporting young doctors in the art of general practice has been part of who we are since day one."
+ },
+ "fees": {
+  "title": "Fees, explained before you book",
+  "intro": "We are a private billing family practice with longer standard appointments, and bulk billing for the patients and services below.",
+  "bulkBilled": [
+   "Children 12 years and under, for standard GP consultations between 8am and 5pm Monday–Friday",
+   "Health assessments",
+   "Chronic Condition Management Plans",
+   "DVA Gold Card holders",
+   "Home medication reviews",
+   "Childhood and adult immunisations"
+  ],
+  "note": "Medicare rebates are processed on the spot. Fees are a guide only.",
+  "image": {
+   "src": "/assets/img/svc-children.webp",
+   "alt": "A GP listening to a toddler’s chest while she sits on her mother’s lap",
+   "w": 1289,
+   "h": 1600
+  }
+ },
+ "news": {
+  "title": "Clinic News",
+  "photos": {
+   "what-happens-when-your-gp-finds-a-suspicious-spot": "/assets/img/dermatoscope-arm.webp",
+   "skin-checks-and-total-body-mapping-do-you-need-both": "/assets/img/video-body-imaging.webp",
+   "common-health-changes-many-people-notice-in-their-40s": "/assets/img/news-40s.webp",
+   "cancer-awareness-and-early-detection-whats-changed-and-what-to-watch": "/assets/img/news-cancer.webp",
+   "why-vaccines-still-matter-for-you-and-your-family": "/assets/img/svc-immunisation.webp",
+   "chronic-disease-management-how-your-gp-helps-you-stay-independent": "/assets/img/news-chronic.webp"
+  }
+ },
+ "faq": {
+  "title": "Frequently Asked Questions",
+  "items": [
+   {
+    "anchor": "bulkbill",
+    "question": "Do you bulk bill?",
+    "answer": [
+     "Sunstate Family Practice is a private billing practice. Children 12 years and under are bulk billed for standard GP consultations between 8am and 5pm Monday to Friday, excluding telehealth. DVA Gold Card holders are bulk billed, as are health assessments, Chronic Condition Management Plans, home medication reviews and immunisations. <a href=\"/fees/\">See our fees</a>."
+    ]
+   },
+   {
+    "anchor": "femaledoctors",
+    "question": "Do you have female doctors?",
+    "answer": [
+     "Yes. Many of our GPs are women, including doctors with interests in women’s health, antenatal care and children’s health. You can choose your doctor when you book online."
+    ]
+   },
+   {
+    "question": "Are you taking new patients?",
+    "answer": [
+     "Yes, new patients are welcome. Book online with HotDoc or call us on (07) 3207 7744. HotDoc will send you any forms to complete before your first visit."
+    ]
+   },
+   {
+    "question": "How long is a standard appointment?",
+    "answer": [
+     "We allow 15 minutes for standard appointments. If you have several things to discuss, book a longer appointment so your doctor can give each one the time it needs."
+    ]
+   },
+   {
+    "question": "Do I need a referral for a skin check?",
+    "answer": [
+     "No. You don’t need a referral to see a GP for a skin check. Book online and choose a skin check or Total Body Mapping appointment, or call reception."
+    ]
+   },
+   {
+    "question": "Can I get my Medicare rebate on the day?",
+    "answer": [
+     "Yes. If you pay with a debit card at your appointment, reception can process your Medicare claim on the spot, so your rebate is paid back the same day."
+    ]
+   },
+   {
+    "question": "Who do I call after hours?",
+    "answer": [
+     "For after-hours care, call 134 100. In an emergency, call 000."
+    ]
+   }
+  ],
+  "images": [
+   {
+    "src": "/assets/img/life-older.webp",
+    "alt": ""
+   },
+   {
+    "src": "/assets/img/svc-immunisation.webp",
+    "alt": ""
+   }
+  ]
+ },
+ "final": {
+  "title": "Sunstate Family Practice & Skin Cancer Clinic",
+  "image": {
+   "src": "/assets/img/family-beach.webp",
+   "alt": ""
+  }
+ },
+ "contact": {
+  "title": "Have a question? Send us a message",
+  "intro": "Not ready to book, or just want to ask something first? Our reception team will get back to you during opening hours.",
+  "note": "This form is for general enquiries only. Please don’t include detailed medical information. For medical advice, book an appointment. In an emergency, call 000."
+ }
+}

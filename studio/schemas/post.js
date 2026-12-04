@@ -22,6 +22,7 @@ export default defineType({
       ]},
     }),
     defineField({name: 'image', type: 'image', title: 'Featured image', options: {hotspot: true}}),
+    defineField({name: 'homeImage', type: 'photo', title: 'Homepage photo', description: 'Optional; used when the article is among the six newest on the homepage. The featured image is used otherwise'}),
     defineField({name: 'excerpt', type: 'text', rows: 3, title: 'Summary', description: 'Optional; shown on the news page. The start of the article is used otherwise'}),
     defineField({name: 'body', type: 'richText', title: 'Article', validation: (r) => r.required()}),
     defineField({name: 'seoTitle', type: 'string', title: 'Search result title', description: 'Optional; the title is used otherwise'}),
