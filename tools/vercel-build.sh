@@ -5,8 +5,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-python3 -m pip install --quiet --disable-pip-version-check jinja2
-python3 tools/build/build.py
+# Vercel's Python is externally managed, so install the build's one dependency into a throwaway venv
+python3 -m venv /tmp/build-venv
+/tmp/build-venv/bin/pip install --quiet --disable-pip-version-check jinja2
+/tmp/build-venv/bin/python tools/build/build.py
 
 (cd studio && npm ci --no-audit --no-fund --loglevel=error && npx sanity build dist --yes)
 
