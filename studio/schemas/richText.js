@@ -1,6 +1,6 @@
 import {defineArrayMember, defineField, defineType} from 'sanity'
 
-// Body text used by doctors' bios, FAQ answers and news articles
+// Body text used by doctors' bios, FAQ answers, news articles and pages
 export default defineType({
   name: 'richText',
   title: 'Text',
@@ -43,6 +43,9 @@ export default defineType({
       fields: [
         defineField({name: 'alt', type: 'string', title: 'Description for screen readers'}),
         defineField({name: 'link', type: 'string', title: 'Link (optional)', description: 'Makes the image clickable: a page on this site (e.g. /fees/), a full web address or a PDF'}),
+        // set by the import: the site keeps serving its own copy of the photo until it is replaced here
+        defineField({name: 'localSrc', type: 'string', hidden: true, readOnly: true}),
+        defineField({name: 'localRef', type: 'string', hidden: true, readOnly: true}),
       ],
     }),
     defineArrayMember({
@@ -54,6 +57,29 @@ export default defineType({
         defineField({name: 'href', type: 'string', title: 'Link', description: 'A page on this site (e.g. /fees/) or a full web address', validation: (r) => r.required()}),
       ],
       preview: {select: {title: 'text', subtitle: 'href'}},
+    }),
+    defineArrayMember({
+      type: 'object',
+      name: 'faqItem',
+      title: 'Question and answer',
+      fields: [
+        defineField({name: 'question', type: 'string', title: 'Question', validation: (r) => r.required()}),
+        defineField({
+          name: 'answer',
+          type: 'array',
+          title: 'Answer',
+          of: [defineArrayMember({
+            type: 'block',
+            styles: [{title: 'Paragraph', value: 'normal'}],
+            lists: [{title: 'Bullets', value: 'bullet'}, {title: 'Numbered', value: 'number'}],
+            marks: {
+              decorators: [{title: 'Bold', value: 'strong'}, {title: 'Italic', value: 'em'}],
+              annotations: [defineField({name: 'link', type: 'object', title: 'Link', fields: [defineField({name: 'href', type: 'string', title: 'Address'})]})],
+            },
+          })],
+        }),
+      ],
+      preview: {select: {title: 'question'}},
     }),
     defineArrayMember({
       type: 'object',

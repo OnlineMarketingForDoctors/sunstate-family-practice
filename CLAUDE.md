@@ -30,9 +30,13 @@ npx next dev        # local preview at http://localhost:3000
 
 ## Content managed in Sanity
 
-Site settings (phone, hours, address, booking link, social links), the Fees page, doctors, FAQs and news articles are edited in Sanity (project `7kczfaut`, dataset `production`), not in this repo. The Studio is in `studio/` and is published with the site at `/studio`.
+Site settings (phone, hours, address, booking link, social links), the Fees page, doctors, FAQs, news articles and the text of the content pages (services, suburbs, about, contact, booking, careers, feedback, legal, and the FAQ and Doctors page intros) are edited in Sanity (project `7kczfaut`, dataset `production`), not in this repo. The Studio is in `studio/` and is published with the site at `/studio`.
 
-- Vercel runs `tools/vercel-build.sh`: it builds the Studio into `public/studio`, then runs `next build` with `SANITY_READ_TOKEN` set, so those five content types come from Sanity (`lib/site/sanity.js`). Only `out/` is served. A Sanity webhook calls a Vercel deploy hook, so publishing in Sanity rebuilds the site.
-- With the token set, the build fails if Sanity can't be read, so stale content is never published. Without it (local builds) the build uses the content in `content/` and `lib/site/sitedata.js`. Change those five content types in Sanity; a repo edit to them is overwritten on the next Vercel build.
+- Vercel runs `tools/vercel-build.sh`: it builds the Studio into `public/studio`, then runs `next build` with `SANITY_READ_TOKEN` set, so that content comes from Sanity (`lib/site/sanity.js`). Only `out/` is served. A Sanity webhook calls a Vercel deploy hook, so publishing in Sanity rebuilds the site.
+- With the token set, the build fails if Sanity can't be read, so stale content is never published. Without it (local builds) the build uses the content in `content/` and `lib/site/sitedata.js`. Change that content in Sanity; a repo edit to it is overwritten on the next Vercel build.
+- Page documents (`page`, ids `page-<slug>`) hold only a page's text and search title/description, keyed by `path`. The layout, hero photo and pill stay in `lib/site/pages.js`, which arranges the text by its headings. Each page's `notes` field tells editors which headings the layout relies on. Editors can't create or delete pages; add new ones from code.
+- Imported photos keep `localSrc`/`localRef`: the build serves the site's own copy (so photo de-duplication keeps working) until an editor swaps the image.
+- To check a build against Sanity offline, save the query result (`QUERY` in `lib/site/sanity.js`) to a file and build with `SANITY_CONTENT_FILE=<file>`.
+- The homepage text is still in `lib/site/templates.js`.
 - Never commit a Sanity token.
 - `public/studio/index.html` gets the noindex meta tag at build time; the `X-Robots-Tag` header covers the Studio as well.

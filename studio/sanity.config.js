@@ -2,7 +2,7 @@ import {defineConfig} from 'sanity'
 import {structureTool} from 'sanity/structure'
 import {visionTool} from '@sanity/vision'
 import {schemaTypes} from './schemas'
-import {structure, SINGLETONS} from './structure'
+import {structure, SINGLETONS, FIXED} from './structure'
 
 export default defineConfig({
   name: 'sunstate',
@@ -12,11 +12,11 @@ export default defineConfig({
   plugins: [structureTool({structure}), visionTool()],
   schema: {
     types: schemaTypes,
-    // singletons can't be created again from the "new document" menu
-    templates: (templates) => templates.filter(({schemaType}) => !SINGLETONS.includes(schemaType)),
+    // singletons and pages can't be created from the "new document" menu
+    templates: (templates) => templates.filter(({schemaType}) => ![...SINGLETONS, ...FIXED].includes(schemaType)),
   },
   document: {
     actions: (actions, {schemaType}) =>
-      SINGLETONS.includes(schemaType) ? actions.filter(({action}) => !['duplicate', 'delete', 'unpublish'].includes(action)) : actions,
+      [...SINGLETONS, ...FIXED].includes(schemaType) ? actions.filter(({action}) => !['duplicate', 'delete', 'unpublish'].includes(action)) : actions,
   },
 })
