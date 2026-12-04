@@ -132,6 +132,22 @@ def qa_item(b, open_=False):
             f'<div class="acc__body">{prose(b["a"])}</div></details>')
 
 
+DAY_NUM = {'sun': 0, 'mon': 1, 'tue': 2, 'wed': 3, 'thu': 4, 'fri': 5, 'sat': 6}
+
+
+def day_numbers(label):
+    """'Mon to Thurs' -> '1,2,3,4', so the script can highlight today's row."""
+    found = [DAY_NUM[m] for m in re.findall(r'(sun|mon|tue|wed|thu|fri|sat)', label.lower())]
+    if len(found) == 2 and re.search(r'\bto\b|–|-', label):
+        a, b = found
+        found = list(range(a, b + 1)) if a <= b else list(range(a, 7)) + list(range(0, b + 1))
+    return ','.join(str(n) for n in found)
+
+
+def hours_rows():
+    return ''.join(f'<tr data-days="{day_numbers(d)}"><th scope="row">{e(d)}</th><td>{e(t)}</td></tr>' for d, t in S.HOURS)
+
+
 def video_card(vid, label, thumb=None):
     """A thumbnail button that opens the video in the lightbox. A branded thumbnail already carries the name, so it drops the label."""
     pic = thumb or f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg'
@@ -497,12 +513,7 @@ def final_cta(title='Book your appointment', text='Book online or call our frien
       <div class="final__info">
         <div>
           <h3>Consulting hours</h3>
-          <table class="hours" data-hours>
-            <tr data-days="1,2,3,4"><th scope="row">Mon to Thurs</th><td>7.30am to 6.30pm</td></tr>
-            <tr data-days="5"><th scope="row">Fri</th><td>7.30am to 5pm</td></tr>
-            <tr data-days="6"><th scope="row">Saturday</th><td>8am to 1pm</td></tr>
-            <tr data-days="0"><th scope="row">Sundays</th><td>Opening soon</td></tr>
-          </table>
+          <table class="hours" data-hours>{hours_rows()}</table>
           <p class="small">All by Appointment.</p>
         </div>
         <div>
@@ -548,7 +559,7 @@ def contact_section(title='Have a question? Send us a message'):
       <p>Not ready to book, or just want to ask something first? Our reception team will get back to you during opening hours.</p>
       <ul class="contact__details">
         <li><span>Phone</span><a href="{S.TEL}">{S.PHONE}</a></li>
-        <li><span>Email</span><a href="mailto:reception@sunstatefamilypractice.com.au">reception@sunstatefamilypractice.com.au</a></li>
+        <li><span>Email</span><a href="mailto:{S.EMAIL}">{S.EMAIL}</a></li>
         <li><span>Visit</span>127 Link Road, Victoria Point QLD 4165</li>
       </ul>
       <p class="contact__urgent">This form is for general enquiries only. Please don’t include detailed medical information. For medical advice, book an appointment. In an emergency, call 000.</p>

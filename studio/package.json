@@ -1,0 +1,17 @@
+{
+  "name": "sunstate-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sanity Studio for the Sunstate Family Practice website, served at /studio",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build"
+  },
+  "dependencies": {
+    "@sanity/vision": "^6.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
+    "styled-components": "^6.3.0"
+  }
+}

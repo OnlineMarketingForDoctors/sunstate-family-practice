@@ -25,4 +25,13 @@ python3 tools/build/build.py
 - `tools/build/sitedata.py` holds the navigation, doctors, services, suburbs and news topics.
 - Pages are written to the same URL paths as the live site (for example `about-us/index.html`). Old URLs the live site redirects are mirrored in `vercel.json` and in `REDIRECTS` in `render.py`.
 
-Rebuild after any template or content change and commit the generated HTML. `.vercelignore` keeps `tools/` and client documents out of the deployment.
+Rebuild after any template or content change and commit the generated HTML.
+
+## Content managed in Sanity
+
+Site settings (phone, hours, address, booking link, social links), the Fees page, doctors, FAQs and news articles are edited in Sanity (project `7kczfaut`, dataset `production`), not in this repo. The Studio is in `studio/` and is published with the site at `/studio`.
+
+- Vercel runs `tools/vercel-build.sh`: it builds the site with `SANITY_READ_TOKEN` set, so those five content types come from Sanity (`tools/build/sanity_source.py`), builds the Studio, and copies only the public files into `public/`, the only directory that is served. A Sanity webhook calls a Vercel deploy hook, so publishing in Sanity rebuilds the site.
+- Without the token (local builds) the build falls back to the content in `tools/build/` (`sitedata.py`, `content/fees.json`, `content/live.json`). Change those five content types in Sanity; a repo edit to them is overwritten on the next Vercel build.
+- `tools/sanity/` holds the one-off import (`export.py` then `import.mjs`). Never commit a Sanity token.
+- `public/studio/index.html` gets the noindex meta tag at build time; the `X-Robots-Tag` header covers the Studio as well.

@@ -42,7 +42,7 @@
       <li>
         <a href="tel:+61732077744">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>
-          <span><strong>(07) 3207 7744</strong>After hours: 134 100</span>
+          <span><strong>{{ site.PHONE }}</strong>After hours: {{ site.AFTER_HOURS }}</span>
         </a>
       </li>
       <li>
@@ -379,7 +379,7 @@
     </div>
 
     <ul class="team" data-rail="team" aria-label="Sunstate doctors">
-      {% for d in site.DOCTORS[1:] %}<li class="mate"><a class="mate__link" href="/our-team/{{ d.slug }}/"><img src="/assets/img/doctors/{{ d.photo }}.webp" alt="" width="600" height="600" loading="lazy"><div><h3>{{ d.name }}</h3><p>{{ d.interest }}</p><p class="mate__days">{{ d.days }}</p></div></a></li>
+      {% for d in site.DOCTORS[1:] %}<li class="mate"><a class="mate__link" href="/our-team/{{ d.slug }}/"><img src="{{ d.img }}" alt="" width="600" height="600" loading="lazy"><div><h3>{{ d.name }}</h3><p>{{ d.interest }}</p><p class="mate__days">{{ d.days }}</p></div></a></li>
       {% endfor %}
       <li class="mate mate--more">
         <a href="/our-team/">
@@ -525,7 +525,7 @@
       </details>
       <details>
         <summary>Who do I call after hours?</summary>
-        <p>For after-hours care, call 134 100. In an emergency, call 000.</p>
+        <p>For after-hours care, call {{ site.AFTER_HOURS }}. In an emergency, call 000.</p>
       </details>
       <a class="textlink" href="/faqs/">See More</a>
     </div>
@@ -549,18 +549,13 @@
       <div class="final__info">
         <div>
           <h3>Consulting hours</h3>
-          <table class="hours" data-hours>
-            <tr data-days="1,2,3,4"><th scope="row">Mon to Thurs</th><td>7.30am to 6.30pm</td></tr>
-            <tr data-days="5"><th scope="row">Fri</th><td>7.30am to 5pm</td></tr>
-            <tr data-days="6"><th scope="row">Saturday</th><td>8am to 1pm</td></tr>
-            <tr data-days="0"><th scope="row">Sundays</th><td>Opening soon</td></tr>
-          </table>
-          <p class="small">All by Appointment. Some days, we will close earlier, depending on last patient, to support the well being of our staff.</p>
+          <table class="hours" data-hours>{{ hours_rows() }}</table>
+          <p class="small">{{ site.HOURS_NOTE }}</p>
         </div>
         <div>
           <h3>Location</h3>
           <p>127 Link Road<br>Victoria Point, QLD 4165</p>
-          <p class="small">After Hours: <a href="tel:134100">134 100</a><br>Fax: (07) 3207 7755</p>
+          <p class="small">After Hours: <a href="tel:{{ site.AFTER_HOURS|replace(' ', '') }}">{{ site.AFTER_HOURS }}</a><br>Fax: {{ site.FAX }}</p>
           <a class="textlink" href="https://maps.google.com/?cid=17006677294030981847" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
@@ -579,7 +574,7 @@
       <p>Not ready to book, or just want to ask something first? Our reception team will get back to you during opening hours.</p>
       <ul class="contact__details">
         <li><span>Phone</span><a href="tel:+61732077744">(07) 3207 7744</a></li>
-        <li><span>Email</span><a href="mailto:reception@sunstatefamilypractice.com.au">reception@sunstatefamilypractice.com.au</a></li>
+        <li><span>Email</span><a href="mailto:{{ site.EMAIL }}">{{ site.EMAIL }}</a></li>
         <li><span>Visit</span>127 Link Road, Victoria Point QLD 4165</li>
       </ul>
       <p class="contact__urgent">This form is for general enquiries only. Please don’t include detailed medical information. For medical advice, book an appointment. In an emergency, call 000.</p>

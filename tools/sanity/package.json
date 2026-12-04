@@ -1,0 +1,12 @@
+{
+  "name": "sunstate-sanity-import",
+  "private": true,
+  "type": "module",
+  "description": "One-off import of the site's existing content into Sanity",
+  "dependencies": {
+    "@portabletext/block-tools": "^6.0.9",
+    "@sanity/client": "^7.18.0",
+    "@sanity/schema": "^6.27.0",
+    "jsdom": "^27.0.0"
+  }
+}

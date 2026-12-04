@@ -3,6 +3,15 @@
 HOTDOC = 'https://www.hotdoc.com.au/medical-centres/victoria-point-QLD-4165/sunstate-family-practice/doctors'
 PHONE = '(07) 3207 7744'
 TEL = 'tel:+61732077744'
+AFTER_HOURS = '134 100'
+EMAIL = 'reception@sunstatefamilypractice.com.au'
+FAX = '(07) 3207 7755'
+ADDRESS = '127 Link Road, Victoria Point, QLD 4165'
+FACEBOOK = 'https://www.facebook.com/SunstateFamilyPractice'
+YOUTUBE = 'https://www.youtube.com/@SunstateFamilyPracticeandSkinC'
+INSTAGRAM = ''
+HOURS = [('Mon to Thurs', '7.30am to 6.30pm'), ('Fri', '7.30am to 5pm'), ('Saturday', '8am to 1pm'), ('Sundays', 'Opening soon')]
+HOURS_NOTE = 'All by Appointment. Some days, we will close earlier, depending on last patient, to support the well being of our staff.'
 LIVE = 'https://sunstatefamilypractice.com.au'
 
 NAV = [

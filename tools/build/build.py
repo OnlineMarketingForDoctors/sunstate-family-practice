@@ -15,18 +15,21 @@ from datetime import datetime
 
 from jinja2 import Environment, FileSystemLoader
 
+import sanity_source
 import sitedata as S
 from render import (Pool, auto_sections, book_buttons, clean_text, contact_form, contact_section, crumbs, doctors_rail, e,
                     final_cta, fix_links, h2, h3_groups, img, local_href, page_hero, prose, pull_images, qa_item, quick_bar,
                     related_services, section_checklist, section_faq, section_split, section_steps, split_sections,
-                    strip_booking, video_card, yt_id)
+                    strip_booking, video_card, yt_id, hours_rows)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 CONTENT = {x['path']: x for x in json.load(open(os.path.join(HERE, 'content', 'live.json'), encoding='utf-8'))}
 HANDMADE = json.load(open(os.path.join(HERE, 'content', 'handmade.json'), encoding='utf-8'))
+FEES = json.load(open(os.path.join(HERE, 'content', 'fees.json'), encoding='utf-8'))
 
 env = Environment(loader=FileSystemLoader(os.path.join(HERE, 'templates')), autoescape=False, keep_trailing_newline=True)
+env.globals['hours_rows'] = hours_rows
 WRITTEN = []
 
 
@@ -486,15 +489,22 @@ def build_suburb(path):
 
 def build_doctor(d):
     path = d['href']
-    bs = blocks(path)
-    bs = [b for b in bs if b['t'] != 'button']
-    vids = [yt_id(b['src']) for b in bs if b['t'] == 'video' and yt_id(b.get('src'))]
-    quals_block = next((b for b in bs if b['t'] in ('h4', 'p') and re.fullmatch(r'\(.*\)', re.sub(r'<[^>]+>', '', b.get('html', '')).strip())), None)
-    bio = [b for b in bs if b is not quals_block and b['t'] not in ('video', 'h4')]
-    quals = re.sub(r'<[^>]+>', '', quals_block['html']).strip('() ') if quals_block else d['quals']
+    if 'bio' in d:  # from Sanity
+        bio, quals = d['bio'], d['quals']
+        vids = [yt_id(d['video'])] if yt_id(d.get('video')) else []
+    else:
+        bs = blocks(path)
+        bs = [b for b in bs if b['t'] != 'button']
+        vids = [yt_id(b['src']) for b in bs if b['t'] == 'video' and yt_id(b.get('src'))]
+        quals_block = next((b for b in bs if b['t'] in ('h4', 'p') and re.fullmatch(r'\(.*\)', re.sub(r'<[^>]+>', '', b.get('html', '')).strip())), None)
+        bio = [b for b in bs if b is not quals_block and b['t'] not in ('video', 'h4')]
+        quals = re.sub(r'<[^>]+>', '', quals_block['html']).strip('() ') if quals_block else d['quals']
     first = d['name'].split()[-1]
-    thumb = f'/assets/img/video-thumbs/{d["photo"]}.webp'
-    thumb = thumb if os.path.exists(os.path.join(ROOT, thumb.lstrip('/'))) else None
+    if 'thumb' in d:
+        thumb = d['thumb']
+    else:
+        thumb = f'/assets/img/video-thumbs/{d["photo"]}.webp'
+        thumb = thumb if os.path.exists(os.path.join(ROOT, thumb.lstrip('/'))) else None
     video_html = f'<div class="doc-video">{video_card(vids[0], f"Meet {d["name"]}", thumb)}</div>' if vids else ''
     others = [x for x in S.DOCTORS if x is not d]
     note = f'<p class="doc-hero__note">{e(d["note"])}</p>' if d.get('note') and 'leave' not in d.get('days', '') else ''
@@ -733,7 +743,7 @@ def posts():
         slug = x['path'].strip('/')
         text = ' '.join(re.sub(r'<[^>]+>', '', b.get('html', '')) for b in x['blocks'] if b['t'] == 'p')
         excerpt = text[:170].rsplit(' ', 1)[0] + '…' if len(text) > 170 else text
-        out.append({**x, 'slug': slug, 'topic': S.POST_TOPIC.get(slug, 'clinic'), 'excerpt': excerpt.strip(),
+        out.append({**x, 'slug': slug, 'topic': x.get('topic') or S.POST_TOPIC.get(slug, 'clinic'), 'excerpt': (x.get('summary') or excerpt).strip(),
                     'date': datetime.fromisoformat(x['published'].replace('Z', '+00:00')) if x.get('published') else datetime(2020, 1, 1),
                     'h1': x.get('h1') or x['title'].split('|')[0].strip()})
     out.sort(key=lambda p_: p_['date'], reverse=True)
@@ -860,13 +870,8 @@ def build_contact():
   <div class="wrap cc-grid">
     <article class="cc"><h2>Call or visit</h2>{prose(head_ps)}</article>
     <article class="cc cc--plum"><h2>Consulting hours</h2>
-      <table class="hours hours--light" data-hours>
-        <tr data-days="1,2,3,4"><th scope="row">Mon to Thurs</th><td>7.30am to 6.30pm</td></tr>
-        <tr data-days="5"><th scope="row">Fri</th><td>7.30am to 5pm</td></tr>
-        <tr data-days="6"><th scope="row">Saturday</th><td>8am to 1pm</td></tr>
-        <tr data-days="0"><th scope="row">Sundays</th><td>Opening soon</td></tr>
-      </table>
-      <p>All by Appointment. Some days, we will close earlier, depending on last patient, to support the well being of our staff.</p>
+      <table class="hours hours--light" data-hours>{hours_rows()}</table>
+      <p>{e(S.HOURS_NOTE)}</p>
     </article>
     <figure class="cc cc--map"><iframe title="Map of Sunstate Family Practice, 127 Link Road, Victoria Point" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1768.0!2d153.2947133!3d-27.5854425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b91661470a43153%3A0xec03dae4c86b0ad7!2sSunstate%20Family%20Practice%20-%20Skin%20Cancer%20Clinic%20Victoria%20Point!5e0!3m2!1sen!2sau!4v1795000000000!5m2!1sen!2sau" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></figure>
   </div>
@@ -1009,11 +1014,70 @@ def build_legal(path, h1):
     write(path, 'page.html', body=body, **meta(path))
 
 
+# ---------------------------------------------------------------- Sanity
+
+def apply_sanity(data):
+    """Swap in the content editors manage in Sanity: settings, fees, doctors, FAQs and news."""
+    st = data.get('settings') or {}
+    S.PHONE = st.get('phone') or S.PHONE
+    S.TEL = sanity_source.tel(S.PHONE)
+    S.HOTDOC = st.get('bookingUrl') or S.HOTDOC
+    for key, field in (('AFTER_HOURS', 'afterHours'), ('EMAIL', 'email'), ('FAX', 'fax'), ('ADDRESS', 'address'),
+                       ('FACEBOOK', 'facebook'), ('YOUTUBE', 'youtube'), ('INSTAGRAM', 'instagram'), ('HOURS_NOTE', 'hoursNote')):
+        setattr(S, key, st.get(field) or ('' if field == 'instagram' else getattr(S, key)))
+    if st.get('hours'):
+        S.HOURS = [(h.get('days', ''), h.get('times', '')) for h in st['hours']]
+
+    if data.get('fees'):
+        for key in FEES:
+            FEES[key] = data['fees'].get(key) or ([] if isinstance(FEES[key], list) else '')
+
+    if data.get('doctors'):
+        S.DOCTORS[:] = [{
+            'slug': d['slug'], 'name': d['name'], 'quals': d.get('qualifications') or '', 'role': d.get('role') or '',
+            'interest': d.get('interests') or '', 'days': d.get('consultingDays') or '', 'new': d.get('newPatients') or '',
+            'note': d.get('note') or '', 'href': f"/our-team/{d['slug']}/",
+            'img': (d.get('photo') or '') + '?w=800&h=800&fit=crop&auto=format',
+            'thumb': (d['thumb'] + '?w=1280&h=720&fit=crop&auto=format') if d.get('thumb') else None,
+            'video': d.get('video') or '', 'bio': sanity_source.pt_to_blocks(d.get('bio')),
+        } for d in data['doctors'] if d.get('slug')]
+
+    if data.get('faqs'):
+        page = CONTENT['/faqs/']
+        page['blocks'] = [b for b in page['blocks'] if b['t'] != 'qa'] + [
+            {'t': 'qa', 'q': q['question'], 'a': sanity_source.pt_to_blocks(q.get('answer'))} for q in data['faqs']]
+
+    if data.get('posts'):
+        for path in [k for k, v in CONTENT.items() if v.get('kind') == 'post']:
+            del CONTENT[path]
+        for p_ in data['posts']:
+            if not p_.get('slug'):
+                continue
+            path = f"/{p_['slug']}/"
+            body = sanity_source.pt_to_blocks(p_.get('body'))
+            summary = p_.get('excerpt') or ''
+            CONTENT[path] = {
+                'path': path, 'kind': 'post', 'h1': p_['title'], 'blocks': body, 'topic': p_.get('topic') or 'clinic',
+                'title': p_.get('seoTitle') or f"{p_['title']} - Sunstate Family Practice",
+                'description': p_.get('seoDescription') or summary or sanity_source.plain(p_.get('body'))[:155],
+                'published': p_.get('publishedAt'), 'modified': p_.get('_updatedAt'), 'summary': summary,
+                'featured': (p_['image'] + sanity_source.IMG) if p_.get('image') else None,
+            }
+
+
 # ---------------------------------------------------------------- run
 
 def main():
+    data = sanity_source.fetch()
+    if data:
+        apply_sanity(data)
+        print('content from Sanity')
     write('/', 'home.html', **HANDMADE['home'])
-    write('/fees/', 'fees.html', **HANDMADE['fees'])
+    fees_meta = dict(HANDMADE['fees'])
+    fees_meta['jsonld'] = json.dumps({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q['question'], 'acceptedAnswer': {'@type': 'Answer', 'text': q['answer']}} for q in FEES['faqs']]},
+        ensure_ascii=False, indent=2)
+    write('/fees/', 'fees.html', fees=FEES, **fees_meta)
     for path, cfg in SERVICE_PAGES.items():
         build_service(path, cfg)
     for slug in S.SUBURBS:

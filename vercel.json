@@ -1,4 +1,7 @@
 {
+  "buildCommand": "bash tools/vercel-build.sh",
+  "outputDirectory": "public",
+  "installCommand": "echo skip",
   "headers": [
     {
       "source": "/(.*)",
@@ -41,6 +44,12 @@
       "source": "/author/:slug/",
       "destination": "/news/",
       "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/studio/:path*",
+      "destination": "/studio/index.html"
     }
   ]
 }

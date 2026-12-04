@@ -1,0 +1,194 @@
+{
+ "glance": [
+  {
+   "title": "Full skin check",
+   "price": "$109–$170",
+   "detail": "$63.95–$82.90 out of pocket after Medicare"
+  },
+  {
+   "title": "Full skin check + Total Body Mapping",
+   "price": "$219–$280",
+   "detail": "$173.95–$192.90 out of pocket"
+  }
+ ],
+ "skinRows": [
+  {
+   "name": "Skin Spot Check",
+   "detail": "1 or 2 lesions",
+   "fee": "$80–$109",
+   "rebate": "$20.55–$45.05",
+   "gap": "$59.45–$63.95"
+  },
+  {
+   "name": "Full Skin Check",
+   "detail": "Head-to-toe examination with a dermatoscope",
+   "fee": "$109–$170",
+   "rebate": "$45.05–$87.10",
+   "gap": "$63.95–$82.90"
+  },
+  {
+   "name": "Full Skin Check + Total Body Mapping (TBM)",
+   "detail": "Skin check plus total body photography",
+   "fee": "$219–$280",
+   "rebate": "$45.05–$87.10",
+   "gap": "$173.95–$192.90"
+  }
+ ],
+ "skinNotes": [
+  "Private Health Fund Rebates may apply for Total Body Mapping depending on level of cover and health fund.",
+  "Skin check and Total Body Mapping fees may be higher depending on your complexion, the number of moles or sunspots to be checked, and the length of your consultation."
+ ],
+ "tbmFee": "$110 including GST",
+ "gpRows": [
+  {
+   "name": "Short",
+   "detail": "Under 6 minutes",
+   "fee": "$80",
+   "rebate": "$20.55",
+   "gap": "$59.45"
+  },
+  {
+   "name": "Standard",
+   "detail": "Under 15 minutes",
+   "fee": "$109",
+   "rebate": "$45.05",
+   "gap": "$63.95"
+  },
+  {
+   "name": "Extended",
+   "detail": "15–19 minutes",
+   "fee": "$119",
+   "rebate": "$45.05",
+   "gap": "$73.95"
+  },
+  {
+   "name": "Long",
+   "detail": "20–29 minutes",
+   "fee": "$170",
+   "rebate": "$87.10",
+   "gap": "$82.90"
+  },
+  {
+   "name": "Long extended",
+   "detail": "30–39 minutes",
+   "fee": "$200",
+   "rebate": "$87.10",
+   "gap": "$112.90"
+  },
+  {
+   "name": "Prolonged",
+   "detail": "40 minutes or more",
+   "fee": "$286–$312",
+   "rebate": "$128.35",
+   "gap": "$157.65–$183.65"
+  }
+ ],
+ "telehealthRows": [
+  {
+   "name": "Short",
+   "detail": "Under 6 minutes",
+   "fee": "$110",
+   "rebate": "$20.55",
+   "gap": "$89.45"
+  },
+  {
+   "name": "Standard",
+   "detail": "More than 6 minutes",
+   "fee": "$110",
+   "rebate": "$45.05",
+   "gap": "$64.95"
+  },
+  {
+   "name": "Long",
+   "detail": "20–29 minutes",
+   "fee": "$171",
+   "rebate": "$45.05",
+   "gap": "$125.95"
+  },
+  {
+   "name": "Long",
+   "detail": "20–29 minutes, MyMedicare registered",
+   "fee": "$171",
+   "rebate": "$87.10",
+   "gap": "$83.90"
+  }
+ ],
+ "telehealthNote": "A Medicare rebate applies to telehealth consultations if you have been seen in person by a doctor at our practice in the past 12 months. Telehealth consultations for children are not bulk billed. Extras such as vaccines and procedures incur additional costs.",
+ "bulkHighlights": [
+  {
+   "title": "Children 12 and under",
+   "detail": "Standard GP consultations, 8am–5pm Monday–Friday. Telehealth is not bulk billed."
+  },
+  {
+   "title": "Health assessments",
+   "detail": "Monday–Friday, 8am–5pm"
+  },
+  {
+   "title": "Chronic Condition Management Plans",
+   "detail": "Monday–Friday, 8am–5pm"
+  },
+  {
+   "title": "DVA Gold Card holders",
+   "detail": "Department of Veterans’ Affairs"
+  }
+ ],
+ "bulkBilled": [
+  "Children 12 years and under, for standard GP consultations between 8am and 5pm Monday–Friday (excluding telehealth)",
+  "Health assessments (Monday–Friday, 8am–5pm)",
+  "Chronic Condition Management Plans (Monday–Friday, 8am–5pm)",
+  "DVA Gold Card holders",
+  "Home medication reviews",
+  "Childhood and adult immunisations"
+ ],
+ "payment": [
+  {
+   "title": "Payment & Medicare",
+   "text": "Payment is required at the time of your appointment. If you pay with a debit card, reception can process your Medicare claim on the spot so your rebate is paid back the same day."
+  },
+  {
+   "title": "Late cancellations",
+   "text": "A $70 fee applies to cancellations with less than 2 hours’ notice and to missed appointments."
+  },
+  {
+   "title": "Medicare Safety Net",
+   "text": "Your out-of-pocket cost may be lower once you reach the Medicare Safety Net threshold. Register on the Services Australia website."
+  }
+ ],
+ "faqs": [
+  {
+   "question": "How much does a skin check cost at Sunstate Family Practice?",
+   "answer": "A full skin check costs $109 to $170 depending on length and complexity. The indicative Medicare rebate is $45.05 to $87.10, leaving an out-of-pocket cost of $63.95 to $82.90. A spot check of 1 or 2 lesions costs $80 to $109, with $59.45 to $63.95 out of pocket."
+  },
+  {
+   "question": "How much does Total Body Mapping cost?",
+   "answer": "A Full Skin Check with Total Body Mapping costs $219 to $280. The indicative Medicare rebate of $45.05 to $87.10 applies to the skin check consultation, leaving $173.95 to $192.90 out of pocket. Private health fund rebates may apply for Total Body Mapping depending on your level of cover and health fund."
+  },
+  {
+   "question": "Does Sunstate Family Practice bulk bill?",
+   "answer": "Sunstate Family Practice is a private billing practice. Children 12 years and under are bulk billed for standard GP consultations between 8am and 5pm Monday to Friday, excluding telehealth. DVA Gold Card holders are bulk billed, as are health assessments, Chronic Condition Management Plans, home medication reviews and immunisations."
+  },
+  {
+   "question": "Can I get my Medicare rebate on the day?",
+   "answer": "Yes. If you pay with a debit card at your appointment, reception can process your Medicare claim on the spot, so your rebate is paid back the same day."
+  },
+  {
+   "question": "Do I need a referral for a skin check?",
+   "answer": "No. You do not need a referral to see a GP for a skin check. You can book online and choose a skin check appointment type, or call reception on (07) 3207 7744."
+  },
+  {
+   "question": "Is there an after-hours surcharge?",
+   "answer": "Yes. A $20 surcharge applies to appointments before 8am and after 5pm Monday to Friday, and to all Saturday appointments."
+  },
+  {
+   "question": "What happens if my doctor finds a suspicious spot?",
+   "answer": "Your GP will discuss the next steps, which might include monitoring, a biopsy or removal of the lesion. Our doctors perform excisions in our on-site procedure room. Procedures attract additional costs, so please ask reception about the expected cost before proceeding."
+  }
+ ],
+ "importantInfo": [
+  "Fees are a guide only. The final fee may vary with the length, complexity & services required. The doctor determines the appropriate fee.",
+  "A $20 surcharge applies before 8am and after 5pm Monday–Friday and to all Saturday appointments.",
+  "Children 12 years and under are bulk billed for standard GP consultations between 8am and 5pm Monday–Friday. Telehealth consultations for children are not bulk billed. Private fees apply outside these times; procedures, treatments and other services may attract a private fee.",
+  "*Medicare rebates shown are indicative and depend on eligibility and the service provided.",
+  "Please ask reception about the expected cost of an appointment or service before proceeding."
+ ]
+}
