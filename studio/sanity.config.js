@@ -9,7 +9,6 @@ export default defineConfig({
   title: 'Sunstate Family Practice',
   projectId: '7kczfaut',
   dataset: 'production',
-  basePath: '/studio',
   plugins: [structureTool({structure}), visionTool()],
   schema: {
     types: schemaTypes,
