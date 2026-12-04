@@ -1,0 +1,3551 @@
+{
+ "/skin-checks/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Skin Cancer Checks",
+   "pill": "No referral needed",
+   "kicker": "At Sunstate Family Practice",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Queensland has some of the <a href=\"https://www.health.qld.gov.au/public-health/topics/skin-cancer-prevention\">highest rates of skin cancer in the world</a>, so regular skin checks are not a luxury. They are part of looking after your health, just like a blood pressure or cholesterol check."
+    }
+   ],
+   "image": "/assets/img/hero-skin.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Skin Cancer Checks"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice in Victoria Point, the GPs offer thorough skin checks that fit within your broader health care. We look after your moles and your general health at the same visit, which makes life simpler."
+    },
+    {
+     "t": "p",
+     "html": "If you cannot remember your last skin check, that is usually a sign it has been too long."
+    }
+   ],
+   "image": "/assets/img/live/2026-06-2149365873.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "kicker": "Introducing our new service",
+   "heading": "Total Body Mapping (TBM)",
+   "body": [
+    {
+     "t": "p",
+     "html": "Track your skin’s story with precision. If you have fair skin, a history of sunburns, or many moles, Total Body Mapping creates a consistent baseline so your GP can spot changes over time."
+    },
+    {
+     "t": "button",
+     "text": "Learn more about Total Body Mapping",
+     "href": "https://sunstatefamilypractice.com.au/total-body-mapping-victoria-point/"
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/tbm-atbm-nurse.webp",
+   "sideImage": "/assets/img/video-mosaic-view.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Skin check or Total Body Mapping?",
+   "body": [
+    {
+     "t": "p",
+     "html": "Many patients ask whether they need a standard skin check or Total Body Mapping. The answer depends on your individual circumstances, risk factors and what your GP recommends."
+    },
+    {
+     "t": "h3",
+     "html": "Skin check",
+     "text": "Skin check"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Suitable for most adults as part of regular skin cancer monitoring.",
+      "Recommended if you have noticed a new, changing or unusual spot.",
+      "Your GP examines your skin using a dermatoscope.",
+      "Focuses on identifying spots that may need monitoring, biopsy or removal.",
+      "Often performed annually, depending on your risk factors."
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "Total Body Mapping",
+     "text": "Total Body Mapping"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Often helpful for people with many moles, freckles or sun-damaged skin.",
+      "Useful when it is difficult to monitor multiple moles over time.",
+      "Includes comprehensive photographic imaging alongside your skin check.",
+      "Creates a baseline photographic record for future comparison.",
+      "May be recommended for people who need closer ongoing skin monitoring."
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "You may benefit from a skin check if:",
+     "text": "You may benefit from a skin check if:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "You have not had a skin check in the last 12 months.",
+      "You have noticed a new or changing spot.",
+      "You have a sore that is not healing.",
+      "You spend a lot of time outdoors.",
+      "You have a history of skin cancer, melanoma or pre-cancerous lesions.",
+      "You simply want your skin checked by a GP."
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "You may wish to ask about Total Body Mapping if:",
+     "text": "You may wish to ask about Total Body Mapping if:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "You have a large number of moles or freckles.",
+      "You have fair skin or a history of sunburn.",
+      "You have a personal or family history of melanoma.",
+      "Your doctor has recommended closer monitoring.",
+      "You find it difficult to keep track of changes between skin checks.",
+      "You want a consistent photographic baseline for future comparison."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Not sure which appointment is right for you?</strong> <a href=\"https://sunstatefamilypractice.com.au/contact-us/\">Contact our team</a> or book a skin check appointment and your GP can discuss whether Total Body Mapping may be appropriate for your situation."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/total-body-mapping/\">Learn more about Total Body Mapping</a>"
+    }
+   ],
+   "variant": "cards",
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Why regular skin checks matter in the Redlands",
+   "body": [
+    {
+     "t": "p",
+     "html": "Living in bayside suburbs like Victoria Point, Redland Bay and Wellington Point often means a lifetime of sun exposure. Even if you are careful now, many people carry damage from earlier years."
+    },
+    {
+     "t": "p",
+     "html": "A regular skin check can help your GP:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Pick up new or changing spots earlier",
+      "Decide which moles need monitoring and which need a closer look",
+      "Plan follow up and prevention that fits your personal risk"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Finding skin cancer earlier means treatment is more likely to be effective, which is why there is so much emphasis placed on getting checked regularly."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/man-sailing.webp",
+   "flip": true,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "When to book a skin check",
+   "body": [
+    {
+     "t": "p",
+     "html": "Book a skin cancer check with your GP if any of the following sound familiar:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "You have not had a full skin check in the last 12 months",
+      "You notice a new spot that looks different from your other moles",
+      "A mole or spot has changed in size, shape, colour, or feel",
+      "You have a sore that does not heal within a few weeks",
+      "You have a history of skin cancer, melanoma, or pre-cancerous lesions",
+      "You have many moles, very fair skin, a family history of melanoma, or you work outdoors for long periods"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Bear in mind, that you do not need to wait to see something that is “obviously worrying”. If you are unsure about that mole or freckle, let your GP check it."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/live/2021-04-female-doctor-checking-skin-of-girl-with-dermatoscope-victorai-point.webp",
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "What happens during your skin check",
+   "body": [
+    {
+     "t": "p",
+     "html": "A skin check with the GPs at Sunstate Family Practice is straightforward, though it is carried out carefully."
+    },
+    {
+     "t": "p",
+     "html": "Your GP will usually:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "<strong>Talk through your history</strong>Past skin cancers or biopsies.Family history of melanoma.Any current spots or moles that concern you.",
+      "<strong>Examine your skin</strong>This may be a full skin examination or a more focused check, depending on what you are comfortable with.You will be offered appropriate draping or a gown, and a chaperone if you would like one.",
+      "<strong>Use a dermatoscope</strong>This is a special magnifying light that lets your GP see structures in the skin that are not visible to the naked eye.It helps them decide which spots are reassuring and which may need closer follow up."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "If anything looks suspicious, your GP will discuss next steps, which might include monitoring, a biopsy, or removal of the lesion at the practice or via referral, depending on what is clinically appropriate."
+    },
+    {
+     "t": "p",
+     "html": "<em>*This information is general. Your doctor will tailor the skin check to your needs and risk factors.</em>"
+    }
+   ],
+   "variant": "band",
+   "image": "/assets/img/skin-check-exam.webp",
+   "flip": false
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Skin checks for Victoria Point and surrounding suburbs",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is located at <a href=\"https://maps.app.goo.gl/vVSyy3LcWYrA6RHM7\">127 Link Road, Victoria Point</a>, within easy reach of:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"https://www.google.com/maps/dir/Redland+Bay+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5979044,153.2718843,14z/data=!4m13!4m12!1m5!1m1!1s0x6b916f3d27537d01:0x502a35af3de9660!2m2!1d153.3030618!2d-27.6124586!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Redland Bay</a>",
+      "<a href=\"https://www.google.com/maps/dir/Thornlands+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5751229,153.2584042,14z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b9166583366bd81:0x502a35af3de9b20!2m2!1d153.2699093!2d-27.5634341!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Thornlands</a>",
+      "<a href=\"https://www.google.com/maps/dir/Wellington+Point+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.536014,153.1761094,12z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b9160dc6fcd07ff:0x502a35af3de9d30!2m2!1d153.238531!2d-27.4865793!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Wellington Point</a>",
+      "<a href=\"https://www.google.com/maps/dir/Alexandra+Hills+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5545162,153.2173123,13z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b91676ccc241fdf:0x502a35af3de7e30!2m2!1d153.2258271!2d-27.5234744!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Alexandra Hills</a>",
+      "<a href=\"https://www.google.com/maps/dir/Cleveland+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5555293,153.2316036,13z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b9166b856fb95e7:0x502a35af3de8510!2m2!1d153.2790934!2d-27.5252337!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Cleveland</a>",
+      "<a href=\"https://www.google.com/maps/dir/Capalaba+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5643214,153.206205,13z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b91677e284d8075:0x502a35af3de8340!2m2!1d153.1971252!2d-27.5354669!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Capalaba</a>",
+      "<a href=\"https://www.google.com/maps/dir/Sheldon+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/@-27.5589286,153.1992049,13z/data=!3m1!4b1!4m13!4m12!1m5!1m1!1s0x6b9167ff59d6fcf7:0x502a35af3de9850!2m2!1d153.1985696!2d-27.5756319!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2946269!2d-27.585345?entry=ttu&amp;g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D\">Sheldon</a>"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Many of our patients fit a skin check into their usual GP care. Some book a dedicated longer appointment once a year and use that as their yearly “skin audit”."
+    },
+    {
+     "t": "p",
+     "html": "If you live or work anywhere in the Redlands and need a skin cancer check or a mole check, our team is happy to help."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/live/2026-06-48222.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Frequently asked questions",
+   "body": [
+    {
+     "t": "qa",
+     "q": "Who will be doing my skin check?​",
+     "a": [
+      {
+       "t": "p",
+       "html": "Skin checks at Sunstate Family Practice are done by <a href=\"https://sunstatefamilypractice.com.au/our-team/\">GPs</a>, several of whom have a special interest in skin cancer detection and management, dermatology and minor skin procedures."
+      },
+      {
+       "t": "p",
+       "html": "Because we are a family practice, your doctor can link what they see on your skin with your broader health picture. For example, they might consider how your medications, immune system, or other conditions influence your risk and your treatment options."
+      },
+      {
+       "t": "p",
+       "html": "If your GP thinks you would benefit from seeing a dermatologist or a dedicated skin cancer surgeon, they will discuss a referral with you."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How to prepare for your appointment​",
+     "a": [
+      {
+       "t": "p",
+       "html": "A few simple steps can make your skin check smoother:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Wear comfortable clothing that is easy to remove",
+        "Avoid heavy makeup or thick fake tan on the day",
+        "Remove nail polish if you have any spots on your fingers or toes that you are worried about",
+        "Bring a list of any previous skin cancers or biopsies, if you have it"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you are uncomfortable with a full body examination, let your GP know. You can agree together which areas will be checked."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Booking a skin cancer check​",
+     "a": [
+      {
+       "t": "p",
+       "html": "You do not need a referral to see a GP for a skin check.<br>You can:"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "<a href=\"https://sunstatefamilypractice.com.au/make-an-appointment/\">Book online</a> and choose a skin check appointment type, or",
+        "Call our reception team on <a href=\"tel:(07) 3207 7744\">(07) 3207 7744</a> to arrange a time that suits you"
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you have many moles, a strong history of skin cancer, or you think you may need Total Body Mapping, let the reception team know so that they can help you book an appointment length that gives your GP enough time."
+      }
+     ]
+    }
+   ],
+   "variant": "faq",
+   "image": "/assets/img/dermatoscope-arm.webp",
+   "image2": "/assets/img/freckled-shoulder.webp"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/total-body-mapping-victoria-point/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Mole Mapping & Advanced Total Body Photography",
+   "pill": "AI-assisted FotoFinder imaging",
+   "kicker": "Sunstate's Total Body Mapping (TBM) Service",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Looking for <strong>Mole Mapping</strong> or <strong>Advanced Total Body Photography</strong> in Victoria Point?"
+    }
+   ],
+   "image": "/assets/img/video-body-imaging.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Total Body Mapping"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice, our comprehensive Total Body Mapping (TBM) service combines advanced total body photography with expert skin examination and ongoing comparison of your skin over time."
+    }
+   ],
+   "image": "/assets/img/video-mosaic-view.webp",
+   "sideImage": "/assets/img/gp-reviewing-images.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "What is the difference?",
+   "body": [
+    {
+     "t": "p",
+     "html": "You may hear this service referred to as:"
+    },
+    {
+     "t": "p",
+     "html": "✔ Mole Mapping"
+    },
+    {
+     "t": "p",
+     "html": "✔ Advanced Total Body Photography"
+    },
+    {
+     "t": "p",
+     "html": "✔ Total Body Mapping (TBM)"
+    },
+    {
+     "t": "p",
+     "html": "These terms are often used interchangeably. At Sunstate Family Practice, we use the name Total Body Mapping (TBM) to describe our advanced total body photography service combined with expert skin examination and long-term monitoring."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/live/2026-07-total-body-photography.webp",
+   "sideImage": "/assets/img/video-dermatoscope.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "videosSection",
+   "heading": "Questions answered on camera",
+   "lead": "Short videos from our team, filmed at the practice.",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=dTm-0gXozz0",
+     "title": "What is Total Body Mapping (Mole Mapping)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7HlWa1fe7G4",
+     "title": "What happens in a Total Body Mapping Session? (Also known as Total Body Photography and Mole Mapping)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=zslVlpfrHQw",
+     "title": "What are the benefits of Total Body Mapping (Also known as Total Body Photography and Mole Mapping)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_Z7381F1FPg",
+     "title": "Who should consider Total Body Mapping.  (Also known as Total Body Photography and Mole Mapping)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=K5-1s2Xpa3E",
+     "title": "What if melanoma is found during Total Body Mapping?"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Wf7RPC3bPhE",
+     "title": "Sunstate Family Practice and Skin Cancer Clinic's Dr Lisa Scupham."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Why people choose Mole Mapping & Advanced Total Body Photography",
+   "body": [
+    {
+     "t": "ul",
+     "items": [
+      "You’ve got lots of moles or freckles, and it’s hard to remember what’s changed and what hasn’t.",
+      "You’ve had heavy sun exposure over the years, whether through work, sport, hobbies, or just a love of the sun.",
+      "You’ve got a personal or family history of melanoma and prefer closer monitoring of your skin.",
+      "Your GP suggested it to support follow-up planning and ongoing monitoring.",
+      "Some areas are hard to see, such as the back, shoulders, and scalp. TBM means like-for-like photos can be reviewed between visits."
+     ]
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/video-atbm-device.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "What you get with Mole Mapping & Total Body Photography",
+   "body": [
+    {
+     "t": "p",
+     "html": "When you book TBM alongside your skin check, you leave with practical tools that make the next visit easier:"
+    },
+    {
+     "t": "h3",
+     "html": "A clear baseline",
+     "text": "A clear baseline"
+    },
+    {
+     "t": "p",
+     "html": "You’ve got lots of moles or freckles, and it’s hard to remember what’s changed and what hasn’t."
+    },
+    {
+     "t": "h3",
+     "html": "Context in your notes",
+     "text": "Context in your notes"
+    },
+    {
+     "t": "p",
+     "html": "Your GP adds monitoring notes linked to images – what’s new, what’s unchanged, and what to watch."
+    },
+    {
+     "t": "h3",
+     "html": "A plan you understand",
+     "text": "A plan you understand"
+    },
+    {
+     "t": "p",
+     "html": "Before you go, your GP explains what to watch for, when to come back, and what would prompt an earlier review."
+    },
+    {
+     "t": "h3",
+     "html": "Secure storage",
+     "text": "Secure storage"
+    },
+    {
+     "t": "p",
+     "html": "Images are date-stamped and stored with your medical record, not on personal devices."
+    }
+   ],
+   "variant": "cards",
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Why Mole Mapping & Total Body Photography help detect change early (and why phone photos don't)",
+   "body": [
+    {
+     "t": "h3",
+     "html": "TBM images",
+     "text": "TBM images"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Same angles, distance, and framing every time",
+      "Consistent lighting and neutral background",
+      "Reliable comparison - differences are from your skin, not the camera",
+      "Steady reference point stored securely"
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "Phone photos",
+     "text": "Phone photos"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Varying lighting (bathroom, sun, flash)",
+      "Different angles and zoom levels",
+      "Spots can look larger, smaller, darker, or lighter",
+      "Scattered throughout camera roll"
+     ]
+    }
+   ],
+   "variant": "compare",
+   "image": "/assets/img/phone-mole-photo.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "What's involved in a Mole Mapping appointment",
+   "body": [
+    {
+     "t": "h3",
+     "html": "Image capture",
+     "text": "Image capture"
+    },
+    {
+     "t": "p",
+     "html": "A trained team member takes TBM photos calmly and methodically."
+    },
+    {
+     "t": "h3",
+     "html": "Skin check",
+     "text": "Skin check"
+    },
+    {
+     "t": "p",
+     "html": "Your GP examines your skin using a dermatoscope and discusses any spots to watch."
+    },
+    {
+     "t": "h3",
+     "html": "Your plan",
+     "text": "Your plan"
+    },
+    {
+     "t": "p",
+     "html": "Your GP explains their findings, answers questions, and discusses future follow-ups."
+    }
+   ],
+   "variant": "steps",
+   "image": "/assets/img/live/2025-11-total-body-mapping-sunstate.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Before you come in",
+   "body": [
+    {
+     "t": "ul",
+     "items": [
+      "<strong>No</strong> Makeup, SPF or Sunscreen Products or Fake Tans on your skin.",
+      "<strong>Wear</strong> Plain Coloured Underwear",
+      "<strong>No</strong> Nail Polish or Jewellery",
+      "<strong>For men:</strong> Brief-style underpants are preferred over trunks",
+      "<strong>For Ladies:</strong> we prefer you to remove your bra (Optional)",
+      "<strong>Bring notes</strong> about any spots that concern you.",
+      "<strong>Tell us about comfort or modesty preferences.</strong> We respect your privacy and aim to make your experience as comfortable as possible."
+     ]
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/dermoscopy-mole.webp",
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Fees and rebates",
+   "body": [
+    {
+     "t": "p",
+     "html": "TBM Introductory Offer"
+    },
+    {
+     "t": "h3",
+     "html": "$110 including GST",
+     "text": "$110 including GST"
+    },
+    {
+     "t": "p",
+     "html": "This is in addition to the cost of the Skin Check, which ranges from <strong>$109 – $170</strong> depending on duration."
+    },
+    {
+     "t": "p",
+     "html": "Fees and Medicare rebates depend on the appointment type. For further details, please contact our friendly reception team."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/freckled-shoulder.webp",
+   "sideImage": "/assets/img/dermatoscope-arm.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Book your Mole Mapping appointment",
+   "body": [
+    {
+     "t": "p",
+     "html": "1"
+    },
+    {
+     "t": "p",
+     "html": "Click the book online button"
+    },
+    {
+     "t": "p",
+     "html": "2"
+    },
+    {
+     "t": "p",
+     "html": "Press the “Book appointment” button at the top of the booking module."
+    },
+    {
+     "t": "p",
+     "html": "3"
+    },
+    {
+     "t": "p",
+     "html": "Select TBM (Total Body Mapping) appointment type."
+    }
+   ],
+   "variant": "steps",
+   "image": "/assets/img/booking-phone.webp",
+   "tone": "mist"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Ready to get started?",
+   "text": "Book your Total Body Photography (Mole Mapping) appointment today and take control of your skin health.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/ear-micro-suction/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Ear Micro Suction",
+   "pill": "Performed by specially trained GPs",
+   "kicker": "At Sunstate Family Practice",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Microscopic ear suction is the safest way to remove a buildup of wax or any other foreign object, from the ear canal."
+    }
+   ],
+   "image": "/assets/img/hero-ear.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Ear Micro Suction"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Ear suction is not only quicker than ear syringing, it’s more convenient! At Sunstate, we have specially trained <a href=\"https://sunstatefamilypractice.com.au/our-team/\">GPs</a> who perform microscopic ear suction, which makes the process more cost effective than waiting to see an ENT specialist."
+    }
+   ],
+   "image": "/assets/img/live/2020-07-dr-t-at-our-micro-suction-treatment-clinic.webp",
+   "sideImage": "/assets/img/svc-ear.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Signs of a wax build-up",
+   "body": [
+    {
+     "t": "p",
+     "html": "Ear wax protects the ear canal and usually clears on its own. Sometimes it builds up and causes symptoms such as:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A blocked or full feeling in the ear",
+      "Muffled or reduced hearing",
+      "Ringing in the ear",
+      "Ear discomfort or itching",
+      "Feeling slightly off balance"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "If you have ear pain, discharge or sudden hearing loss, let reception know when you book so your GP can assess you first."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/visit-nurse.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "What happens during ear micro suction",
+   "body": [
+    {
+     "t": "h3",
+     "html": "A look inside your ear",
+     "text": "A look inside your ear"
+    },
+    {
+     "t": "p",
+     "html": "Your GP examines your ear canal with a microscope to see the wax and the eardrum clearly."
+    },
+    {
+     "t": "h3",
+     "html": "Gentle suction",
+     "text": "Gentle suction"
+    },
+    {
+     "t": "p",
+     "html": "A fine suction tube removes the wax under direct vision, without flushing water into the ear."
+    },
+    {
+     "t": "h3",
+     "html": "A final check",
+     "text": "A final check"
+    },
+    {
+     "t": "p",
+     "html": "Your GP checks the ear canal and eardrum again and talks you through any follow-up you need."
+    }
+   ],
+   "variant": "steps",
+   "image": "/assets/img/life-older.webp",
+   "tone": "mist"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/iron-infusions/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Iron Infusions",
+   "pill": "Experienced GPs and nurses",
+   "kicker": "At Sunstate Family Practice",
+   "intro": [],
+   "image": "/assets/img/hero-iron.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Iron Infusions"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Intravenous (IV) iron infusions",
+   "body": [
+    {
+     "t": "p",
+     "html": "An intravenous (IV) iron infusion may be needed to restore iron levels in our body if they fall too low. Why? Because our body depends on iron to function. Iron is used to make haemoglobin – the part of our red blood cells that carries oxygen around our body. It is also important for muscle strength, energy and good mental function. If your iron levels are low, this may make you feel tired and not able to do normal daily activities (<a href=\"https://sunstatefamilypractice.com.au/feeling-tired-and-you-dont-know-why-it-could-be-iron-deficiency/\">Read our article on tiredness and iron deficiency</a>). As the amount of iron in the body falls even lower, the haemoglobin level drops below normal. This is known as iron deficiency anaemia and needs to be treated."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/live/2026-06-2149261069.webp",
+   "sideImage": "/assets/img/iron-drip.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "How is iron deficiency treated?",
+   "body": [
+    {
+     "t": "p",
+     "html": "The most common way to treat <a href=\"https://www.lifeblood.com.au/patients/reasons-for-a-transfusion/iron-deficiency\">iron deficiency</a> is to take iron by mouth as a tablet or liquid. This works well for most people and is usually tried first. Some people may need iron to be given straight into the body through a vein. This is called an Intravenous (IV) iron infusion. The iron is given through a needle and dripped (‘infused’) into your vein. Sometimes 2 iron infusions (given at least 1 week apart) are needed to fully top up iron stores. The infusion is made up of iron, not blood."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/iron-blood-results.webp",
+   "flip": true,
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "When might an iron infusion be needed?",
+   "body": [
+    {
+     "t": "p",
+     "html": "An iron infusion might be needed if you:"
+    },
+    {
+     "t": "p",
+     "html": "We have <a href=\"https://sunstatefamilypractice.com.au/our-team/\">doctors</a> who are experienced in performing Iron Infusions at our practice."
+    }
+   ],
+   "variant": "band",
+   "image": "/assets/img/live/2026-06-2148973461.webp",
+   "flip": false
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Signs your iron may be low",
+   "body": [
+    {
+     "t": "p",
+     "html": "Low iron develops slowly, so many people get used to the symptoms. Common signs include:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tiredness and lack of energy",
+      "Shortness of breath with everyday activity",
+      "Pale skin",
+      "Headaches or dizziness",
+      "Trouble concentrating"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "A simple blood test ordered by your GP can check your iron levels. Read more in our article <a href=\"/feeling-tired-and-you-dont-know-why-it-could-be-iron-deficiency/\">Feeling tired and you don’t know why? It could be iron deficiency</a>."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/visit-nurse.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/preventive-health/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Preventive Health",
+   "pill": "Health assessments are bulk billed",
+   "kicker": "At Sunstate Family Practice",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice staff adopt a proactive, collaborative, patient-centred approach to health care. Developing a good relationship with your GP and clinical care team leads to far better health outcomes. Our practice team is continuously engaged in quality improvement activities to identify gaps in care in order to improve patient outcomes to prevent chronic disease from developing."
+    }
+   ],
+   "image": "/assets/img/hero-preventive.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Preventive Health"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Unfortunately, chronic conditions are the leading cause of illness, disability and death in Australia and account for around 90% of all deaths. You can reduce your chance of developing chronic disease by reducing your exposure to modifiable risk factors. In other words, we can work together to ensure you live your best, most fullest life."
+    }
+   ],
+   "image": "/assets/img/live/2026-06-2150642423.webp",
+   "sideImage": "/assets/img/svc-preventive.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Preventive care at Sunstate",
+   "body": [
+    {
+     "t": "p",
+     "html": "Our GPs and nurses offer a range of checks and screening to pick up risks early:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Free Health Screening for 45-49 year olds",
+      "Free annual Health checks for over 75 year olds",
+      "Screening for early risk of Vascular/ Heart disease with Arterial Brachial Index",
+      "Spirometry",
+      "ECG’s",
+      "Skin cancer screening",
+      "Lifestyle modification",
+      "Weight loss advice"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Health assessments and Chronic Condition Management Plans are bulk billed Monday to Friday, 8am to 5pm. <a href=\"/fees/\">See our fees</a>."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/news-40s.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Make a plan with your GP",
+   "body": [
+    {
+     "t": "p",
+     "html": "Book a longer appointment for a health assessment so your GP has time to review your history, check your blood pressure, weight and blood tests, and agree on the screening that suits your age and risk."
+    },
+    {
+     "t": "p",
+     "html": "Our article <a href=\"/preventive-healthcare-checklist-2021/\">Preventive healthcare checklist</a> is a good place to start."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/life-older.webp",
+   "sideImage": "/assets/img/visit-nurse.webp",
+   "flip": false,
+   "tone": "mist"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/travel-medicine/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Travel Medicine",
+   "pill": "Book 6–8 weeks before you fly",
+   "kicker": "At Sunstate Family Practice",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Travel is so exciting, but it’s really important to remember to protect yourself and your family from contracting disease and infection. Around 1.5 million Australians fly overseas each year and unfortunately around half of those travellers experience medical problems while they are away."
+    }
+   ],
+   "image": "/assets/img/svc-travel.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Travel Medicine"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "You can avoid getting sick by being well prepared before you leave! Your individual needs are unique and complicated, which is why you require consultation with an experienced Travel Doctor Specialist. To ensure you stay fit and healthy, to enjoy your well earned holiday, consult with the Sunstate Family Practice Travel Clinic at least 6 weeks prior to departure. Bring your itinerary, your vaccination history (if you have it) and your date of departure and we will help ensure you Travel Safe and Stay Healthy."
+    },
+    {
+     "t": "p",
+     "html": "Here are some must read links for travellers:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"/why-vaccines-still-matter-for-you-and-your-family/\">Why vaccines still matter for you and your family</a>",
+      "<a href=\"https://www.smartraveller.gov.au/\">Smartraveller: the Australian Government's official travel advice</a>"
+     ]
+    }
+   ],
+   "image": "/assets/img/live/2026-06-1746.webp",
+   "sideImage": "/assets/img/family-beach.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Plan your travel appointment",
+   "body": [
+    {
+     "t": "p",
+     "html": "See a GP 6–8 weeks before you fly, as some vaccines need time to work or need more than one dose."
+    },
+    {
+     "t": "p",
+     "html": "Bring along:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Your travel itinerary, including the countries and regions you are visiting",
+      "Your vaccination history, if you have it",
+      "A list of your current medications",
+      "Details of any health conditions you are managing"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Your GP can talk you through vaccinations, medications to take with you and how to stay well while you are away."
+    }
+   ],
+   "variant": "checklist",
+   "image": "/assets/img/visit-nurse.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/svc-immunisation.webp"
+  }
+ ],
+ "/chronic-disease-management/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Chronic Disease Management",
+   "pill": "Management plans are bulk billed",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Chronic disease is one of Australia’s leading causes of illness, disability, and death. At Sunstate Family Practice &amp; Skin Cancer Clinic, our patient-centred, proactive, collaborative, approach to chronic disease management health care gives our patients the chance to reduce their exposure and risk to chronic conditions."
+    }
+   ],
+   "image": "/assets/img/svc-chronic.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Chronic Disease Management"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "The Australian Institute of Health and Welfare identifies <a href=\"https://www.health.gov.au/health-topics/chronic-conditions#:~:text=In%20Australia%2C%208%20common%20chronic%20conditions%20contribute%20to&amp;text=The%208%20conditions%20are%20arthritis,diabetes%2C%20and%20mental%20health%20conditions.\">8 major chronic diseases</a> affecting Australians. They are:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Arthritis",
+      "Asthma",
+      "Back Pain",
+      "Cancer",
+      "Cardiovascular diseases",
+      "Chronic Obstructive Pulmonary Disease",
+      "Diabetes",
+      "Mental Health conditions"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Your GP and clinical care team are here to help you and your family stay healthy so you can lead long healthy active lives. To book an appointment for a general health assessment or to discuss any health concerns please contact the clinic."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Phone us on <a href=\"tel:(07) 3207 7744\">(07) 3207 7744</a> or <a href=\"https://sunstatefamilypractice.com.au/make-an-appointment/\">Book Online.</a></strong>"
+    }
+   ],
+   "image": "/assets/img/live/2020-09-sunstate-chronic-disease.webp",
+   "sideImage": "/assets/img/news-chronic.webp"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "How we help you manage a chronic condition",
+   "body": [
+    {
+     "t": "h3",
+     "html": "A GP management plan",
+     "text": "A GP management plan"
+    },
+    {
+     "t": "p",
+     "html": "Your GP works with you to set goals for your condition and the care you need to reach them."
+    },
+    {
+     "t": "h3",
+     "html": "Team care arrangements",
+     "text": "Team care arrangements"
+    },
+    {
+     "t": "p",
+     "html": "Our nurses coordinate your care with allied health professionals and specialists, including Medicare rebateable referrals where you are eligible."
+    },
+    {
+     "t": "h3",
+     "html": "Regular reviews",
+     "text": "Regular reviews"
+    },
+    {
+     "t": "p",
+     "html": "We review your plan regularly so your care keeps up with your health."
+    },
+    {
+     "t": "p",
+     "html": "Health assessments and Chronic Condition Management Plans are bulk billed Monday to Friday, 8am to 5pm. <a href=\"/fees/\">See our fees</a>."
+    }
+   ],
+   "variant": "steps",
+   "image": "/assets/img/hands.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/thornlands-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Thornlands",
+   "pill": "Patients from Thornlands welcome",
+   "kicker": "Easy and Convenient Access For Patients From Thornlands",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Thornlands. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 10-minute drive from the centre of Thornlands. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/thornlands-doctors/#visit-doctors-from-thornlands\">visiting our doctors in Victoria Point from Thornlands</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-thornlands.webp",
+   "trail": [
+    {
+     "label": "Thornlands doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Thornlands",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Thornlands",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take the Cleveland Redland Bay Road (State Route 47). It is a 10-12 minute drive from the centre of Thornlands and there is ample parking available at the Victoria Point Shopping Centre. <a href=\"https://www.google.com/maps/dir/Thornlands+QLD,+Australia/Sunstate+Family+Practice,+Bunker+Road,+Victoria+Point+QLD,+Australia/@-27.5671862,153.2487534,14z/data=!4m14!4m13!1m5!1m1!1s0x6b9166583366bd81:0x502a35af3de9b20!2m2!1d153.266667!2d-27.55!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2791073!2d-27.5855277!3e0?hl=en-US\">Click here for directions from Thornlands</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 250",
+     "body": [
+      {
+       "t": "p",
+       "html": "This route towards Redland Bay Marina provides a convenient 8 minutes travel time from Thornlands to our practice. It is close to Victoria Point Central Platform 2. We are a one-minute walk away from the stop. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/250/outbound/\">View Route 250 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 272",
+     "body": [
+      {
+       "t": "p",
+       "html": "This is another convenient bus route travelling towards Victoria Point. The travel time is 12 minutes and the bus would leave you at the nearest stop Victoria Point Central Platform 2, from where our practice is a minute walk away. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/272/outbound/\">View Route 272 timetable.</a>"
+      },
+      {
+       "t": "p",
+       "html": "The good thing is both route 250 and route 272 bus services start on the same road in Thornlands every 30 minutes and drops you at the same stop near our practice, making it convenient to visit our doctors."
+      }
+     ]
+    },
+    {
+     "title": "Weekly Shopper Bus",
+     "body": [
+      {
+       "t": "p",
+       "html": "This only-Friday service is a direct return service between Thornlands and Victoria Point Shopping Centre. Early booking for this service is required and drops you near our medical practice. To book this transportation service, contact <a href=\"https://www.starcommunityservices.org.au/transport/\">Star Community Services.</a>"
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any rideshare cars, it ideally takes around 5 minutes to commute and the distance you would cover is about 5 km from or around Thornlands. The taxi ranks are on the eastern side of the shopping centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to ride a cycle to our practice, it will take around 17 minutes from Thornlands to our practice. This route is via Cleveland Redland Bay Rd, State Route 47. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://jp.translink.com.au/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment call the clinic or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Thornlands",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/cleveland-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Cleveland",
+   "pill": "Patients from Cleveland welcome",
+   "kicker": "Easy and Convenient Access For Patients From Cleveland",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Cleveland. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 12-minute drive from the centre of Cleveland. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/cleveland-doctors/#visit-doctors-from-cleveland\">visiting our doctors in Victoria Point from Cleveland</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-cleveland.webp",
+   "trail": [
+    {
+     "label": "Cleveland doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Cleveland",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Cleveland",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take the Cleveland Redland Bay Road (State Route 47). It is a 12-14 minute drive from the centre of Cleveland, and there is ample parking available at the Victoria Point Shopping Centre. <a href=\"https://www.google.com/maps/dir/Cleveland+Queensland+4163/Sunstate+Family+Practice,+Bunker+Road,+Victoria+Point+QLD,+Australia/@-27.5552612,153.2308908,13z/data=!3m2!4b1!5s0x6b91661473b4ceab:0x840c3e026fa1605!4m14!4m13!1m5!1m1!1s0x6b9166b856fb95e7:0x502a35af3de8510!2m2!1d153.2792833!2d-27.5251556!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2791073!2d-27.5855277!3e0?hl=en-US\">Click here for driving directions from Cleveland</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 250",
+     "body": [
+      {
+       "t": "p",
+       "html": "This route towards Redland Bay Marina from Middle Street, stop B, takes about 15 minutes travel time from Cleveland stop B to our practice. Our practice is close to Victoria Point Central Platform 2. We are a one-minute walk away from the stop. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/250/outbound/\">View Route 250 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 272",
+     "body": [
+      {
+       "t": "p",
+       "html": "This is another convenient bus route travelling towards Victoria Point from Middle Street, stop B. The travel time is 26 minutes and the bus would leave you at the nearest stop Victoria Point Central Platform 2, from where our practice is a minute walk away. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/272/outbound/\">View Route 272 timetable.</a>"
+      },
+      {
+       "t": "p",
+       "html": "The good thing is both route 250 and route 272 bus services start on the same road in Cleveland every 30 minutes and drops you at the same stop near our practice, making it convenient to visit our doctors."
+      }
+     ]
+    },
+    {
+     "title": "Weekly Shopper Bus",
+     "body": [
+      {
+       "t": "p",
+       "html": "This every second Friday service is a direct return service between Cleveland and Victoria Point Shopping Centre. Early booking for this service is required and drops you near our medical practice. To book this transportation service, contact <a href=\"https://www.starcommunityservices.org.au/transport/\">Star Community Services.</a>"
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any rideshare cars, it ideally takes around 12-14 minutes to commute and the distance you would cover is about 8-9 km from or around Cleveland. The taxi ranks are on the eastern side of the shopping centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 28 minutes from Cleveland. This route is via Cleveland Redland Bay Rd, State Route 47. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://haveyoursay.translink.com.au/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment call the clinic or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Cleveland",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/redland-bay-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Redland Bay",
+   "pill": "Patients from Redland Bay welcome",
+   "kicker": "Easy and Convenient Access For Patients From Redland Bay",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Redland Bay. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 7-minute drive from the centre of Redland Bay. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/redland-bay-doctors/#visit-doctors-from-redland-bay\">visiting our doctors in Victoria Point from Redland Bay</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-redland-bay.webp",
+   "trail": [
+    {
+     "label": "Redland Bay doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Redland Bay",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Redland Bay",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take the Cleveland Redland Bay Road (State Route 47). It is a 7-9 minute drive from the centre of Redland Bay, and there is ample parking available at the Victoria Point Shopping Centre. <a href=\"https://www.google.com.au/maps/dir/Redland+Bay+QLD/Sunstate+Family+Practice,+Bunker+Road,+Victoria+Point+QLD/@-27.5987747,153.2632191,14z/data=!3m2!4b1!5s0x6b91661473b4ceab:0x840c3e026fa1605!4m14!4m13!1m5!1m1!1s0x6b916f3d27537d01:0x502a35af3de9660!2m2!1d153.3030618!2d-27.6124586!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2791073!2d-27.5855277!3e0\">Click here for driving directions from Redland Bay</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 250",
+     "body": [
+      {
+       "t": "p",
+       "html": "This route, towards Victoria Point, takes a quick 9 minutes travel time from Broadwater Road at Redland Bay shops to our practice. Our practice is close to Victoria Point Central Platform 1. We are a one-minute walk away from the stop. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/250/inbound/\">View Route 250 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 282",
+     "body": [
+      {
+       "t": "p",
+       "html": "This is another convenient bus route travelling towards Victoria Point from Peel Street, near James Street at Redland Bay. The travel time is 13 minutes and the bus would leave you at Bunker Road at High Street Arrival Stop. This is basically in front of Victoria Point Shopping centre, where you cross the car park and will arrive at our practice; a very short distance. <a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/282/inbound/\">View Route 282 timetable.</a>"
+      },
+      {
+       "t": "p",
+       "html": "The good thing is both route 250 and route 282 bus services are very frequent, every 15 minutes in most cases, and stop close to our practice which makes it convenient to visit our doctors."
+      }
+     ]
+    },
+    {
+     "title": "Weekly Shopper Bus",
+     "body": [
+      {
+       "t": "p",
+       "html": "This every second Friday service is a direct return service between Redland Bay and Victoria Point Shopping Centre. Early booking for this service is required and drops you near our medical practice. To book this transportation service, contact <a href=\"https://www.starcommunityservices.org.au/transport/\">Star Community Services.</a>"
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any ride-share cars from Redland Bay, it will take about 7-10 minutes to commute and the distance you would cover is about 5 km from or around Redland Bay. The taxi ranks are on the eastern side of the shopping centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 15 minutes from Redland Bay. This route is via Cleveland Redland Bay Rd, State Route 47. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://jp.translink.com.au/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment call the clinic or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Redland Bay",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/capalaba-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Capalaba",
+   "pill": "Patients from Capalaba welcome",
+   "kicker": "Easy and Convenient Access For Patients From Capalaba",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Capalaba. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 14-minute drive from the centre of Capalaba. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/capalaba-doctors/#visit-doctors-from-capalaba\">visiting our doctors in Victoria Point from Capalaba</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-capalaba.webp",
+   "trail": [
+    {
+     "label": "Capalaba doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Capalaba",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Capalaba",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take Redland Bay (State Route 44) and Boundary Road (State Route 21). It is a 14-minute drive from the centre of Capalaba, and there is ample parking available at the Victoria Point Shopping Centre. <a href=\"https://goo.gl/maps/Joz2kznP2dQ9zhgi6\">Click here for driving directions from Capalaba</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 250",
+     "body": [
+      {
+       "t": "p",
+       "html": "The bus on route 250 leaves from Capalaba station, roughly every 30 minutes and heads towards Redland Bay with additional pickup points along Finucane Road. The bus trip to our medical practice takes approximately 40 minutes."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/250/outbound/\">View Route 250 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Routes 270",
+     "body": [
+      {
+       "t": "p",
+       "html": "The bus on Route 270 leaves from Capalabla station with additional pick up spots along Redland Bay Road. This bus route is quicker than Route 250, taking approximately 20 minutes to arrive at Victoria Point Central, and departs from Capalaba station on average every 20 minutes."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/270/outbound/\">View Route 270 timetable</a>."
+      },
+      {
+       "t": "p",
+       "html": "Both bus route services (250 and 270), operate frequently, and so, patients have the convenience of not having to wait long for public transport to take them to our practice. It is a short walk from the bus drop-off point at Victoria Point Central to Sunstate Family Practice &amp; Skin Cancer Clinic."
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any ride-share cars from Capalaba, it will take about 14 minutes to commute and the distance you would cover is about 11 -13 km from or around Capalaba. The taxi ranks are on the eastern side of Victoria Point Shopping Centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 39 minutes from Capalaba. This route is via Redland Bay Road, State Route 44 and Boundary Road, State Route 21. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://jp.translink.com.au/plan-your-journey/journey-planner/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment, call Sunstate Family Practice or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Capalaba",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/alexandra-hills-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Alexandra Hills",
+   "pill": "Patients from Alexandra Hills welcome",
+   "kicker": "Easy and Convenient Access From Alexandra Hills",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Alexandra Hills. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 14-minute drive from the centre of Alexandra Hills. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/alexandra-hills-doctors/#visit-doctors-from-alexandra-hills\">visiting our doctors in Victoria Point from Alexandra Hills</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-alexandra-hills.webp",
+   "trail": [
+    {
+     "label": "Alexandra Hills doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Alexandra Hills",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Alexandra Hills",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take Vienna Road and turn onto Redland Bay Road (State Route 44) before continuing along Boundary Road (State Route 21). The drive takes about 14 minutes from Alexandra Hills, and there is ample parking available when visiting our practice at the Victoria Point Shopping Centre. <a href=\"https://goo.gl/maps/oZ9s9TMuSsesVEdg8\">Click here for driving directions from Alexandra Hills</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 250",
+     "body": [
+      {
+       "t": "p",
+       "html": "Bus route 250 provides the quickest public transport journey to our practice from Alexandra Hills. The bus leaves from Finucane Road (near the intersection with Vienna and Allenby Roads), heading into Cleveland before making its journey down Cleveland-Redland Bay Road. The bus leaves every 30 minutes and stops at Victoria Point Central, which is a short walk to our practice."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/250/outbound/\">View Route 250 timetable</a>."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://www.google.com.au/maps/dir/Alexandra+Hills+Queensland/Sunstate+Family+Practice,+Behind+Cinema+at+Victoria+Point+Lakeside+Shopping+Centre+H16B%2F21,+25+Bunker+Rd,+Victoria+Point+QLD+4165/@-27.5339674,153.191516,13.35z/data=!3m1!5s0x6b91661473b4ceab:0x840c3e026fa1605!4m14!4m13!1m5!1m1!1s0x6b91676ccc241fdf:0x502a35af3de7e30!2m2!1d153.2258271!2d-27.5234744!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2791073!2d-27.5855277!3e3\">Other bus routes</a> are available, but include switching between services, which makes for a longer journey of an 60-75 minutes."
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any ride-share cars from Alexandra Hills, it will take about 14-16 minutes to commute and the distance you would cover is about 12 km from or around Alexandra Hills. The taxi ranks are on the eastern side of Victoria Point Shopping Centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 40 minutes from Alexandra Hills. This route is via Vienna Road, Redland Bay Road and Boundary Road (State Route 21). An alternative is via Cleveland-Redland Bay Road (State Route 47) which takes an equivalent amount of time as via Boundary Road. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://jp.translink.com.au/plan-your-journey/journey-planner/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment, call Sunstate Family Practice or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Alexandra Hills",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/wellington-point-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Wellington Point",
+   "pill": "Patients from Wellington Point welcome",
+   "kicker": "Easy and Convenient Access From Wellington Point",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Wellington Point. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 20-minute drive from the centre of Wellington Point. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/wellington-point-doctors/#visit-doctors-from-wellington-point\">visiting our doctors in Victoria Point from Wellington Point</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-wellington-point.webp",
+   "trail": [
+    {
+     "label": "Wellington Point doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Wellington Point",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Wellington Point",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "The shortest driving distance is via Cleveland-Redland Bay Road (State Route 47) before continuing along Boundary Road (State Route 21), although alternative driving options include via Wellington Street (State Route 46) or Redland Bay Road and Boundary Road (State Route 21) . All three options are a short 20-minute drive to the practice. When arriving at our practice, there is ample parking as we are located at Victoria Point Shopping Centre. <a href=\"https://goo.gl/maps/o8onAePySjvcNXb57\">Click here for driving directions from Wellington Point</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 255",
+     "body": [
+      {
+       "t": "p",
+       "html": "Bus route 255 picks passengers up from Birdale Road at Wellington Point Shops. Passengers then need to transfer at Middle Street, stop A to bus route 250 Middle Street, stop B. Travel time is approximately 1 hour."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/255/outbound/\">View Route 255 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Route 254",
+     "body": [
+      {
+       "t": "p",
+       "html": "Bus route 254 departs from Birkdale Road at Wellington Point Shops and heads to Capalaba where passengers will need to switch to bus 270 from Capalaba bus station arrival stop 2 for the remainder of the journey. The travel time via bus is about 1 hour."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/254/outbound/\">View Route 254 timetable</a>."
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any ride-share cars from Wellington Point, it will take about 20 minutes to commute and the distance you would cover is about 15 km from or around Wellington Point. The taxi ranks are on the eastern side of Victoria Point Shopping Centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 50 minutes from Wellington Point. This route is via Main Road (State Route 46) and Cleveland-Redland Bay Road (State Route 47). As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://jp.translink.com.au/plan-your-journey/journey-planner/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment, call Sunstate Family Practice or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Wellington Point",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/sheldon-doctors/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors near Sheldon",
+   "pill": "Patients from Sheldon welcome",
+   "kicker": "Easy and Convenient Access For Patients From Sheldon",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Our doctors proudly welcome and treat patients from Sheldon. Our medical practice is conveniently located at 127 Link Road, Victoria Point, QLD 4165, which is a short 14-minute drive from the centre of Sheldon. For your convenience, we provide this travel information for <a href=\"https://sunstatefamilypractice.com.au/sheldon-doctors/#visit-doctors-from-sheldon\">visiting our doctors in Victoria Point from Sheldon</a>."
+    }
+   ],
+   "image": "/assets/img/suburb-sheldon.webp",
+   "trail": [
+    {
+     "label": "Sheldon doctors"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceCardsSection",
+   "heading": "Our services",
+   "lead": [
+    {
+     "t": "p",
+     "html": "<strong>We have a wide range of GP services to care for you and your family</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide a wide range of medical services to support you and your entire family and help enhance your overall well-being. Our skin cancer service is one of the best in the area. For more information about our GP services, select the topics below."
+    }
+   ],
+   "services": [
+    "/skin-checks/",
+    "/ear-micro-suction/",
+    "/iron-infusions/",
+    "/preventive-health/",
+    "/travel-medicine/"
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "directionsSection",
+   "heading": "Getting here from Sheldon",
+   "lead": [
+    {
+     "t": "p",
+     "html": "Arriving at our practice is easy!"
+    }
+   ],
+   "from": "Sheldon",
+   "options": [
+    {
+     "title": "Driving",
+     "body": [
+      {
+       "t": "p",
+       "html": "Simply take Boundary Road (State Route 21). It is a 14-minute drive from the centre of Sheldon, and there is ample parking available at the Victoria Point Shopping Centre. <a href=\"https://www.google.com.au/maps/dir/Sheldon+QLD/Sunstate+Family+Practice,+Bunker+Road,+Victoria+Point+QLD/@-27.5654887,153.2598466,8429m/data=!3m2!1e3!5s0x6b91661473b4ceab:0x840c3e026fa1605!4m14!4m13!1m5!1m1!1s0x6b9167ff59d6fcf7:0x502a35af3de9850!2m2!1d153.1985315!2d-27.575608!1m5!1m1!1s0x6b91661470a43153:0xec03dae4c86b0ad7!2m2!1d153.2791073!2d-27.5855277!3e0\">Click here for driving directions from Sheldon</a>"
+      }
+     ]
+    },
+    {
+     "title": "Via Bus Routes 276, 279, 280 and 281",
+     "body": [
+      {
+       "t": "p",
+       "html": "These bus route, towards Victoria Point, take approximately 15 minutes travel time from Mount Cotton Road at Ney Road. The bus routes also pick passengers up along Mount Cotton road, and at Duncan Road Sports Fields. Our practice is close to Victoria Point Central Platform 2. We are a one-minute walk away from the bus stop."
+      },
+      {
+       "t": "p",
+       "html": "<a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/276/outbound/\">View Route 276 timetable</a>.<br><a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/279/outbound/\">View Route 279 timetable</a>.<br><a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/280/outbound/\">View Route 280 timetable</a>.<br><a href=\"https://jp.translink.com.au/plan-your-journey/timetables/bus/t/281/outbound/\">View Route 281 timetable</a>."
+      },
+      {
+       "t": "p",
+       "html": "The good thing is that there is only about an 11-minute wait between bus route services and by stopping close to our practice, it offers convenience for visiting our doctors."
+      }
+     ]
+    },
+    {
+     "title": "Taxi/rideshare",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you choose to travel by Taxi or any ride-share cars from Sheldon, it will take about 14 minutes to commute and the distance you would cover is about 11 km from or around Sheldon. The taxi ranks are on the eastern side of the shopping centre and are regularly available for service."
+      }
+     ]
+    },
+    {
+     "title": "Cycling",
+     "body": [
+      {
+       "t": "p",
+       "html": "If you decide to ride a bicycle to our practice, it will take about 38 minutes from Sheldon. This route is via Boundary Rd, State Route 21. As we are located within Victoria Point Shopping Centre, there are ample cycle stands to park your bikes conveniently."
+      },
+      {
+       "t": "p",
+       "html": "You can also reach us by finding your desired public transport mode by using the <a href=\"https://haveyoursay.translink.com.au/\">Translink Journey Planner</a>."
+      },
+      {
+       "t": "p",
+       "html": "To make an appointment call the clinic or Book Online"
+      },
+      {
+       "t": "button",
+       "text": "Ph: (07) 3207 7744",
+       "href": "tel:0732077744"
+      },
+      {
+       "t": "button",
+       "text": "BOOK ONLINE",
+       "href": "https://sunstatefamilypractice.com.au/make-an-appointment/"
+      }
+     ]
+    }
+   ],
+   "after": []
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "See a GP close to Sheldon",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/patient-consult.webp"
+  }
+ ],
+ "/our-team/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Doctors",
+   "pill": "A GP training practice since 2009",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Learn more about our skilled and friendly team of Victoria Point Doctors."
+    }
+   ],
+   "image": "/assets/img/team.webp",
+   "trail": [
+    {
+     "label": "Doctors"
+    }
+   ],
+   "quickBar": false
+  },
+  {
+   "_type": "teamSection",
+   "heading": "Sunstate Family Practice & Skin Cancer Clinic Doctors, Victoria Point QLD",
+   "lead": "Choose your doctor when you book online. Every GP at Sunstate shares our passion for long term preventative health care, and many trained here under Dr Ganter before returning to the practice."
+  },
+  {
+   "_type": "bannerSection",
+   "heading": "RACGP GP registrar training practice",
+   "text": "Sunstate Family practice & Skin Cancer Clinic is proud to be a GP training practice, supporting young doctors in the ways of being a good doctor.",
+   "image": "/assets/img/clinic-hallway.webp",
+   "linkLabel": "About Sunstate",
+   "linkHref": "/about-us/",
+   "button": false
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/about-us/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "About Sunstate Family Practice",
+   "pill": "AGPAL accredited",
+   "intro": [
+    {
+     "t": "p",
+     "html": "We provide a happy, caring and relaxed medical care environment for the whole family and have a wonderful team of General Practitioners who are ably supported by practice nurses and practice administration staff in a modern fully equipped practice."
+    }
+   ],
+   "image": "/assets/img/clinic-hallway.webp",
+   "trail": [
+    {
+     "label": "About Us"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Patients can expect to receive comprehensive and continuing, high-quality health care, in a state-of-the-art facility."
+    },
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice &amp; Skin Cancer Clinic, you will be treated by <a href=\"https://sunstatefamilypractice.com.au/our-team/\">GPs</a> who are experienced and have a keen interest in optimal patient health. We allow time for your concerns to be heard, and will work together with you in creating your healthier future."
+    }
+   ],
+   "image": "/assets/img/reception.webp",
+   "sideImage": "/assets/img/visit-nurse.webp"
+  },
+  {
+   "_type": "timelineSection",
+   "heading": "Our story",
+   "lead": "From one doctor to a team of GPs caring for multi-generational Redlands families.",
+   "events": [
+    {
+     "year": "1993",
+     "title": "Dr Ganter graduates",
+     "text": "After graduating from the University of Queensland, Dr Andrew Ganter works at Greenslopes and Gold Coast Hospitals, then runs his own practice in Gladstone for 10 years."
+    },
+    {
+     "year": "2009",
+     "title": "Sunstate opens",
+     "text": "Dr Andrew and Helen Ganter establish Sunstate Family Practice on 1 September 2009, offering quality GP care to patients and a supportive practice for other GPs."
+    },
+    {
+     "year": "2024",
+     "title": "A renovated home",
+     "text": "In November 2024 we moved into a renovated building with more consulting rooms and treatment areas."
+    },
+    {
+     "year": "Today",
+     "title": "A training practice",
+     "text": "Many of the registrars Dr Ganter has supervised have returned to work at Sunstate as part of our growing team."
+    }
+   ]
+  },
+  {
+   "_type": "localSection",
+   "heading": "Caring for the Redlands",
+   "body": [
+    {
+     "t": "p",
+     "html": "We provide medical services to <a href=\"https://en.wikipedia.org/wiki/Victoria_Point,_Queensland\">Victoria Point</a>, and <a href=\"https://en.wikipedia.org/wiki/Redland_City\">surrounding communities</a>, including:"
+    }
+   ],
+   "suburbs": [
+    "Thornlands",
+    "Cleveland",
+    "Redland Bay",
+    "Sheldon",
+    "Capalaba",
+    "Alexandra Hills",
+    "Wellington Point"
+   ],
+   "image": "/assets/img/coochiemudlo-aerial.webp",
+   "sideImage": "/assets/img/jetty-victoria-point.webp",
+   "sideImageAlt": "Victoria Point jetty at sunrise",
+   "captionTitle": "From the mainland to the bay islands",
+   "captionText": "Patients also join us from Mount Cotton, Ormiston, Birkdale, Cornubia, Carbrook, and Coochiemudlo, Macleay, Karragarra, Lamb and Russell Islands."
+  },
+  {
+   "_type": "contentSection",
+   "heading": "RACGP GP registrar training practice",
+   "body": [
+    {
+     "t": "p",
+     "html": "<strong>Sunstate Family practice &amp; Skin Cancer Clinic is proud to be a GP training practice, supporting young doctors in the ways of being a good doctor.</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice &amp; Skin Cancer Clinic is involved in the RACGP Registrar Training Program offering professional supervision and teaching to registrars in their final years of training. During a GP Registrar’s placement at Sunstate, they practice under the supervision of our Primary Supervisor Dr Ganter, and additional Supervisors Dr Vu and Dr Haller, who also enjoy sharing their knowledge and experience with young GPs. Registrar training placements commence in January each year, which is when our registrars sometimes need to move on from Sunstate to complete their training at another practice."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/life-midlife.webp",
+   "sideImage": "/assets/img/family-generations.webp",
+   "flip": true,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Appointments",
+   "body": [
+    {
+     "t": "p",
+     "html": "We allow 15 minutes for standard appointments. To maintain our quality of service and minimise wait times, ensure you request a long appointment (30 mins) for more than one issue."
+    },
+    {
+     "t": "p",
+     "html": "Please inform the reception staff if you are having a procedure, skin check, immunisation, full medical or if more than one of your family members need to be seen. To enable appropriate triage, please inform reception staff if you are unwell, experiencing chest pain or any other urgent problem."
+    },
+    {
+     "t": "p",
+     "html": "Our practice goes to all lengths to ensure that appointments run on time but emergencies make this unavoidable at times."
+    },
+    {
+     "t": "p",
+     "html": "Please advise our reception staff if an interpreter is required for your appointment."
+    },
+    {
+     "t": "p",
+     "html": "Make an appointment by calling <a href=\"tel:0732077744\">(07) 3207 7744</a> or book online using the system above."
+    },
+    {
+     "t": "p",
+     "html": "If you have an urgent problem please let us know and we will fit you in accordingly."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/team.webp",
+   "flip": false,
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Home visits",
+   "body": [
+    {
+     "t": "p",
+     "html": "Home visits are conducted within a 2km radius of the practice for patients whose condition prevents them from attending the surgery. Home visits are not bulk billed."
+    }
+   ],
+   "variant": "band",
+   "image": "/assets/img/reception-question.webp",
+   "flip": true
+  },
+  {
+   "_type": "contentSection",
+   "heading": "After hours",
+   "body": [
+    {
+     "t": "p",
+     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on 134-100 (Home Doctor). After hours care is also available at the Redlands Public Hospital <strong>3488 3111 and at the Redlands Satellite Hospital Minor Injuries &amp; Illness clinic located at Redland Bay, 8am – 10pm 7 days a week</strong>. <strong><a href=\"#\">Private emergency care is available at South Brisbane Mater Private 3163 8111 and Greenslopes Private Hospital</a> <a href=\"tel:33947111\">3394 7111</a></strong>."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/hands.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Fees & billing arrangements",
+   "body": [
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice &amp; Skin Cancer Clinic, we are committed to providing the highest standard of medical care for our community. We also understand that the cost of healthcare can be challenging, and we are mindful of the impact that out-of-pocket fees have on families and individuals."
+    },
+    {
+     "t": "p",
+     "html": "From 15 October 2026, our fee schedule has been adjusted to help us maintain the level of service you expect."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The standard consultation fee (Medicare item 23) is $109 for all patients.",
+      "Children aged 12 and under will be bulk billed for consultations between 8am &amp; 5pm, Monday to Friday (excluding Telehealth).",
+      "Outside these times (before 8am and after 5pm weekdays and on Saturdays), children aged 12 &amp; under will be billed at the standard fee.",
+      "Patients aged 13 years and older will be charged the standard fee."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "We are pleased to return to bulk billing for younger children during regular weekday hours, but we want to be transparent: this arrangement may not be able to continue indefinitely. Future bulk billing availability will depend on any changes the government makes to Medicare rebates and the sustainability of our practice costs."
+    },
+    {
+     "t": "p",
+     "html": "We will keep you informed of any further changes as they arise and encourage you to speak with our reception team if you have any questions about rebates, fees or payment options. We strongly advise that all couples and families register for the Medicare Safety Net to minimise your out-of-pocket expenses."
+    },
+    {
+     "t": "p",
+     "html": "We greatly value the trust you place in us to care for you and your family, and thank you for your ongoing support as we continue to provide quality healthcare to our community."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/visit-frontdesk.webp",
+   "sideImage": "/assets/img/patient-consult.webp",
+   "flip": true,
+   "tone": "mist"
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/our-services/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Our Services",
+   "pill": "Care for every stage of life",
+   "kicker": "Proudly providing Medical Services to Victoria Point, QLD",
+   "intro": [
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice we provide all General Medical advice and treatment. We have <a href=\"https://sunstatefamilypractice.com.au/total-body-photography-victoria-point/\">State-of-the-art equipment to aid in skin cancer detection/screening</a> and a highly skilled team of <a href=\"https://sunstatefamilypractice.com.au/our-team/\">doctors</a> and support staff to help our patients with their healthcare needs."
+    }
+   ],
+   "image": "/assets/img/hero-children.webp",
+   "trail": [
+    {
+     "label": "Our Services"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "featuredServicesSection",
+   "heading": "Featured services",
+   "lead": "Learn more about the services our patients ask about most."
+  },
+  {
+   "_type": "serviceListSection",
+   "heading": "Proudly providing medical services to Victoria Point, QLD",
+   "intro": "We provide all General Medical advice and treatment, including:",
+   "image": "/assets/img/life-baby.webp",
+   "items": [
+    {
+     "label": "Child health"
+    },
+    {
+     "label": "Vaccinations"
+    },
+    {
+     "label": "General check-ups"
+    },
+    {
+     "label": "Skin cancer treatments",
+     "href": "/skin-checks/"
+    },
+    {
+     "label": "Total Body Mapping (TBM)",
+     "href": "/total-body-mapping-victoria-point/"
+    },
+    {
+     "label": "Skin cancer screening",
+     "href": "/skin-checks/"
+    },
+    {
+     "label": "Women’s health"
+    },
+    {
+     "label": "Men’s health"
+    },
+    {
+     "label": "Travel health & Immunisations",
+     "href": "/travel-medicine/"
+    },
+    {
+     "label": "Free Health Screening for 45-49 year olds"
+    },
+    {
+     "label": "Management of chronic disease",
+     "href": "/chronic-disease-management/"
+    },
+    {
+     "label": "Practical couple and parenting advice"
+    },
+    {
+     "label": "Treatment of depression and anxiety"
+    },
+    {
+     "label": "Pre-employment Medicals"
+    },
+    {
+     "label": "Weight loss advice"
+    },
+    {
+     "label": "Evidence-based complementary medicines"
+    },
+    {
+     "label": "Excision of minor skin cancer lesions and minor procedures"
+    },
+    {
+     "label": "Free annual Health checks for over 75 year olds"
+    },
+    {
+     "label": "Plastering and treatment of minor fractures"
+    },
+    {
+     "label": "Mental Health"
+    },
+    {
+     "label": "Driver’s licence medicals"
+    },
+    {
+     "label": "Preventative Health",
+     "href": "/preventive-health/"
+    },
+    {
+     "label": "Spirometry"
+    },
+    {
+     "label": "ECG’s"
+    },
+    {
+     "label": "Screening for early risk of Vascular/ Heart disease with Arterial Brachial Index"
+    },
+    {
+     "label": "Venesections"
+    },
+    {
+     "label": "Commercial driver’s license medicals"
+    },
+    {
+     "label": "Iron Infusion",
+     "href": "/iron-infusions/"
+    },
+    {
+     "label": "Microscopic ear suction",
+     "href": "/ear-micro-suction/"
+    },
+    {
+     "label": "Lifestyle modification"
+    }
+   ]
+  },
+  {
+   "_type": "doctorsSection",
+   "heading": "Meet our doctors",
+   "lead": "An experienced and caring team of doctors who put your health and wellbeing first."
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book an appointment",
+   "text": "To make an appointment call the clinic or Book Online.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/faqs/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Frequently Asked Questions",
+   "pill": "Call us on (07) 3207 7744",
+   "intro": [
+    {
+     "t": "p",
+     "html": "<strong>Got Questions?</strong> Find the answers to the most common enquiries that we receive."
+    }
+   ],
+   "image": "/assets/img/reception-question.webp",
+   "trail": [
+    {
+     "label": "FAQs"
+    }
+   ],
+   "quickBar": false
+  },
+  {
+   "_type": "faqListSection",
+   "after": [
+    {
+     "t": "p",
+     "html": "If your question is not answered here, or you require further information, please do not hesitate to contact our medical practice on <a href=\"tel:07-3207-7744\">07 3207 7744</a>."
+    }
+   ],
+   "image": "/assets/img/patient-consult.webp",
+   "image2": "/assets/img/life-older.webp"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/contact-us/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Contact Us",
+   "pill": "Book online any time",
+   "intro": [
+    {
+     "t": "p",
+     "html": "To book an appointment, contact us at: <a href=\"tel:07 3207 7744\">(07) 3207 7744</a>"
+    }
+   ],
+   "image": "/assets/img/reception-question.webp",
+   "trail": [
+    {
+     "label": "Contact Us"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "contactCardsSection",
+   "heading": "Call or visit",
+   "body": [
+    {
+     "t": "p",
+     "html": "In case of emergency ring <a href=\"tel:000\">000</a><br>Our after hours facility is Hello Home Doctor Service <strong>134-100 (Home Doctor)</strong>."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Fax:</strong> (07)3207 7755"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Location:</strong><br><a href=\"https://maps.google.com/maps?ll=-27.585528,153.279107&amp;z=13&amp;t=m&amp;hl=en-US&amp;gl=US&amp;mapclient=embed&amp;cid=17006677294030981847\">127 Link Road, Victoria Point, QLD 4165</a>"
+    }
+   ]
+  },
+  {
+   "_type": "contactFormSection",
+   "heading": "Send us a message"
+  },
+  {
+   "_type": "imageTextSection",
+   "heading": "Your rights",
+   "body": [
+    {
+     "t": "p",
+     "html": "Whilst we endeavour to provide the highest quality health care and services, if you have any concerns, we would like to hear about it. Please ask to speak to the Practice Manager or discuss with your doctor. You could request a feedback form and use the Suggestion Box, or contact the Practice Manager directly via phone: <a href=\"tel:3207 7744\">3207 7744</a> or email: <a href=\"mailto:manager@sunstatefamilypractice.com.au\">manager@sunstatefamilypractice.com.au</a>"
+    },
+    {
+     "t": "p",
+     "html": "If you would like to seek further advice or feel that your concerns have not been resolved by the practice, you can contact:"
+    },
+    {
+     "t": "p",
+     "html": "Office of the Health Ombudsman<br>Telephone: <a href=\"tel:133 646\">133 646</a><br>Web: <a href=\"https://www.oho.qld.gov.au\">www.oho.qld.gov.au</a>"
+    },
+    {
+     "t": "p",
+     "html": "Members of the public may make a notification to the Australian Health Practitioner Regulation Agency (AHPRA) <a href=\"https://www.ahpra.gov.au\">www.ahpra.gov.au</a>, about the conduct, health or performance of a practitioner."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"https://sunstatefamilypractice.com.au/wp-content/uploads/2026/04/Email-Policy-for-website-short-version-.pdf\">Download our Email Policy</a>"
+     ]
+    }
+   ],
+   "image": "/assets/img/hands.webp"
+  }
+ ],
+ "/make-an-appointment/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Book an Appointment Online",
+   "pill": "New patients welcome",
+   "intro": [
+    {
+     "t": "p",
+     "html": "To book online, either select a provider from the list below or click the “Book Appointment” button to view all available appointment types."
+    }
+   ],
+   "image": "/assets/img/booking-phone.webp",
+   "trail": [
+    {
+     "label": "Book an Appointment"
+    }
+   ],
+   "quickBar": false
+  },
+  {
+   "_type": "bookingSection",
+   "intro": [
+    {
+     "t": "p",
+     "html": "<strong>Please note:</strong> Total Body Mapping appointments can be booked via the “Book Appointment” button."
+    }
+   ],
+   "linksTitle": "Useful links",
+   "links": [
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"https://www.hotdoc.com.au/forms/sunstate-family-practice-new-patient-registration-form\">New Patient Registration Form</a>",
+      "<a href=\"https://sunstatefamilypractice.com.au/wp-content/uploads/2025/10/NEW-TOR-Transfer-Medical-Records.pdf\">Download Transfer of Medical Records Form</a>",
+      "<a href=\"/fees/\">View our fees</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Appointments",
+   "body": [
+    {
+     "t": "p",
+     "html": "We allow 15 minutes for standard appointments. To maintain our quality of service and minimise wait times, ensure you request a long appointment (30 mins) for more than one issue."
+    },
+    {
+     "t": "p",
+     "html": "Please inform the reception staff if you are having a procedure, skin check, immunisation, full medical or if more than one of your family members need to be seen. To enable appropriate triage, please inform reception staff if you are unwell, experiencing chest pain or any other urgent problem."
+    },
+    {
+     "t": "p",
+     "html": "Our practice goes to all lengths to ensure that appointments run on time but emergencies make this unavoidable at times.<br>Please advise our reception staff if an interpreter is required for your appointment."
+    },
+    {
+     "t": "p",
+     "html": "Make an appointment by calling <a href=\"tel:0732077744\">(07) 3207 7744</a> or book online using the system above."
+    },
+    {
+     "t": "p",
+     "html": "If you have an urgent problem please let us know and we will fit you in accordingly."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/visit-frontdesk.webp",
+   "sideImage": "/assets/img/clinic-hallway.webp",
+   "flip": false,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Home visits",
+   "body": [
+    {
+     "t": "p",
+     "html": "Home visits are conducted within a 2km radius of the practice for patients whose condition prevents them from attending the surgery. Home visits are not bulk billed."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/life-older.webp",
+   "flip": true,
+   "tone": "mist"
+  },
+  {
+   "_type": "contentSection",
+   "heading": "After hours",
+   "body": [
+    {
+     "t": "p",
+     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on <strong>134-100 (Home Doctor)</strong>. After hours care is also available at the Redlands Public Hospital <a href=\"tel:3488 3111\">3488 3111. Private emergency care is available at South Brisbane Mater Private</a><a href=\"tel:3163 8111\">3163 8111</a><a href=\"tel:3488 3111\">and Greenslopes Private Hospital</a><a href=\"tel:3394 7111\">3394 7111</a><a href=\"tel:3488 3111\">.</a>"
+    }
+   ],
+   "variant": "band",
+   "image": "/assets/img/reception.webp",
+   "flip": false
+  },
+  {
+   "_type": "contentSection",
+   "heading": "Fees & billing arrangements",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is a private billing practice. If you pay with a debit card, your Medicare rebate can be processed on the spot and paid back the same day. Fees are determined by the length of consultation and procedure performed. Children 12 years and under are bulk billed for standard GP consultations between 8am and 5pm Monday to Friday (excluding telehealth), and DVA Gold Card holders are bulk billed. Our Current Schedule of Fees is based on the AMA fee structure and is available at reception and <a href=\"/fees/\">on our Fees page</a>."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/team.webp",
+   "flip": true,
+   "tone": "white"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/careers/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Careers",
+   "pill": "RACGP training practice",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Join a supportive GP training practice in Victoria Point. View current opportunities for doctors, nurses and reception staff at Sunstate Family Practice."
+    }
+   ],
+   "image": "/assets/img/careers-nurse.webp",
+   "trail": [
+    {
+     "label": "Careers"
+    }
+   ],
+   "quickBar": false
+  },
+  {
+   "_type": "jobsSection",
+   "heading": "Current opportunities",
+   "lead": "Sunstate was established in 2009 and has grown into a thriving general practice. We are committed to nurturing a friendly, relaxed and professional team culture.",
+   "email": "manager@sunstatefamilypractice.com.au",
+   "jobs": [
+    {
+     "title": "REGISTERED NURSE",
+     "body": [
+      {
+       "t": "p",
+       "html": "About the business and the role <strong>About Us</strong><br><br> Sunstate was established in 2009 and, since then has grown to a thriving General Practice with 9 GPs. We are a registrar training practice committed to providing a comprehensive, proactive, high-quality health service using a systematic approach to chronic disease management and preventative health care.<br><br> <strong>Job tasks and responsibilities</strong><br><br> <strong>Treatment room + CDM Nurse</strong><br><br> We require a dynamic nurse to join our dedicated nursing team to perform all aspects of General Practice including but not limited to:Sterilisation and infection controlCold Chain managementHotDoc Recall and RemindersCare PlansHealth AssessmentsChronic Disease ManagementPatient Education &amp; Health PromotionEar syringingECG &amp; ABI DopplerNIP and Travel vaccinationsVenesectionDressingsRegistrar trainingPromotion of Sunstate ServicesCompliance 5th Edition RACGP StandardsCompliance Sunstate Policy and Procedures <strong>Skills and experience</strong><br><br> The successful candidate will possess well-developed communication skills and a caring, calm and highly organised approach. Familiarity and understanding of CDM and preventative health MBS items, and experience performing high-quality care plans and health assessments is highly regarded but not essential. This position would also suit a new graduate who is interested in specialising in general practice. Reporting to the Nurse Team Leader, this role entails working both autonomously and as part of a collaborative team of doctors, nurses and administration staff.<br><br> <strong>Advantageous</strong>Experience using Cubiko, Hotdoc, Best Practice, Microsoft Office SuiteInvolvement in CDM programs, Continuing Quality Improvement activities, CDM Clinics <strong>Job benefits and perks</strong><br><br> <strong>SUNSTATE CULTURE</strong><br><br> We pride ourselves on upholding our reputation as an Employer of Choice. In your role, you will be supported by the practice owners, practice manager, doctors, allied health, reception staff and Nurse Team Leader. CPD activities are arranged in-house for your convenience. Regular clinical and team meetings are scheduled to optimise workflow and ensure a collaborative approach is applied to all improvement activities in order to achieve the best possible outcomes for our patients. Opportunities will be regularly provided to discuss any workplace matters including job satisfaction. Management's 'open door' policy encourages a healthy and positive team culture by giving everyone a voice.<br><br> <strong>Signature Behaviours</strong>Patient CentredEmpatheticInclusiveGratitudeGreat attitudeTeam workRespectSolution oriented Terms are negotiable for the successful applicant. Approx 20 hours per week (3-4 days) to start + extra hours to cover nurse team leave available. Above award pay rate commensurate with skills, qualifications and experience.<br><br> This role would suit a practice nurse who is ready to step up into a more diverse and rewarding role or a new graduate keen to learn all things General Practice. This is a unique opportunity to grow and learn in a very supportive environment.<br><br> Apply in writing to Melinda Mackie (Practice Manager):<br><br> Email: <a href=\"mailto:manager@sunstatefamilypractice.com.au\">manager@sunstatefamilypractice.com.au</a><br> Phone: <a href=\"tel:07 3207 7744\">07 3207 7744</a>"
+      }
+     ]
+    },
+    {
+     "title": "VR GP Position – Full time/Part time",
+     "body": [
+      {
+       "t": "p",
+       "html": "Sunstate Family Practice &amp; Skin Cancer Clinic is a well-established, busy, innovative, private billing GP owned practice, located at Victoria Point, opposite the YMCA.<br><br> We are committed to nurturing a friendly, relaxed &amp; professional team culture.<br><br> Our GP practice owner, Dr Andrew Ganter, is an experienced GP Registrar Supervisor so this position would suit an early career GP seeking a supportive continuous learning environment OR an experienced GP interested in being involved in Registrar Supervision.<br><br> Sunstate GPs are very well supported by a collaborative team including their peers, an experienced Practice Manager and their highly effective reception and nursing teams.<br><br> Our team delivers a non-corporate, high quality care model of service provision, with a traditional family practice approach, incorporating all the innovative technology currently available on the market to maximise performance and income for doctors and staff.<br><br> Established systems for chronic disease management utilise a spacious well-equipped treatment room, and Care Plan Nurse room, to help make your day run smoothly.<br><br> A full private paying patient base is immediately available for at least one or two doctors, working full or part time.<br><br> Phone Melinda Mackie 3207 7744 or 0402 468 442 or email <a href=\"mailto:manager@sunstatefamilypractice.com.au\">manager@sunstatefamilypractice.com.au</a>"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "bannerSection",
+   "heading": "Don’t see your role?",
+   "text": "We’re always happy to hear from doctors, nurses and administration staff who share our values. Send your CV to our Practice Manager.",
+   "image": "/assets/img/team.webp",
+   "linkLabel": "Email the Practice Manager",
+   "linkHref": "mailto:manager@sunstatefamilypractice.com.au",
+   "button": true
+  }
+ ],
+ "/patient-feedback-survey/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "2026 Patient Feedback Survey",
+   "pill": "Thank you for your feedback",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Thank you to everyone who completed our recent Patient Satisfaction Survey. We run this survey every year, and we welcome your feedback at any time. We value your feedback and use it to continually improve the care and service we provide."
+    }
+   ],
+   "image": "/assets/img/reception-question.webp",
+   "trail": [
+    {
+     "label": "About",
+     "href": "/about-us/"
+    },
+    {
+     "label": "Patient Feedback"
+    }
+   ],
+   "quickBar": false
+  },
+  {
+   "_type": "highlightsSection",
+   "heading": "What we’re doing well",
+   "intro": [
+    {
+     "t": "p",
+     "html": "We’re pleased that many patients told us we are exceeding expectations in the following areas:"
+    }
+   ],
+   "list": [
+    {
+     "t": "ul",
+     "items": [
+      "Ease of making an appointment (online, by phone and in person)",
+      "Time available during consultations, including access to longer appointments when required",
+      "Comfortable and welcoming waiting areas and consulting rooms",
+      "Doctors and staff who listen, communicate well and make patients feel safe expressing their concerns",
+      "Overall quality of care"
+     ]
+    }
+   ],
+   "after": [
+    {
+     "t": "p",
+     "html": "We’re especially proud that so many of you said you would recommend Sunstate Family Practice &amp; Skin Cancer Clinic to your family and friends."
+    }
+   ]
+  },
+  {
+   "_type": "areasSection",
+   "heading": "You told us we could improve in these areas:",
+   "lead": [],
+   "areas": [
+    {
+     "title": "Seeing your preferred GP",
+     "body": [
+      {
+       "t": "p",
+       "html": "We know how important it is to see the doctor you know and trust. While our reception team always offers appointments with your usual GP, some of our doctors are booked several weeks or months in advance."
+      },
+      {
+       "t": "p",
+       "html": "<strong>What we’re doing:</strong>"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Increasing availability where possible so doctors can see more of their own patients for urgent concerns.",
+        "Encouraging patients to book routine appointments well in advance to secure their preferred doctor, day and time.",
+        "Ensuring continuity of care through clinical handover when your usual GP is unavailable. If needed, another doctor at the practice can safely assist you."
+       ]
+      }
+     ],
+     "image": "/assets/img/doctors/chau-vu.webp"
+    },
+    {
+     "title": "Understanding our fees",
+     "body": [
+      {
+       "t": "p",
+       "html": "Although this was one of our most improved areas, we recognise there is still some confusion regarding after-hours fees and procedure costs."
+      },
+      {
+       "t": "p",
+       "html": "<strong>What we’re doing:</strong>"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Continuing to provide fee information on our website and at reception.",
+        "Ensuring patients are advised of applicable after-hours surcharges when booking.",
+        "Reinforcing our fee policy with nurses, doctors and all team members.",
+        "Investigating additional prompts during the online booking process to better inform patients of any fees before confirming an appointment."
+       ]
+      }
+     ],
+     "image": "/assets/img/visit-frontdesk.webp"
+    },
+    {
+     "title": "Waiting times",
+     "body": [
+      {
+       "t": "p",
+       "html": "While waiting times have improved, we understand that delays can still occur, particularly when doctors are managing unexpected emergencies or patients with complex health needs."
+      },
+      {
+       "t": "p",
+       "html": "<strong>What we’re doing:</strong>"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Reviewing appointment schedules to improve access for urgent, preventative and chronic disease appointments.",
+        "Review and adjust appointment templates for doctors who run behind at times due to the complexity of their consultations."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>How you can help:</strong>"
+      },
+      {
+       "t": "ul",
+       "items": [
+        "Book routine appointments 1-2 weeks in advance where possible.",
+        "Ask to be placed on our cancellation list if you would like an earlier appointment.",
+        "Please provide as much notice as possible if you need to cancel your appointment so another patient can be seen.",
+        "If you have more than one issue to discuss, please book a longer appointment. This helps your GP provide you with the best possible care while keeping appointments running on time."
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Your ongoing relationship with your GP is important to us. Sometimes multiple health concerns are best managed over more than one consultation to ensure each issue receives the attention it deserves."
+      }
+     ],
+     "image": "/assets/img/reception.webp"
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "We welcome your feedback",
+   "body": [
+    {
+     "t": "p",
+     "html": "Your feedback helps us continue to improve."
+    },
+    {
+     "t": "p",
+     "html": "You can provide feedback at any time by:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Speaking with your doctor or any member of our team.",
+      "Using the Suggestion Box located in the waiting room.",
+      "Contacting the Practice Manager on <a href=\"tel:0732077744\">(07) 3207 7744</a> or <a href=\"mailto:manager@sunstatefamilypractice.com.au\">manager@sunstatefamilypractice.com.au</a>."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Thank you for helping us provide the best possible care for our community."
+    }
+   ],
+   "image": "/assets/img/hands.webp",
+   "tone": "white"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/terms/": [
+  {
+   "_type": "heroSection",
+   "variant": "plain",
+   "title": "Terms of Use",
+   "trail": [
+    {
+     "label": "Terms of Use"
+    }
+   ]
+  },
+  {
+   "_type": "textSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "<strong>PLEASE READ! sunstatefamilypractice.com.au/ REQUIRES CONSIDERATION FOR AND AS A CONDITION OF ALLOWING YOU ACCESS.</strong>"
+    },
+    {
+     "t": "p",
+     "html": "READING AND ACCEPTING THE TERMS OF USE AND READING AND ACCEPTING THE PROVISIONS OF THE PRIVACY POLICY OF sunstatefamilypractice.com.au/ ARE REQUIRED CONSIDERATIONS FOR sunstatefamilypractice.com.au/ GRANTING YOU THE RIGHT TO VISIT, READ OR INTERACT WITH IT."
+    },
+    {
+     "t": "p",
+     "html": "ALL PERSONS ARE DENIED ACCESS TO THIS SITE UNLESS THEY READ AND ACCEPT THE TERMS OF USE AND THE PRIVACY POLICY."
+    },
+    {
+     "t": "p",
+     "html": "<em>BY VIEWING, VISITING, USING, OR INTERACTING WITH sunstatefamilypractice.com.au/ OR WITH ANY BANNER, POP-UP, OR ADVERTISING THAT APPEARS ON IT, YOU ARE AGREEING TO ALL THE PROVISIONS OF THIS TERMS OF USE POLICY AND THE PRIVACY POLICY OF sunstatefamilypractice.com.au/ .</em>"
+    },
+    {
+     "t": "p",
+     "html": "<em>ALL PERSONS UNDER THE AGE OF 18 ARE DENIED ACCESS TO sunstatefamilypractice.com.au/ . IF YOU ARE UNDER 18 YEARS OF AGE, IT IS UNLAWFUL FOR YOU TO VISIT, READ, OR INTERACT WITH sunstatefamilypractice.com.au/ OR ITS CONTENTS IN ANY MANNER. sunstatefamilypractice.com.au/ SPECIFICALLY DENIES ACCESS TO ANY INDIVIDUAL THAT IS COVERED BY THE CHILD ONLINE PRIVACY ACT (COPA) OF 1998.</em>"
+    },
+    {
+     "t": "p",
+     "html": "<em>sunstatefamilypractice.com.au/ RESERVES THE RIGHT TO DENY ACCESS TO ANY PERSON OR VIEWER FOR ANY REASON. UNDER THE TERMS OF THE PRIVACY POLICY, WHICH YOU ACCEPT AS A CONDITION FOR VIEWING, sunstatefamilypractice.com.au/ IS ALLOWED TO COLLECT AND STORE DATA AND INFORMATION FOR THE PURPOSE OF EXCLUSION AND FOR MANY OTHER USES.</em>"
+    },
+    {
+     "t": "p",
+     "html": "<em>THE TERMS OF USE AGREEMENT MAY CHANGE FROM TIME TO TIME. VISITORS HAVE AN AFFIRMATIVE DUTY, AS PART OF THE CONSIDERATION FOR PERMISSION TO VIEW sunstatefamilypractice.com.au/, TO KEEP THEMSELVES INFORMED OF CHANGES.</em>"
+    },
+    {
+     "t": "p",
+     "html": "<strong>PARTIES TO THE TERMS OF USE AGREEMENT</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitors, viewers, users, subscribers, members, affiliates, or customers, collectively referred to herein as “Visitors,” are parties to this agreement. The website and its owners and/or operators are parties to this agreement, herein referred to as “Website.”"
+    },
+    {
+     "t": "p",
+     "html": "<strong>USE OF INFORMATION FROM THIS WEBSITE</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Unless you have entered into an express written contract with this website to the contrary, visitors, viewers, subscribers, members, affiliates, or customers have no right to use this information in a commercial or public setting; they have no right to broadcast it, copy it, save it, print it, sell it, or publish any portions of the content of this website. By viewing the contents of this website you agree this condition of viewing and you acknowledge that any unauthorized use is unlawful and may subject you to civil or criminal penalties. Again, Visitor has no rights whatsoever to use the content of, or portions thereof, including its databases, invisible pages, linked pages, underlying code, or other intellectual property the site may contain, for any reason for any use whatsoever. Nothing. Visitor agrees to liquidated damages in the amount of USD $100,000 in addition to costs and actual damages for breach of this provision. Visitor warrants that he or she understands that accepting this provision is a condition of viewing and that viewing constitutes acceptance."
+    },
+    {
+     "t": "p",
+     "html": "<strong>OWNERSHIP OF WEBSITE OR RIGHT TO USE, SELL, PUBLISH CONTENTS OF THIS WEBSITE</strong>"
+    },
+    {
+     "t": "p",
+     "html": "The website and its contents are owned or licensed by the website. Material contained on the website must be presumed to be proprietary and copyrighted. Visitors have no rights whatsoever in the site content. Use of website content for any reason is unlawful unless it is done with express contract or permission of the website."
+    },
+    {
+     "t": "p",
+     "html": "<strong>HYPERLINKING TO SITE, CO-BRANDING, “FRAMING” AND REFERENCING SITE PROHIBITED</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Unless expressly authorized by website, no one may hyperlink this site, or portions thereof, (including, but not limited to, logotypes, trademarks, branding or copyrighted material) to theirs for any reason. Further, you are not allowed to reference the url (website address) of this website in any commercial or non-commercial media without express permission, nor are you allowed to ‘frame’ the site. You specifically agree to cooperate with the Website to remove or de-activate any such activities and be liable for all damages. You hereby agree to liquidated damages of USD $100,000.00 plus costs and actual damages for violating this provision."
+    },
+    {
+     "t": "p",
+     "html": "<strong>DISCLAIMER FOR CONTENTS OF SITE</strong>"
+    },
+    {
+     "t": "p",
+     "html": "The website disclaims any responsibility for the accuracy of the content of this website. Visitors assume the all risk of viewing, reading, using, or relying upon this information. Unless you have otherwise formed an express contract to the contrary with the website, you have no right to rely on any information contained herein as accurate. The website makes no such warranty."
+    },
+    {
+     "t": "p",
+     "html": "<strong>DISCLAIMER FOR HARM CAUSED TO YOUR COMPUTER OR SOFTWARE FROM INTERACTING WITH THIS WEBSITE OR ITS CONTENTS. VISITOR ASSUMES ALL RISK OF VIRUSES, WORMS, OR OTHER CORRUPTING FACTORS.</strong>"
+    },
+    {
+     "t": "p",
+     "html": "The website assumes no responsibility for damage to computers or software of the visitor or any person the visitor subsequently communicates with from corrupting code or data that is inadvertently passed to the visitor’s computer. Again, visitor views and interacts with this site, or banners or pop-ups or advertising displayed thereon, at his own risk."
+    },
+    {
+     "t": "p",
+     "html": "<strong>DISCLAIMER FOR HARM CAUSED BY DOWNLOADS</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitor downloads information from this site at this own risk. Website makes no warranty that downloads are free of corrupting computer codes, including, but not limited to, viruses and worms."
+    },
+    {
+     "t": "p",
+     "html": "<strong>LIMITATION OF LIABILITY</strong>"
+    },
+    {
+     "t": "p",
+     "html": "By viewing, using, or interacting in any manner with this site, including banners, advertising, or pop-ups, downloads, and as a condition of the website to allow his lawful viewing, Visitor forever waives all right to claims of damage of any and all description based on any causal factor resulting in any possible harm, no matter how heinous or extensive, whether physical or emotional, foreseeable or unforeseeable, whether personal or business in nature."
+    },
+    {
+     "t": "p",
+     "html": "<strong>INDEMNIFICATION</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitor agrees that in the event he causes damage, which the Website is required to pay for, the Visitor, as a condition of viewing, promises to reimburse the Website for all."
+    },
+    {
+     "t": "p",
+     "html": "<strong>SUBMISSIONS</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitor agrees as a condition of viewing, that any communication between Visitor and Website is deemed a submission. All submissions, including portions thereof, graphics contained thereon, or any of the content of the submission, shall become the exclusive property of the Website and may be used, without further permission, for commercial use without additional consideration of any kind. Visitor agrees to only communicate that information to the Website, which it wishes to forever allow the Website to use in any manner as it sees fit. “Submissions” is also a provision of the Privacy Policy."
+    },
+    {
+     "t": "p",
+     "html": "<strong>NOTICE</strong>"
+    },
+    {
+     "t": "p",
+     "html": "No additional notice of any kind for any reason is due Visitor and Visitor expressly warrants an understanding that the right to notice is waived as a condition for permission to view or interact with the website."
+    },
+    {
+     "t": "p",
+     "html": "<strong>DISPUTES</strong>"
+    },
+    {
+     "t": "p",
+     "html": "As part of the consideration that the Website requires for viewing, using or interacting with this website, Visitor agrees to use binding arbitration for any claim, dispute, or controversy (“CLAIM”) of any kind (whether in contract, tort or otherwise) arising out of or relating to this purchase, this product, including solicitation issues, privacy issues, and terms of use issues."
+    },
+    {
+     "t": "p",
+     "html": "The seat of arbitration shall be Gold Coast, Australia. The language of the arbitration shall be English. The number of arbitrators shall be one. The arbitration shall be conducted under the rules of the ACICA, who’s website is http://acica.org.au"
+    },
+    {
+     "t": "p",
+     "html": "In no case shall the viewer, visitor, member, subscriber or customer have the right to go to court or have a jury trial. Viewer, visitor, member, subscriber or customer will not have the right to engage in pre-trial discovery except as provided in the rules; you will not have the right to participate as a representative or member of any class of claimants pertaining to any claim subject to arbitration; the arbitrator’s decision will be final and binding with limited rights of appeal."
+    },
+    {
+     "t": "p",
+     "html": "The prevailing party shall be reimbursed by the other party for any and all costs associated with the dispute arbitration, including attorney fees, collection fees, investigation fees, travel expenses."
+    },
+    {
+     "t": "p",
+     "html": "<strong>JURISDICTION AND VENUE</strong>"
+    },
+    {
+     "t": "p",
+     "html": "If any matter concerning this purchase shall be brought before a court of law, pre- or post-arbitration, Viewer, visitor, member, subscriber or customer agrees to that the sole and proper jurisdiction to be the Gold Coast, QLD, Australia. In the event that litigation is in a federal court, the proper court shall be the closest federal court to the Gold Coast, QLD, Australia."
+    },
+    {
+     "t": "p",
+     "html": "<strong>APPLICABLE LAW</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Viewer, visitor, member, subscriber or customer agrees that the applicable law to be applied shall, in all cases, be that of the state of the QLD, Australia."
+    },
+    {
+     "t": "p",
+     "html": "<strong>CONTACT INFORMATION</strong>"
+    },
+    {
+     "t": "p",
+     "html": "The Seller of this product is:"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Contact Email:</strong> hganter@sunstatefamilypractice.com.au, All Rights Reserved."
+    }
+   ]
+  }
+ ],
+ "/privacy-policy/": [
+  {
+   "_type": "heroSection",
+   "variant": "plain",
+   "title": "Website Privacy Policy",
+   "trail": [
+    {
+     "label": "Website Privacy Policy"
+    }
+   ]
+  },
+  {
+   "_type": "textSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Welcome to sunstatefamilypractice.com.au/(the “Site”)."
+    },
+    {
+     "t": "p",
+     "html": "We understand that privacy online is important to users of our Site, especially when conducting business."
+    },
+    {
+     "t": "p",
+     "html": "This statement governs our privacy policies with respect to those users of the Site (“Visitors”) who visit without"
+    },
+    {
+     "t": "p",
+     "html": "transacting business and Visitors who register to transact business on the Site and make use of the various services offered by Sunstate Family Practice (collectively, “Services”) (“Authorized Customers”)."
+    },
+    {
+     "t": "p",
+     "html": "<strong>“Personally Identifiable Information”</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Refers to any information that identifies or can be used to identify, contact, or locate the person to whom such information pertains, including, but not limited to, name, address, phone number, fax number, email address, financial profiles, social security number, and credit card information. Personally Identifiable Information does not include information that is collected anonymously (that is, without identification of the individual user) or demographic information not connected to an identified individual."
+    },
+    {
+     "t": "p",
+     "html": "<strong>What Personally Identifiable Information is collected?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We may collect basic user profile information from all of our Visitors. We collect the following additional information from our Authorized Customers: the names, addresses, phone numbers and email addresses of Authorized Customers, the nature and size of the business, and the nature and size of the advertising inventory that the Authorized Customer intends to purchase or sell."
+    },
+    {
+     "t": "p",
+     "html": "<strong>What organisations are collecting the information?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "In addition to our direct collection of information, our third party service vendors (such as credit card companies, clearing houses and banks) who may provide such services as credit, insurance, and escrow services may collect this information from our Visitors and Authorized Customers. We do not control how these third parties use such information, but we do ask them to disclose how they use personal information provided to them from Visitors and Authorized Customers. Some of these third parties may be intermediaries that act solely as links in the distribution chain, and do not store, retain, or use the information given to them."
+    },
+    {
+     "t": "p",
+     "html": "<strong>How does the Site use Personally Identifiable Information?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We use Personally Identifiable Information to customize the Site, to make appropriate service offerings, and to fulfil buying and selling requests on the Site. We may email Visitors and Authorized Customers about research or purchase and selling opportunities on the Site or information related to the subject matter of the Site. We may also use Personally Identifiable Information to contact Visitors and Authorized Customers in response to specific inquiries, or to provide requested information."
+    },
+    {
+     "t": "p",
+     "html": "<strong>With whom may the information may be shared?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Personally Identifiable Information about Authorized Customers may be shared with other Authorized Customers who wish to evaluate potential transactions with other Authorized Customers. We may share aggregated information about our Visitors, including the demographics of our Visitors and Authorized Customers, with our affiliated agencies and third party vendors. We also offer the opportunity to “opt out” of receiving information or being contacted by us or by any agency acting on our behalf."
+    },
+    {
+     "t": "p",
+     "html": "<strong>How is Personally Identifiable Information stored?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Personally Identifiable Information collected by Sunstate Family Practice is securely stored and is not accessible to third parties or employees of Sunstate Family Practice except for use as indicated above."
+    },
+    {
+     "t": "p",
+     "html": "<strong>What choices are available to Visitors regarding collection, use and distribution of the information?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitors and Authorized Customers may opt out of receiving unsolicited information from or being contacted by us and/or our vendors and affiliated agencies by responding to emails as instructed, or by contacting us at <a href=\"tel:3207 7744\">3207 7744</a>."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Are Cookies Used on the Site?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Cookies are used for a variety of reasons. We use Cookies to obtain information about the preferences of our Visitors and the services they select. We also use Cookies for security purposes to protect our Authorized Customers. For example, if an Authorized Customer is logged on and the site is unused for more than 10 minutes, we may automatically log the Authorized Customer off."
+    },
+    {
+     "t": "p",
+     "html": "<strong>How does Sunstate Family Practice use login information?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice uses login information, including, but not limited to, IP addresses, ISPs, and browser types, to analyse trends, administer the Site, track a user’s movement and use, and gather broad demographic information."
+    },
+    {
+     "t": "p",
+     "html": "<strong>What partners or service providers have access to Personally Identifiable Information from Visitors and/or Authorized Customers on the Site?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice has entered into and will continue to enter into partnerships and other affiliations with a number of vendors."
+    },
+    {
+     "t": "p",
+     "html": "Such vendors may have access to certain Personally Identifiable Information on a need to know basis for evaluating Authorized Customers for service eligibility."
+    },
+    {
+     "t": "p",
+     "html": "Our privacy policy does not cover their collection or use of this information."
+    },
+    {
+     "t": "p",
+     "html": "Disclosure of Personally Identifiable Information to comply with law. We will disclose Personally Identifiable Information in order to comply with a court order or subpoena or a request from a law enforcement agency to release information. We will also disclose Personally Identifiable Information when reasonably necessary to protect the safety of our Visitors and Authorized Customers."
+    },
+    {
+     "t": "p",
+     "html": "<strong>How does the Site keep Personally Identifiable Information secure?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "All of our employees are familiar with our security policy and practices. The Personally Identifiable Information of our Visitors and Authorized Customers is only accessible to a limited number of qualified employees who are given a password in order to gain access to the information. We audit our security systems and processes on a regular basis. Sensitive information, such as credit card numbers or social security numbers, is protected by encryption protocols, in place to protect information sent over the Internet. While we take commercially reasonable measures to maintain a secure site, electronic communications and databases are subject to errors, tampering and break-ins, and we cannot guarantee or warrant that such events will not take place and we will not be liable to Visitors or Authorized Customers for any such occurrences."
+    },
+    {
+     "t": "p",
+     "html": "<strong>How can Visitors correct any inaccuracies in Personally Identifiable Information?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Visitors and Authorized Customers may contact us to update Personally Identifiable Information about them or to correct any inaccuracies by emailing us at hganter@sunstatefamilypractice.com.au"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Can a Visitor delete or deactivate Personally Identifiable Information collected by the Site?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We provide Visitors and Authorized Customers with a mechanism to delete/deactivate Personally Identifiable Information from the Site’s database by contacting us. However, because of backups and records of deletions, it may be impossible to delete a Visitor’s entry without retaining some residual information. An individual who requests to have Personally Identifiable Information deactivated will have this information functionally deleted, and we will not sell, transfer, or use Personally Identifiable Information relating to that individual in any way moving forward."
+    },
+    {
+     "t": "p",
+     "html": "<strong>What happens if the Privacy Policy Changes?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "We will let our Visitors and Authorized Customers know about changes to our privacy policy by posting such changes on the Site. However, if we are changing our privacy policy in a manner that might cause disclosure of Personally Identifiable Information that a Visitor or Authorized Customer has previously requested not be disclosed, we will contact such Visitor or Authorized Customer to allow such Visitor or Authorized Customer to prevent such disclosure."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Links:</strong>"
+    },
+    {
+     "t": "p",
+     "html": "sunstatefamilypractice.com.au/ contains links to other web sites. Please note that when you click on one of these links, you are moving to another web site. We encourage you to read the privacy statements of these linked sites as their privacy policies may differ from ours."
+    }
+   ]
+  }
+ ],
+ "/clinic-privacy-policy/": [
+  {
+   "_type": "heroSection",
+   "variant": "plain",
+   "title": "Clinic Privacy Policy",
+   "trail": [
+    {
+     "label": "Clinic Privacy Policy"
+    }
+   ]
+  },
+  {
+   "_type": "textSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is committed to ensuring your personal information is professionally managed in accordance with the Australian Privacy Principles (APPs). This privacy policy explains how your personal information (including health information) is collected and used within our practice, and the circumstances in which it is shared with third parties."
+    },
+    {
+     "t": "h2",
+     "html": "What personal information we collect and why",
+     "text": "What personal information we collect and why"
+    },
+    {
+     "t": "p",
+     "html": "When you register as a patient of our practice, your doctor and/or their support team will need to collect personal information to provide you with quality healthcare services. We also use it for directly related business activities, such as financial claims and payments, practice audits/accreditation, and routine business processes. Only practice staff who need to see your personal information can access it. All staff have signed a Confidentiality Agreement as part of their employment contract."
+    },
+    {
+     "t": "p",
+     "html": "Personal information collected includes:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Name, address, date of birth, contact details (including next of kin and emergency contact)",
+      "Medical information: medical history, medications, allergies, adverse events, immunisations, social history, family history, risk factors, and details of treatments or operations",
+      "Medicare or DVA numbers for identification and claiming purposes",
+      "Healthcare Identifiers",
+      "Health Fund Details",
+      "Pension, Health Care, and Senior Card numbers"
+     ]
+    },
+    {
+     "t": "h2",
+     "html": "How we collect your personal information",
+     "text": "How we collect your personal information"
+    },
+    {
+     "t": "p",
+     "html": "Our practice may collect your information in a range of ways:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "When you first make an appointment, our staff will ask you to complete our New Patient form.",
+      "During the course of providing medical services, including receiving records from previous practices and correspondence from other healthcare providers and My Health Record.",
+      "When you interact with us (website visits, email, phone calls, appointments, SMS reminders). Medical information is only communicated by email if you have given consent, as it is not secure.",
+      "If we cannot collect information directly from you, we may collect it from your guardian/responsible person, other healthcare providers, hospitals, community health services, diagnostic services, or similar sources."
+     ]
+    },
+    {
+     "t": "h2",
+     "html": "Dealing with us anonymously",
+     "text": "Dealing with us anonymously"
+    },
+    {
+     "t": "p",
+     "html": "You have the right to deal with us anonymously or under a pseudonym unless that would be impractical, or unless required by law to deal with identified individuals. Patients who do not provide identity documents must pay for consultations in full and are ineligible for a Medicare rebate."
+    },
+    {
+     "t": "h2",
+     "html": "When, why, and with whom we share your personal information",
+     "text": "When, why, and with whom we share your personal information"
+    },
+    {
+     "t": "p",
+     "html": "We may share your personal information in the following circumstances:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "With other healthcare providers, including third-party service providers such as IT and transcription vendors (including secure Artificial Intelligence (AI) transcription and documentation support systems).",
+      "With third parties who work with our practice for business-related purposes such as IT providers and accreditation agencies.",
+      "Where required by statutory law, such as mandatory notification of certain diseases.",
+      "Where necessary to prevent serious threats to a patient’s life, health, or safety, or to public health or safety, where it is impractical to obtain consent.",
+      "In response to court subpoenas or as otherwise authorised by law.",
+      "During the course of providing medical services (e.g., Electronic Transfer of Prescriptions, My Health Record System).",
+      "To assist in locating a missing person.",
+      "To establish, exercise or defend an equitable claim.",
+      "For confidential dispute resolution processes.",
+      "With third parties to whom you have given written consent, such as insurance companies, Workcover, and lawyers."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "We will not use your personal information for direct marketing without your express consent. If you do consent, you may opt out at any time by notifying our practice in writing. We do not share your information outside Australia without your consent, unless required by law or under exceptional, legally permitted circumstances."
+    },
+    {
+     "t": "h2",
+     "html": "How we store and protect your personal information",
+     "text": "How we store and protect your personal information"
+    },
+    {
+     "t": "p",
+     "html": "Personal information is securely stored at our practice, primarily in electronic format. Any paper correspondence is scanned into your record, then shredded. Imaging such as X-rays, CT, and MRI scans are the patient’s responsibility and are generally not retained. Documented photos are stored electronically."
+    },
+    {
+     "t": "p",
+     "html": "Security measures include unique passwords, confidentiality agreements for all staff and contractors, and encrypted daily backups managed on-site and by IT consultants."
+    },
+    {
+     "t": "h2",
+     "html": "How we use Artificial Intelligence (AI)",
+     "text": "How we use Artificial Intelligence (AI)"
+    },
+    {
+     "t": "p",
+     "html": "Our practice may use a secure, healthcare-specific Artificial Intelligence (AI) platform during consultations solely as a listening tool for transcription purposes. The aim is to assist with medical documentation so your practitioner can focus on you during your consultation."
+    },
+    {
+     "t": "p",
+     "html": "Key points about AI use:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The AI system is not used to deliver healthcare or make clinical decisions.",
+      "The AI platform complies with the Australian Privacy Principles (APPs) and the Privacy Act 1988 (Cth).",
+      "Identifiable health information is not stored by the AI provider beyond what is necessary to generate the transcript.",
+      "All transcripts and summaries generated by AI are reviewed and edited by your treating practitioner before they become part of your official medical record."
+     ]
+    },
+    {
+     "t": "h2",
+     "html": "How you can access and correct your personal information",
+     "text": "How you can access and correct your personal information"
+    },
+    {
+     "t": "p",
+     "html": "We take reasonable steps to correct personal information that is inaccurate or outdated. We may ask you to verify your information periodically."
+    },
+    {
+     "t": "p",
+     "html": "You have the right to access and correct your information. Requests should be made in writing to:"
+    },
+    {
+     "t": "p",
+     "html": "Practice Manager, Sunstate Family Practice, 127 Link Road, Victoria Point QLD 4165<br>Email: <a href=\"mailto:manager@sunstatefamilypractice.com.au\">manager@sunstatefamilypractice.com.au</a>"
+    },
+    {
+     "t": "p",
+     "html": "We will process your request within 30 days. Administrative or photocopying fees may apply."
+    },
+    {
+     "t": "h2",
+     "html": "How to lodge a privacy-related complaint",
+     "text": "How to lodge a privacy-related complaint"
+    },
+    {
+     "t": "p",
+     "html": "If you have concerns about privacy or wish to lodge a complaint about a breach, contact us in writing with full details and supporting information. We will investigate and notify you of the outcome within 30 days."
+    },
+    {
+     "t": "p",
+     "html": "If you are not satisfied, contact the Office of the Health Ombudsman:"
+    },
+    {
+     "t": "p",
+     "html": "Telephone: <a href=\"tel:133646\">133 646</a><br>Postal Address: GPO Box 13281, George Street, Brisbane QLD 4001<br>Email: <a href=\"mailto:complaints@oho.qld.gov.au\">complaints@oho.qld.gov.au</a><br>Website: <a href=\"https://www.oho.qld.gov.au\">www.oho.qld.gov.au</a>"
+    },
+    {
+     "t": "h2",
+     "html": "Policy Review Statement",
+     "text": "Policy Review Statement"
+    },
+    {
+     "t": "p",
+     "html": "This Privacy Policy is regularly reviewed to ensure ongoing compliance with legislation and best practice guidance. Updates will be notified via our website or in-practice signage."
+    },
+    {
+     "t": "p",
+     "html": "Reviewed 11.08.25"
+    }
+   ]
+  }
+ ]
+}
