@@ -146,6 +146,16 @@ export const serviceListSection = section('serviceListSection', 'Service list', 
   })]}),
 ])
 
+export const sitemapSection = section('sitemapSection', 'Sitemap', [
+  defineField({name: 'heading', title: 'Heading (optional)', type: 'string'}),
+  defineField({name: 'intro', title: 'Introduction (optional)', type: 'string'}),
+  defineField({name: 'pagesTitle', title: 'Pages heading', type: 'string', placeholder: 'Pages'}),
+  defineField({name: 'servicesTitle', title: 'Services heading', type: 'string', placeholder: 'Services'}),
+  defineField({name: 'suburbsTitle', title: 'Suburbs heading', type: 'string', placeholder: 'Suburbs we serve'}),
+  defineField({name: 'doctorsTitle', title: 'Doctors heading', type: 'string', placeholder: 'Our doctors'}),
+  defineField({name: 'newsTitle', title: 'News heading', type: 'string', placeholder: 'Health news'}),
+], {description: 'Lists every page, doctor and news article automatically, except those hidden from search engines'})
+
 export const relatedServicesSection = section('relatedServicesSection', 'More ways we can help', [
   defineField({name: 'heading', title: 'Heading', type: 'string', readOnly: true, initialValue: 'More ways we can help', description: 'Cards for the other services, from each service page\'s card'}),
 ])
@@ -251,7 +261,7 @@ export const sectionTypes = [
   heroSection, statementSection, contentSection, bannerSection, videosSection, timelineSection, localSection,
   serviceCardsSection, featuredServicesSection, serviceListSection, relatedServicesSection, teamSection, doctorsSection,
   jobsSection, directionsSection, faqListSection, contactCardsSection, contactFormSection, imageTextSection, bookingSection,
-  highlightsSection, areasSection, textSection, ctaSection,
+  highlightsSection, areasSection, textSection, sitemapSection, ctaSection,
 ]
 
 /** The page builder field, grouped in the insert menu. */
@@ -264,7 +274,7 @@ export const sectionsField = defineField({
   options: {
     insertMenu: {
       groups: [
-        {name: 'content', title: 'Content', of: ['heroSection', 'statementSection', 'contentSection', 'bannerSection', 'imageTextSection', 'highlightsSection', 'areasSection', 'textSection', 'timelineSection', 'localSection']},
+        {name: 'content', title: 'Content', of: ['heroSection', 'statementSection', 'contentSection', 'bannerSection', 'imageTextSection', 'highlightsSection', 'areasSection', 'textSection', 'timelineSection', 'localSection', 'sitemapSection']},
         {name: 'services', title: 'Services & doctors', of: ['serviceCardsSection', 'featuredServicesSection', 'serviceListSection', 'relatedServicesSection', 'teamSection', 'doctorsSection', 'jobsSection']},
         {name: 'contact', title: 'Booking & contact', of: ['ctaSection', 'bookingSection', 'contactCardsSection', 'contactFormSection', 'directionsSection', 'faqListSection']},
         {name: 'media', title: 'Media', of: ['videosSection']},

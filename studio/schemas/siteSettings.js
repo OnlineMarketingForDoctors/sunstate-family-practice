@@ -103,6 +103,7 @@ export default defineType({
     str('poweredByLabel', '“Powered by” text', 'footer'),
     str('poweredByName', '“Powered by” link text', 'footer'),
     defineField({name: 'poweredByUrl', type: 'url', title: '“Powered by” link', group: 'footer'}),
+    str('sitemapLabel', 'Sitemap link text', 'footer', {description: 'The link to /sitemap/ after the copyright line'}),
 
     // call to action (the closing booking block on news articles, doctor pages, news pages and any page section left empty)
     str('ctaHeading', 'Heading', 'cta', {description: 'Used wherever a “Call to action” section is left empty, and on news and doctor pages'}),

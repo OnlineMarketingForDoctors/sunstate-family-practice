@@ -1432,6 +1432,19 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 
 /* ---------- Legal ---------- */
 .legal-hero { padding-bottom: clamp(48px, 8vh, 90px); }
+
+/* ---------- Sitemap page ---------- */
+.sitemap { padding-top: clamp(24px, 4vh, 48px); }
+.sitemap__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); }
+.sitemap__group--news { grid-column: 1 / -1; }
+.sitemap__title { font-family: var(--f-display); font-size: 1.25rem; color: var(--plum-ink); margin: 0 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--green); }
+.sitemap__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.sitemap__group--news .sitemap__list { display: block; columns: 3 260px; column-gap: clamp(28px, 4vw, 56px); }
+.sitemap__group--news li { break-inside: avoid; margin-bottom: 9px; }
+.sitemap__list a { color: var(--plum-ink); text-decoration: none; line-height: 1.4; }
+.sitemap__list a:hover { color: var(--green); text-decoration: underline; }
+@media (max-width: 900px) { .sitemap__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .sitemap__grid { grid-template-columns: 1fr; } }
 .legal__body { margin: 0 auto; }
 .legal__body p { font-size: 1rem; }
 

@@ -3913,5 +3913,20 @@
   {
    "_type": "ctaSection"
   }
+ ],
+ "/sitemap/": [
+  {
+   "_type": "heroSection",
+   "variant": "plain",
+   "title": "Sitemap",
+   "trail": [
+    {
+     "label": "Sitemap"
+    }
+   ]
+  },
+  {
+   "_type": "sitemapSection"
+  }
  ]
 }

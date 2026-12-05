@@ -11,6 +11,8 @@ This site must stay out of search results until the owner explicitly says otherw
 
 **Pages hidden from search engines for good:** pages, news articles and doctors have a "Hide from search engines" setting in Sanity (`noindex`, in the SEO tab), stored as `noindex` on each built page. `generateMetadata` in `app/[[...slug]]/page.js` then sets `noindex, nofollow` on that page whatever the root layout says, so these pages stay hidden after the site goes live. `/thank-you-contact/` is one of them. When the site goes live, only the root layout's robots setting and the `vercel.json` header change; keep this per-page setting.
 
+**The `/sitemap/` page** (`page-sitemap`, "Sitemap" under Pages, linked from the footer after the copyright line) is an ordinary HTML page for visitors, not an XML sitemap. Its Sitemap section (`sitemapSection`) lists every page, service, suburb, doctor and news article automatically, leaving out pages with "Hide from search engines" ticked, the 404 page and the old WordPress category archives (`sitemapGroups()` in `lib/site/pages.js`). Pages containing it are built after all the others.
+
 Don't add `Disallow: /` to `robots.txt`. A crawler that is blocked from fetching a page never sees its noindex header or tag, so the URL can still show up in results. If you add a `robots.txt`, leave crawling allowed.
 
 ## How the site is built

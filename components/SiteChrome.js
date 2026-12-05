@@ -128,7 +128,7 @@ export function SiteFooter({site}) {
           {F.badge?.src && <Pic x={F.badge} className="footer__agpal" loading="lazy" />}
         </div>
         <div className="footer__bottom">
-          <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}</p>
+          <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}{F.sitemapLabel && <> · <a href="/sitemap/">{F.sitemapLabel}</a></>}</p>
           {F.poweredByName && <p>{F.poweredByLabel} <a href={F.poweredByUrl} target="_blank" rel="noopener">{F.poweredByName}</a></p>}
         </div>
       </div>
