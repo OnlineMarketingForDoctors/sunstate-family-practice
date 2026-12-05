@@ -20,6 +20,9 @@ export const structure = (S) =>
       pages(S, 'suburb', 'Suburbs'),
       S.divider(),
       S.documentTypeListItem('post').title('News articles'),
+      S.listItem().title('News categories').id('newsCategory').child(
+        S.documentTypeList('newsCategory').title('News categories').defaultOrdering([{field: 'order', direction: 'asc'}]),
+      ),
       S.divider(),
       single(S, 'feesPage', 'Fees'),
       S.documentTypeListItem('doctor').title('Doctors'),
