@@ -21,6 +21,9 @@ export default defineType({
     {name: 'header', title: 'Header'},
     {name: 'menu', title: 'Menu'},
     {name: 'footer', title: 'Footer'},
+    {name: 'cta', title: 'Call to action'},
+    {name: 'quick', title: 'Quick links bar'},
+    {name: 'form', title: 'Contact form'},
   ],
   fields: [
     // clinic details (shown on many pages; the header and footer use some of them too)
@@ -45,6 +48,8 @@ export default defineType({
       })],
     }),
     defineField({name: 'hoursNote', type: 'text', rows: 2, title: 'Note under the hours', group: 'clinic'}),
+    defineField({name: 'mapLink', type: 'url', title: 'Google Maps link', description: 'Opened by every “Get directions” link', group: 'clinic'}),
+    defineField({name: 'mapEmbed', type: 'url', title: 'Google Maps embed address', description: 'In Google Maps: Share › Embed a map, then copy the address inside src="…"', group: 'clinic'}),
 
     // header
     defineField({name: 'logo', type: 'photo', title: 'Logo', description: 'Shown in the header and the footer', group: 'header'}),
@@ -98,6 +103,42 @@ export default defineType({
     str('poweredByLabel', '“Powered by” text', 'footer'),
     str('poweredByName', '“Powered by” link text', 'footer'),
     defineField({name: 'poweredByUrl', type: 'url', title: '“Powered by” link', group: 'footer'}),
+
+    // call to action (the closing booking block on news articles, doctor pages, news pages and any page section left empty)
+    str('ctaHeading', 'Heading', 'cta', {description: 'Used wherever a “Call to action” section is left empty, and on news and doctor pages'}),
+    str('ctaText', 'Text', 'cta'),
+    defineField({name: 'ctaImage', type: 'photo', title: 'Background photo', group: 'cta'}),
+    str('ctaHoursTitle', 'Hours heading', 'cta'),
+    str('ctaHoursNote', 'Note under the hours', 'cta'),
+    str('ctaLocationTitle', 'Location heading', 'cta'),
+    str('ctaDirectionsLabel', 'Directions link text', 'cta'),
+
+    // quick links bar
+    str('quickBookingTitle', 'Booking: heading', 'quick'),
+    str('quickBookingText', 'Booking: small line', 'quick'),
+    str('quickBookingTextHome', 'Booking: small line on the homepage', 'quick'),
+    str('quickAfterHoursLabel', 'Phone: label before the after-hours number', 'quick'),
+    str('quickDirectionsText', 'Address: small line', 'quick'),
+    str('quickFeesTitle', 'Fees: heading', 'quick'),
+    str('quickFeesText', 'Fees: small line', 'quick'),
+    str('quickFeesLink', 'Fees: link', 'quick', {description: 'e.g. /fees/'}),
+
+    // contact form (homepage and Contact page)
+    str('formHeading', 'Heading', 'form', {description: 'Where the form section is left without a heading'}),
+    defineField({name: 'formIntro', type: 'text', rows: 2, title: 'Introduction', group: 'form'}),
+    defineField({name: 'formNote', type: 'text', rows: 3, title: 'Note below the details', group: 'form'}),
+    str('formPhoneLabel', 'Details: phone label', 'form'),
+    str('formEmailLabel', 'Details: email label', 'form'),
+    str('formVisitLabel', 'Details: address label', 'form'),
+    ...[['First', 'First name'], ['Last', 'Last name'], ['Email', 'Email'], ['Phone', 'Phone'], ['Message', 'Message'], ['Source', '“How did you hear about us?”']].map(([key, title]) =>
+      defineField({name: `form${key}`, type: 'object', title: `Field: ${title}`, group: 'form', options: {collapsible: true, collapsed: true}, fields: [
+        defineField({name: 'label', type: 'string', title: 'Label'}),
+        defineField({name: 'error', type: 'string', title: 'Message when it is missing or wrong'}),
+      ]})),
+    str('formChoose', 'Choices: placeholder', 'form', {description: 'e.g. Choose one'}),
+    defineField({name: 'formSources', type: 'array', title: 'Choices for “How did you hear about us?”', of: [{type: 'string'}], group: 'form'}),
+    defineField({name: 'formPrivacy', type: 'simpleText', title: 'Privacy note above the button', group: 'form'}),
+    str('formSubmit', 'Button text', 'form'),
   ],
   preview: {prepare: () => ({title: 'Site settings'})},
 })
