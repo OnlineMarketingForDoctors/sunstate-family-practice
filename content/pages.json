@@ -3774,5 +3774,80 @@
     }
    ]
   }
+ ],
+ "/404/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Sorry, we can’t find that page",
+   "pill": "Error 404",
+   "intro": [
+    {
+     "t": "p",
+     "html": "The page you’re looking for may have moved or no longer exists. Try one of the pages below, or call us and we’ll help you find what you need."
+    }
+   ],
+   "image": "/assets/img/reception-question.webp",
+   "trail": [
+    {
+     "label": "Page not found"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "serviceListSection",
+   "heading": "Popular pages",
+   "intro": "The pages our patients visit most:",
+   "image": "/assets/img/visit-frontdesk.webp",
+   "items": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "Book an appointment",
+     "href": "/make-an-appointment/"
+    },
+    {
+     "label": "Our services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Doctors",
+     "href": "/our-team/"
+    },
+    {
+     "label": "Fees",
+     "href": "/fees/"
+    },
+    {
+     "label": "Skin cancer checks",
+     "href": "/skin-checks/"
+    },
+    {
+     "label": "Total Body Mapping",
+     "href": "/total-body-mapping-victoria-point/"
+    },
+    {
+     "label": "FAQs",
+     "href": "/faqs/"
+    },
+    {
+     "label": "News",
+     "href": "/news/"
+    },
+    {
+     "label": "Contact us",
+     "href": "/contact-us/"
+    }
+   ]
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your appointment",
+   "text": "Book online or call our friendly reception team.",
+   "image": "/assets/img/family-beach.webp"
+  }
  ]
 }

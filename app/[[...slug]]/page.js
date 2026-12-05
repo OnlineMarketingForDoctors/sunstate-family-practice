@@ -11,7 +11,8 @@ const pathOf = (slug) => (slug?.length ? `/${slug.join('/')}/` : '/')
 
 export async function generateStaticParams() {
   const {pages} = await getSite()
-  return [...pages.keys()].map((p) => ({slug: p === '/' ? [] : p.split('/').filter(Boolean)}))
+  // the 404 page is served by app/not-found.js, not at its own address
+  return [...pages.keys()].filter((p) => p !== '/404/').map((p) => ({slug: p === '/' ? [] : p.split('/').filter(Boolean)}))
 }
 
 export async function generateMetadata({params}) {
@@ -27,8 +28,14 @@ export async function generateMetadata({params}) {
 
 export default async function Page({params}) {
   const {slug} = await params
+  const p = pathOf(slug)
+  if (p === '/404/') notFound()
   const {pages, site} = await getSite()
-  const page = pages.get(pathOf(slug))
+  return <SitePage page={pages.get(p)} site={site} />
+}
+
+/** A built page inside the site's header and footer. */
+export async function SitePage({page, site}) {
   if (!page) notFound()
   if (page.preload) preload(page.preload, {as: 'image'})
   return (
