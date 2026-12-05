@@ -317,6 +317,7 @@ button { font: inherit; cursor: pointer; }
 .disclaimer { font-size: .8125rem; line-height: 1.6; color: rgba(255,255,255,.62); max-width: 90ch; }
 .disclaimer strong { color: rgba(255,255,255,.85); }
 .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .875rem; }
+.footer__powered-icon { display: inline-block; width: 20px; height: 20px; margin-right: 8px; vertical-align: -5px; }
 @media (max-width: 900px) { .footer__grid { grid-template-columns: 1fr 1fr; } .footer__brand { grid-column: 1 / -1; } }
 @media (max-width: 480px) { .footer__grid { grid-template-columns: 1fr; } }
 

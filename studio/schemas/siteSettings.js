@@ -103,6 +103,7 @@ export default defineType({
     str('poweredByLabel', '“Powered by” text', 'footer'),
     str('poweredByName', '“Powered by” link text', 'footer'),
     defineField({name: 'poweredByUrl', type: 'url', title: '“Powered by” link', group: 'footer'}),
+    defineField({name: 'poweredByIcon', type: 'photo', title: '“Powered by” icon', group: 'footer', description: 'Small icon before “Powered by”, shown at 20 × 20 pixels'}),
     str('sitemapLabel', 'Sitemap link text', 'footer', {description: 'The link to /sitemap/ after the copyright line'}),
 
     // call to action (the closing booking block on news articles, doctor pages, news pages and any page section left empty)

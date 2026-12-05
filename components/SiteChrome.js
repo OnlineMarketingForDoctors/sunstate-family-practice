@@ -129,7 +129,7 @@ export function SiteFooter({site}) {
         </div>
         <div className="footer__bottom">
           <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}{F.sitemapLabel && <> · <a href="/sitemap/">{F.sitemapLabel}</a></>}</p>
-          {F.poweredByName && <p>{F.poweredByLabel} <a href={F.poweredByUrl} target="_blank" rel="noopener">{F.poweredByName}</a></p>}
+          {F.poweredByName && <p className="footer__powered">{F.poweredByIcon?.src && <Pic x={F.poweredByIcon} className="footer__powered-icon" loading="lazy" />}{F.poweredByLabel} <a href={F.poweredByUrl} target="_blank" rel="noopener">{F.poweredByName}</a></p>}
         </div>
       </div>
     </footer>
