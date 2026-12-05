@@ -184,7 +184,16 @@ export const directionsSection = section('directionsSection', 'Getting here', [
 ])
 
 export const faqListSection = section('faqListSection', 'FAQ list', [
-  defineField({name: 'heading', title: 'Heading', type: 'string', readOnly: true, initialValue: 'Questions', description: 'The questions themselves are edited under FAQs'}),
+  defineField({name: 'items', title: 'Questions', type: 'array', of: [defineArrayMember({
+    type: 'object', name: 'faqItem',
+    fields: [
+      defineField({name: 'question', type: 'string', title: 'Question', validation: (r) => r.required()}),
+      defineField({name: 'answer', type: 'richText', title: 'Answer', validation: (r) => r.required()}),
+      // links elsewhere on the site point at some questions (e.g. /faqs/#bulkbill)
+      defineField({name: 'anchor', type: 'string', hidden: true, readOnly: true}),
+    ],
+    preview: {select: {title: 'question'}},
+  })]}),
   rich('after', 'Text below the questions'),
   photo('image', 'Photo'),
   photo('image2', 'Second photo'),

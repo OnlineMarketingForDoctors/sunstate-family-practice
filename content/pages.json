@@ -2626,7 +2626,190 @@
     }
    ],
    "image": "/assets/img/patient-consult.webp",
-   "image2": "/assets/img/life-older.webp"
+   "image2": "/assets/img/life-older.webp",
+   "items": [
+    {
+     "q": "What happens to my medical records if I move or my doctor leaves?",
+     "a": [
+      {
+       "t": "p",
+       "html": "<strong>If you move or change practices</strong>"
+      },
+      {
+       "t": "p",
+       "html": "Once you’ve chosen a new GP, ask your new practice for a medical records transfer form. Complete and sign it, and ask them to send it to us. Once we receive your request, we’ll send a copy of your medical records to your new practice."
+      },
+      {
+       "t": "p",
+       "html": "<strong>If your doctor leaves Sunstate Family Practice</strong>"
+      },
+      {
+       "t": "p",
+       "html": "Your medical records stay with us. You’re welcome to continue your care with another doctor at Sunstate, who can access your existing records. If you’d prefer to follow your doctor to their new practice, ask that practice for a transfer form and follow the same steps above."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Do you bulk bill?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Sunstate Family Practice is a private billing practice. Children 12 years and under are bulk billed for standard GP consultations between 8am and 5pm Monday to Friday, excluding telehealth. DVA Gold Card holders are bulk billed, as are health assessments, Chronic Condition Management Plans, home medication reviews and immunisations. <a href=\"/fees/\">See our fees</a>."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "What are the practice fees?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Sunstate Family Practice is a private billing practice however, children aged 12 years and under are bulk billed between 8am &amp; 5pm Monday to Friday for consultations, excluding telehealth (extras incur additional costs including vaccines and procedures). If you pay with a debit card, your Medicare rebate can be processed on the spot and paid back the same day. Fees are determined by the length of consultation and procedure performed and the gap on consultations varies depending on these factors. DVA Gold Card holders are bulk billed. We offer a range of health care checks that are bulk billed including: Health assessments, Chronic Condition Management Plans, Home Medication Reviews, Childhood and Adult immunisations."
+      },
+      {
+       "t": "p",
+       "html": "Our Current Schedule of Fees is based on the AMA fee structure and is available at reception and <a href=\"/fees/\">on our Fees page</a>."
+      },
+      {
+       "t": "p",
+       "html": "Pay with a debit card and reception can process your Medicare claim on the spot, so your rebate is paid back the same day."
+      },
+      {
+       "t": "p",
+       "html": "Register for the Medicare Safety Net on the <a href=\"https://www.servicesaustralia.gov.au/medicare-safety-nets\">Services Australia website</a>."
+      }
+     ],
+     "anchor": "bulkbill"
+    },
+    {
+     "q": "Do you perform skin checks?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes. <a href=\"/skin-checks/\">We perform thousands of skin checks</a> every year! Yearly skin checks are essential as Queensland has one of the highest skin cancer rates in the world! Sunstate Family Practice uses the latest dermatology technology, which allows the doctors to see, store and compare images of any moles or lesions at high resolution and magnification over time. Total Body Mapping is available now at Sunstate Family Practice! The latest dermatology technology uses AI (artificial intelligence) to improve diagnostic accuracy. See the website or ask our reception staff for more information. Our doctors perform excision of confirmed or suspected lesions in our procedure room on site."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Do your doctors perform Telephone Consultations?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes. We charge a fee for Telehealth consultations (Medicare rebate currently applies provided you have been seen in person by a doctor at our practice in the past 12 months). At Sunstate, our doctors prefer to see you in person but understand that sometimes it is appropriate and more convenient for you to take advantage of a telehealth consultation. Please book through our website, the HotDoc app or by calling reception on (07) 3207 7744."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "How do you protect my privacy?",
+     "a": [
+      {
+       "t": "p",
+       "html": "We value your privacy and rights and have safeguards to ensure that your medical record is only accessible to authorised staff. We abide by the 13 Australian National Privacy Principles. A copy of our privacy policy is available at reception and <a href=\"/clinic-privacy-policy/\">here</a>. The National Privacy Commissioner is able to receive complaints concerning privacy issues on <a href=\"tel:1300%20363%20992\">1300 363 992</a> or <a href=\"http://www.oaic.gov.au/privacy/privacy-complaints\">oaic.gov.au/privacy/privacy-complaints</a>."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "How do I get my test results?",
+     "a": [
+      {
+       "t": "p",
+       "html": "When your doctor orders a test, ask when the results are expected and when to book a follow-up. We encourage you to discuss your results with the doctor who ordered the test so you can understand what they mean and what to do next."
+      },
+      {
+       "t": "p",
+       "html": "If you’re still feeling unwell or your symptoms are getting worse, please contact us for a review appointment, even if your results are normal. If you haven’t heard from us by the time your results were expected, please call reception on <a href=\"tel:+61732077744\">(07) 3207 7744</a>."
+      },
+      {
+       "t": "p",
+       "html": "If your doctor wants to see you about a result, we’ll contact you by HotDoc text message, phone or email. Please keep your contact details up to date."
+      },
+      {
+       "t": "p",
+       "html": "We know another visit can be hard to fit in, so telehealth is available when clinically appropriate. Reception can explain your appointment options and any fees when you book."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Can I request a script or referral without a consultation?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes, if it is clinically safe to do so. It is best practice for the doctor to see you for ongoing referral and repeat scripts but your doctor may be able to process your REPEAT script or referral requests online via our <a href=\"https://www.hotdoc.com.au/medical-centres/victoria-point-QLD-4165/sunstate-family-practice/doctors\">booking system</a>."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Am I able to see a doctor of my choice?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes. We will ask who your usual doctor is when you book an appointment. We have increased the number of appointments available with the doctor of your choice on the day."
+      },
+      {
+       "t": "p",
+       "html": "Book in advance for routine matters and chronic disease management to find a day and time that is convenient for you."
+      },
+      {
+       "t": "p",
+       "html": "For unwell matters, please phone the surgery to be triaged on the day if there is no appointment availability online. On occasions, your usual doctor may be unavailable, and depending on the urgency of the matter, you may be offered an appointment with an alternative doctor."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Do your doctors perform Telehealth Consultations?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes. We charge a fee for Telehealth VIDEO consultations (Medicare rebate currently applies provided you have been seen in person by a doctor at our practice in the past 12 months). At Sunstate, our doctors prefer to see you in person but understand that sometimes it is appropriate and more convenient for you to take advantage of a telehealth consultation. Please book through our website, the HotDoc app or by calling reception on (07) 3207 7744."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Where can I go to have a Covid-19 vaccination administered?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Sunstate Family Practice is participating in the Covid Vaccination Program. Please phone reception on <a href=\"tel:+61732077744\">3207 7744</a> to book."
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "How can I minimise my out-of-pocket medical costs (Medicare Safety Nets)?",
+     "a": [
+      {
+       "t": "ul",
+       "items": [
+        "<a href=\"https://www.servicesaustralia.gov.au/ms016\">Medicare Safety Net Registration and Amendment for Couples and Families form (MS016) – Services Australia</a>",
+        "<a href=\"https://www.servicesaustralia.gov.au/medicare-safety-nets\">Medicare Safety Nets – Services Australia</a>",
+        "<a href=\"https://www.servicesaustralia.gov.au/how-to-register-for-medicare-safety-nets?context=22001\">How to register for Medicare Safety Nets – Medicare Safety Nets – Services Australia</a>",
+        "<a href=\"https://www.servicesaustralia.gov.au/what-are-medicare-safety-nets-thresholds?context=22001\">What are the Medicare Safety Nets thresholds – Medicare Safety Nets – Services Australia</a>",
+        "<a href=\"https://www.servicesaustralia.gov.au/how-medicare-safety-nets-and-thresholds-work?context=22001\">How Medicare Safety Nets and thresholds work – Medicare Safety Nets – Services Australia</a>",
+        "<a href=\"https://www.servicesaustralia.gov.au/how-to-manage-your-medicare-safety-net?context=22001\">How to manage your Medicare Safety Net – Medicare Safety Nets – Services Australia</a>"
+       ]
+      }
+     ],
+     "anchor": ""
+    },
+    {
+     "q": "Do you have female doctors?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Yes. Many of our GPs are women, including doctors with interests in women’s health, antenatal care and children’s health. You can choose your doctor when you book online."
+      }
+     ],
+     "anchor": "femaledoctors"
+    }
+   ]
   },
   {
    "_type": "ctaSection",

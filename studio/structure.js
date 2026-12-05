@@ -17,7 +17,6 @@ export const structure = (S) =>
       single(S, 'feesPage', 'Fees'),
       S.divider(),
       S.documentTypeListItem('doctor').title('Doctors'),
-      S.documentTypeListItem('faq').title('FAQs'),
       S.documentTypeListItem('post').title('News articles'),
       S.divider(),
       pages(S, 'service', 'Service pages'),
