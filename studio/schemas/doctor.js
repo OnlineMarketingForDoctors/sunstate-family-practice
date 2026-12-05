@@ -20,6 +20,7 @@ export default defineType({
     defineField({name: 'videoThumbnail', type: 'image', title: 'Video thumbnail', description: 'Optional; YouTube’s own still is used otherwise'}),
     defineField({name: 'seoTitle', type: 'string', title: 'Search result title', description: 'The profile’s title in the browser tab and in search results'}),
     defineField({name: 'seoDescription', type: 'text', rows: 3, title: 'Search result description'}),
+    defineField({name: 'noindex', type: 'boolean', title: 'Hide from search engines', description: 'Keeps this page out of search results (adds a “noindex” robots tag), also once the rest of the site is open to search engines', initialValue: false}),
   ],
   orderings: [{title: 'Team page order', name: 'order', by: [{field: 'order', direction: 'asc'}]}],
   preview: {select: {title: 'name', subtitle: 'interests', media: 'photo'}},

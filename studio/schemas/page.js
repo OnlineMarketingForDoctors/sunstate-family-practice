@@ -26,6 +26,7 @@ export default defineType({
 
     defineField({name: 'seoTitle', type: 'string', title: 'Search result title', description: 'The title in the browser tab and in search results', group: 'seo'}),
     defineField({name: 'seoDescription', type: 'text', rows: 3, title: 'Search result description', group: 'seo'}),
+    defineField({name: 'noindex', type: 'boolean', title: 'Hide from search engines', description: 'Keeps this page out of search results (adds a “noindex” robots tag), also once the rest of the site is open to search engines', initialValue: false, group: 'seo'}),
   ],
   preview: {select: {title: 'title', subtitle: 'path'}},
 })

@@ -9,6 +9,8 @@ This site must stay out of search results until the owner explicitly says otherw
    `<meta name="robots" content="noindex, nofollow">` in its `<head>`. If you use a framework, put it in the root layout so no page can miss it.
 3. **No sitemap:** don't generate a `sitemap.xml` or submit the site to search consoles.
 
+**Pages hidden from search engines for good:** pages, news articles and doctors have a "Hide from search engines" setting in Sanity (`noindex`, in the SEO tab), stored as `noindex` on each built page. `generateMetadata` in `app/[[...slug]]/page.js` then sets `noindex, nofollow` on that page whatever the root layout says, so these pages stay hidden after the site goes live. `/thank-you-contact/` is one of them. When the site goes live, only the root layout's robots setting and the `vercel.json` header change; keep this per-page setting.
+
 Don't add `Disallow: /` to `robots.txt`. A crawler that is blocked from fetching a page never sees its noindex header or tag, so the URL can still show up in results. If you add a `robots.txt`, leave crawling allowed.
 
 ## How the site is built

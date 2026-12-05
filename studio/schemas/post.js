@@ -19,6 +19,7 @@ export default defineType({
     defineField({name: 'body', type: 'richText', title: 'Article', validation: (r) => r.required(), group: 'content'}),
     defineField({name: 'seoTitle', type: 'string', title: 'Search result title', description: 'Optional; the title is used otherwise', group: 'seo'}),
     defineField({name: 'seoDescription', type: 'text', rows: 2, title: 'Search result description', description: 'Optional; the summary is used otherwise', group: 'seo'}),
+    defineField({name: 'noindex', type: 'boolean', title: 'Hide from search engines', description: 'Keeps this page out of search results (adds a “noindex” robots tag), also once the rest of the site is open to search engines', initialValue: false, group: 'seo'}),
   ],
   orderings: [{title: 'Newest first', name: 'newest', by: [{field: 'publishedAt', direction: 'desc'}]}],
   preview: {select: {title: 'title', subtitle: 'publishedAt', media: 'image'}},

@@ -24,6 +24,8 @@ export async function generateMetadata({params}) {
     title: page.title,
     ...(page.description ? {description: page.description} : {}),
     openGraph: {title: page.title, ...(page.description ? {description: page.description} : {})},
+    // a page hidden from search engines in Sanity stays noindex even when the root layout allows indexing
+    ...(page.noindex ? {robots: {index: false, follow: false}} : {}),
   }
 }
 
