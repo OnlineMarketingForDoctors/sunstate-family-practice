@@ -369,31 +369,7 @@ body.has-lightbox { overflow: hidden; }
 .contact__urgent { font-size: .9375rem !important; color: rgba(255,255,255,.7) !important; border-left: 3px solid #8FE3B8; padding-left: 14px; }
 .contact__embed { background: #fff; border-radius: var(--r-xl); box-shadow: var(--sh-3); padding: clamp(16px, 3vw, 32px); }
 .contact__embed iframe { display: block; width: 100%; border: 0; }
-.contact__form { background: #fff; color: var(--plum-ink); border-radius: var(--r-xl); padding: clamp(24px, 4vw, 48px); box-shadow: var(--sh-3); display: grid; gap: 18px; }
-.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.field { display: grid; gap: 6px; }
-.field label { font-family: var(--f-display); font-weight: 800; font-size: .9375rem; color: var(--plum-ink); }
-.field input, .field textarea, .field select {
-  width: 100%; font: inherit; font-size: 1rem; color: var(--plum-ink); background: var(--mist);
-  border: 2px solid transparent; border-radius: var(--r-sm); padding: 12px 14px; min-height: 50px; transition: border-color .2s, background .2s;
-}
-.field textarea { resize: vertical; min-height: 130px; }
-.field select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%2375336E' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; background-size: 18px; padding-right: 44px; }
-.field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--plum); background: #fff; }
-.field__error { display: none; margin: 0; font-size: .875rem; font-weight: 700; color: #B42318; }
-.field.is-invalid input, .field.is-invalid textarea, .field.is-invalid select { border-color: #B42318; background: #fff; }
-.field.is-invalid .field__error { display: block; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.contact__privacy { margin: 0; font-size: .8125rem; color: var(--stone); }
-.contact__submit { justify-self: start; }
-.contact__submit[disabled] { opacity: .6; cursor: progress; }
-.contact__status:empty { display: none; }
-.contact__status { border-radius: var(--r-md); padding: 16px 18px; font-size: .9375rem; line-height: 1.5; }
-.contact__status.is-success { background: rgba(29,164,100,.12); color: #0f6b3f; }
-.contact__status.is-error, .contact__status.is-pending { background: var(--mist); color: var(--plum-ink); }
-.contact__status a { font-weight: 700; }
 @media (max-width: 900px) { .contact__grid { grid-template-columns: 1fr; } }
-@media (max-width: 560px) { .field-row { grid-template-columns: 1fr; } .contact__submit { justify-self: stretch; } }
 
 /* header: fit 7 menu items before switching to the burger */
 @media (max-width: 1440px) {
