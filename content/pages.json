@@ -1,4 +1,48 @@
 {
+ "/": [
+  {
+   "_type": "homeHeroSection"
+  },
+  {
+   "_type": "homeStagesSection"
+  },
+  {
+   "_type": "homeTbmSection"
+  },
+  {
+   "_type": "homeServicesSection"
+  },
+  {
+   "_type": "homeAboutSection"
+  },
+  {
+   "_type": "homeLocalSection"
+  },
+  {
+   "_type": "homeVisitSection"
+  },
+  {
+   "_type": "homeValuesSection"
+  },
+  {
+   "_type": "homeDoctorsSection"
+  },
+  {
+   "_type": "homeFeesSection"
+  },
+  {
+   "_type": "homeNewsSection"
+  },
+  {
+   "_type": "homeFaqSection"
+  },
+  {
+   "_type": "homeFinalSection"
+  },
+  {
+   "_type": "homeContactSection"
+  }
+ ],
  "/skin-checks/": [
   {
    "_type": "heroSection",

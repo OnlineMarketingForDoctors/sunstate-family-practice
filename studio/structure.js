@@ -1,4 +1,4 @@
-export const SINGLETONS = ['siteSettings', 'homePage', 'feesPage']
+export const SINGLETONS = ['siteSettings', 'feesPage']
 // documents the site creates and the editors only change
 export const FIXED = ['page']
 
@@ -14,7 +14,6 @@ export const structure = (S) =>
     .title('Website')
     .items([
       single(S, 'siteSettings', 'Site settings'),
-      single(S, 'homePage', 'Homepage'),
       single(S, 'feesPage', 'Fees'),
       S.divider(),
       S.documentTypeListItem('doctor').title('Doctors'),

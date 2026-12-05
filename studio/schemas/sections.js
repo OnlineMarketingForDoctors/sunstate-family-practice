@@ -1,4 +1,5 @@
 import {defineArrayMember, defineField, defineType} from 'sanity'
+import {homeSectionTypes} from './homeSections'
 
 // Page sections: the building blocks of a page, in the order they appear. Each type matches one layout on the
 // site (lib/site/sections.js renders them). Editors add, remove and reorder sections; the design stays in code.
@@ -250,7 +251,7 @@ export const sectionsField = defineField({
   title: 'Page sections',
   type: 'array',
   group: 'content',
-  of: sectionTypes.map((t) => defineArrayMember({type: t.name})),
+  of: [...sectionTypes, ...homeSectionTypes].map((t) => defineArrayMember({type: t.name})),
   options: {
     insertMenu: {
       groups: [
@@ -258,6 +259,7 @@ export const sectionsField = defineField({
         {name: 'services', title: 'Services & doctors', of: ['serviceCardsSection', 'featuredServicesSection', 'serviceListSection', 'relatedServicesSection', 'teamSection', 'doctorsSection', 'jobsSection']},
         {name: 'contact', title: 'Booking & contact', of: ['ctaSection', 'bookingSection', 'contactCardsSection', 'contactFormSection', 'directionsSection', 'faqListSection']},
         {name: 'media', title: 'Media', of: ['videosSection']},
+        {name: 'home', title: 'Homepage', of: homeSectionTypes.map((t) => t.name)},
       ],
       views: [{name: 'list'}],
     },
