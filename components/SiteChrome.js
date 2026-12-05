@@ -10,21 +10,25 @@ const Icon = ({d}) => (
   </svg>
 )
 
+/** A logo or badge image: {src, alt, w, h} (no size attributes when an editor's image has no known size). */
+const Pic = ({x, ...rest}) => <img src={x.src} alt={x.alt || ''} {...(x.w ? {width: x.w, height: x.h} : {})} {...rest} />
+
 export function SiteHeader({site, section}) {
+  const H = site.HEADER
   return (
     <header className="site-header" id="top" data-header="">
       <div className="hdr">
-        <a className="hdr__logo" href="/" aria-label="Sunstate Family Practice and Skin Cancer Clinic, home">
-          <img src="/assets/img/logo.webp" alt="Sunstate Family Practice & Skin Cancer Clinic" width="1900" height="868" />
+        <a className="hdr__logo" href="/" aria-label={H.homeLabel}>
+          <Pic x={H.logo} />
         </a>
-        <a className="btn btn--green hdr__booknow" href={site.HOTDOC} target="_blank" rel="noopener">Book now</a>
+        <a className="btn btn--green hdr__booknow" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookNow}</a>
 
         <nav className="hdr__nav" id="site-nav" aria-label="Main">
           <ul>
             {site.NAV.map((item) => (
-              <li key={item.href} className={item.children ? 'has-sub' : undefined}>
+              <li key={item.label + item.href} className={item.children?.length ? 'has-sub' : undefined}>
                 <a href={item.href} {...(section === item.href ? {className: 'is-current', 'aria-current': 'page'} : {})}>{item.label}</a>
-                {item.children && (
+                {item.children?.length > 0 && (
                   <>
                     <button className="sub-toggle" type="button" aria-expanded="false" aria-label={`Show ${item.label} pages`}>
                       <Icon d="M7.4 8.6L12 13.2l4.6-4.6L18 10l-6 6-6-6z" />
@@ -40,19 +44,19 @@ export function SiteHeader({site, section}) {
             ))}
           </ul>
           <div className="hdr__nav-cta">
-            <a className="btn btn--green" href={site.HOTDOC} target="_blank" rel="noopener">Book online</a>
-            <a className="hdr__nav-phone" href={site.TEL}>Call {site.PHONE}</a>
+            <a className="btn btn--green" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookOnline}</a>
+            <a className="hdr__nav-phone" href={site.TEL}>{`${H.callPrefix} ${site.PHONE}`}</a>
           </div>
         </nav>
 
         <a className="hdr__phone" href={site.TEL}>
-          <span className="hdr__phone-label">Call us</span>
+          <span className="hdr__phone-label">{H.callLabel}</span>
           <span className="hdr__phone-num">{site.PHONE}</span>
         </a>
-        <a className="btn btn--green hdr__book" href={site.HOTDOC} target="_blank" rel="noopener">Book online</a>
+        <a className="btn btn--green hdr__book" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookOnline}</a>
 
         <div className="hdr__icons">
-          <a className="icon-btn" href={site.TEL} aria-label={`Call ${site.PHONE}`}>
+          <a className="icon-btn" href={site.TEL} aria-label={`${H.callPrefix} ${site.PHONE}`}>
             <Icon d={PHONE_ICON} />
           </a>
           <button className="icon-btn hdr__burger" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-burger="">
@@ -73,11 +77,12 @@ const SOCIAL = [
 ]
 
 export function SiteFooter({site}) {
+  const F = site.FOOTER
   return (
     <footer className="footer">
       <div className="wrap footer__grid">
         <div className="footer__brand">
-          <img src="/assets/img/logo.webp" alt="Sunstate Family Practice & Skin Cancer Clinic" width="1900" height="868" loading="lazy" />
+          <Pic x={site.HEADER.logo} loading="lazy" />
           <ul className="social">
             {SOCIAL.filter(([key]) => site[key]).map(([key, label, d]) => (
               <li key={key}>
@@ -87,39 +92,30 @@ export function SiteFooter({site}) {
           </ul>
         </div>
         <div>
-          <h3>Contact</h3>
+          <h3>{F.contactTitle}</h3>
           <p>
             {site.ADDRESS}
             <br />
             <a href={site.TEL}>{site.PHONE}</a>
             <br />
-            After Hours: <a href={`tel:${site.AFTER_HOURS.replaceAll(' ', '')}`}>{site.AFTER_HOURS}</a>
+            {F.afterHoursLabel} <a href={`tel:${site.AFTER_HOURS.replaceAll(' ', '')}`}>{site.AFTER_HOURS}</a>
             <br />
             <a href={`mailto:${site.EMAIL}`}>{site.EMAIL}</a>
           </p>
         </div>
-        <div>
-          <h3>Services</h3>
-          <ul className="footer__links">
-            <li><a href="/total-body-mapping-victoria-point/">Total Body Mapping</a></li>
-            <li><a href="/chronic-disease-management/">Chronic Disease Management</a></li>
-            <li><a href="/ear-micro-suction/">Ear Micro Suction</a></li>
-            <li><a href="/skin-checks/">Skin Cancer Checks</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Quick Links</h3>
-          <ul className="footer__links">
-            <li><a href="/privacy-policy/">Website Privacy Policy</a></li>
-            <li><a href="/clinic-privacy-policy/">Clinic Privacy Policy</a></li>
-            <li><a href="/fees/">Practice Fees</a></li>
-            <li><a href="/terms/">Terms</a></li>
-            <li><a href="/careers/">Careers</a></li>
-          </ul>
-        </div>
+        {F.columns.map((col, i) => (
+          <div key={i}>
+            <h3>{col.title}</h3>
+            <ul className="footer__links">
+              {(col.links || []).map((l, j) => (
+                <li key={j}><a href={l.href}>{l.label}</a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
       <div className="wrap footer__areas">
-        <h3>Suburbs We Service</h3>
+        <h3>{F.suburbsTitle}</h3>
         <ul>
           {Object.entries(site.SUBURBS).map(([slug, s]) => (
             <li key={slug}><a href={`/${slug}/`}>{s.name}</a></li>
@@ -128,14 +124,12 @@ export function SiteFooter({site}) {
       </div>
       <div className="wrap footer__legal">
         <div className="footer__legal-row">
-          <p className="disclaimer">
-            <strong>Medical disclaimer.</strong> The information on this website is general in nature and is not a substitute for individual medical advice. Any surgical or invasive procedure, including biopsy and excision, carries risks. Before proceeding, you may wish to seek a second opinion from an appropriately qualified health practitioner. Some images on this website are illustrative.
-          </p>
-          <img className="footer__agpal" src="/assets/img/agpal.webp" alt="Proudly AGPAL accredited: our commitment to your safety and care" width="694" height="262" loading="lazy" />
+          <p className="disclaimer" dangerouslySetInnerHTML={{__html: F.disclaimer}} />
+          {F.badge?.src && <Pic x={F.badge} className="footer__agpal" loading="lazy" />}
         </div>
         <div className="footer__bottom">
-          <p>© <span data-year="">2026</span> Sunstate Family Practice &amp; Skin Cancer Clinic</p>
-          <p>Powered by <a href="https://onlinemarketingfordoctors.com/" target="_blank" rel="noopener">Online Marketing For Doctors</a></p>
+          <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}</p>
+          {F.poweredByName && <p>{F.poweredByLabel} <a href={F.poweredByUrl} target="_blank" rel="noopener">{F.poweredByName}</a></p>}
         </div>
       </div>
     </footer>
