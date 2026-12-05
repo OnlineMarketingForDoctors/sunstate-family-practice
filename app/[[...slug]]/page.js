@@ -3,6 +3,7 @@ import Script from 'next/script'
 import {preload} from 'react-dom'
 import {notFound} from 'next/navigation'
 import {getSite} from '../../lib/site/pages.js'
+import {EMBED_SCRIPT} from '../../lib/site/render.js'
 import {SiteHeader, SiteFooter, ToTop, Lightbox} from '../../components/SiteChrome.js'
 
 export const dynamicParams = false
@@ -48,6 +49,7 @@ export async function SitePage({page, site}) {
       <ToTop />
       <Lightbox />
       <Script src="/assets/main.js" strategy="afterInteractive" />
+      {page.main.includes('data-form-id=') && <Script src={EMBED_SCRIPT} strategy="afterInteractive" />}
     </>
   )
 }

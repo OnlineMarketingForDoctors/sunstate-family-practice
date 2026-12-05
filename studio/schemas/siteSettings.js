@@ -123,22 +123,16 @@ export default defineType({
     str('quickFeesText', 'Fees: small line', 'quick'),
     str('quickFeesLink', 'Fees: link', 'quick', {description: 'e.g. /fees/'}),
 
-    // contact form (homepage and Contact page)
+    // contact form (homepage and Contact page): the text around it and the LeadConnector form
     str('formHeading', 'Heading', 'form', {description: 'Where the form section is left without a heading'}),
     defineField({name: 'formIntro', type: 'text', rows: 2, title: 'Introduction', group: 'form'}),
     defineField({name: 'formNote', type: 'text', rows: 3, title: 'Note below the details', group: 'form'}),
     str('formPhoneLabel', 'Details: phone label', 'form'),
     str('formEmailLabel', 'Details: email label', 'form'),
     str('formVisitLabel', 'Details: address label', 'form'),
-    ...[['First', 'First name'], ['Last', 'Last name'], ['Email', 'Email'], ['Phone', 'Phone'], ['Message', 'Message'], ['Source', '“How did you hear about us?”']].map(([key, title]) =>
-      defineField({name: `form${key}`, type: 'object', title: `Field: ${title}`, group: 'form', options: {collapsible: true, collapsed: true}, fields: [
-        defineField({name: 'label', type: 'string', title: 'Label'}),
-        defineField({name: 'error', type: 'string', title: 'Message when it is missing or wrong'}),
-      ]})),
-    str('formChoose', 'Choices: placeholder', 'form', {description: 'e.g. Choose one'}),
-    defineField({name: 'formSources', type: 'array', title: 'Choices for “How did you hear about us?”', of: [{type: 'string'}], group: 'form'}),
-    defineField({name: 'formPrivacy', type: 'simpleText', title: 'Privacy note above the button', group: 'form'}),
-    str('formSubmit', 'Button text', 'form'),
+    str('formEmbedId', 'LeadConnector form ID', 'form', {description: 'The form itself (fields, messages, thank-you page) is edited in LeadConnector. The ID is the end of its address, e.g. YJCsXOXktbWowbrkM4sH'}),
+    str('formEmbedName', 'Form name', 'form', {description: 'Read out by screen readers'}),
+    defineField({name: 'formEmbedHeight', type: 'number', title: 'Starting height (pixels)', description: 'The form resizes itself once it loads', group: 'form'}),
   ],
   preview: {prepare: () => ({title: 'Site settings'})},
 })

@@ -367,6 +367,8 @@ body.has-lightbox { overflow: hidden; }
 .contact__details span { font-family: var(--f-display); font-weight: 800; font-size: .875rem; color: #8FE3B8; }
 .contact__details a { color: #fff; font-weight: 700; }
 .contact__urgent { font-size: .9375rem !important; color: rgba(255,255,255,.7) !important; border-left: 3px solid #8FE3B8; padding-left: 14px; }
+.contact__embed { background: #fff; border-radius: var(--r-xl); box-shadow: var(--sh-3); padding: clamp(16px, 3vw, 32px); }
+.contact__embed iframe { display: block; width: 100%; border: 0; }
 .contact__form { background: #fff; color: var(--plum-ink); border-radius: var(--r-xl); padding: clamp(24px, 4vw, 48px); box-shadow: var(--sh-3); display: grid; gap: 18px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .field { display: grid; gap: 6px; }
