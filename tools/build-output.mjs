@@ -16,7 +16,7 @@ const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'
 const file = path.join(ROOT, '.redirects.json')
 const editor = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : []
 
-// redirects in vercel.json come first, so an editor's redirect can't override one set in code
+// any redirects in vercel.json come first; the site's redirects are edited in Sanity (lib/site/redirects.js)
 const fixed = new Set((vercel.redirects || []).map((r) => r.source))
 const extra = editor.filter((r) => !fixed.has(r.source))
 

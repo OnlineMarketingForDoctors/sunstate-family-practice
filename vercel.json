@@ -14,48 +14,6 @@
     }
   ],
   "trailingSlash": true,
-  "redirects": [
-    {
-      "source": "/mole-mapping-victoria-point/",
-      "destination": "/total-body-mapping-victoria-point/",
-      "permanent": true
-    },
-    {
-      "source": "/total-body-photography-victoria-point/",
-      "destination": "/total-body-mapping-victoria-point/",
-      "permanent": true
-    },
-    {
-      "source": "/total-body-mapping/",
-      "destination": "/total-body-mapping-victoria-point/",
-      "permanent": true
-    },
-    {
-      "source": "/skin-cancer-checks-update/",
-      "destination": "/skin-checks/",
-      "permanent": true
-    },
-    {
-      "source": "/skin-checks-redland-bay/",
-      "destination": "/skin-checks/",
-      "permanent": true
-    },
-    {
-      "source": "/pricing/",
-      "destination": "/fees/",
-      "permanent": true
-    },
-    {
-      "source": "/feed/",
-      "destination": "/news/",
-      "permanent": true
-    },
-    {
-      "source": "/author/:slug/",
-      "destination": "/news/",
-      "permanent": true
-    }
-  ],
   "rewrites": [
     {
       "source": "/studio/(.*)",

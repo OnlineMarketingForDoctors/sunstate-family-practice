@@ -1,0 +1,42 @@
+[
+ {
+  "from": "/mole-mapping-victoria-point/",
+  "to": "/total-body-mapping-victoria-point/",
+  "permanent": true
+ },
+ {
+  "from": "/total-body-photography-victoria-point/",
+  "to": "/total-body-mapping-victoria-point/",
+  "permanent": true
+ },
+ {
+  "from": "/total-body-mapping/",
+  "to": "/total-body-mapping-victoria-point/",
+  "permanent": true
+ },
+ {
+  "from": "/skin-cancer-checks-update/",
+  "to": "/skin-checks/",
+  "permanent": true
+ },
+ {
+  "from": "/skin-checks-redland-bay/",
+  "to": "/skin-checks/",
+  "permanent": true
+ },
+ {
+  "from": "/pricing/",
+  "to": "/fees/",
+  "permanent": true
+ },
+ {
+  "from": "/feed/",
+  "to": "/news/",
+  "permanent": true
+ },
+ {
+  "from": "/author/*",
+  "to": "/news/",
+  "permanent": true
+ }
+]
