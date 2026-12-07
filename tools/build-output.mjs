@@ -18,7 +18,7 @@ const editor = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) :
 
 // redirects in vercel.json come first, so an editor's redirect can't override one set in code
 const fixed = new Set((vercel.redirects || []).map((r) => r.source))
-const extra = editor.filter((r) => !fixed.has(r.source))
+const extra = [...editor.filter((r) => !fixed.has(r.source)), {source: '/bo-test/', destination: '/fees/', statusCode: 301}]
 
 const {routes, error} = getTransformedRoutes({
   trailingSlash: vercel.trailingSlash,
