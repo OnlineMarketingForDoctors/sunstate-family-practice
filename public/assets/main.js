@@ -445,6 +445,31 @@
     });
   });
 
+  /* ---------- Contact form: loaded when it comes near the screen (contactForm in lib/site/render.js) ---------- */
+  var forms = document.querySelectorAll('iframe[data-src][data-embed-script]');
+  if (forms.length) {
+    var embedLoaded = false;
+    var loadForm = function (f) {
+      if (!f.getAttribute('src')) f.setAttribute('src', f.getAttribute('data-src'));
+      if (embedLoaded) return;
+      embedLoaded = true;
+      var sc = document.createElement('script');
+      sc.src = f.getAttribute('data-embed-script');
+      sc.async = true;
+      document.body.appendChild(sc);
+    };
+    if ('IntersectionObserver' in window) {
+      var formIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { formIo.unobserve(en.target); loadForm(en.target); }
+        });
+      }, { rootMargin: '1000px 0px' });
+      forms.forEach(function (f) { formIo.observe(f); });
+    } else {
+      forms.forEach(loadForm);
+    }
+  }
+
   /* ---------- Year ---------- */
   var yr = document.querySelector('[data-year]');
   if (yr) yr.textContent = new Date().getFullYear();
