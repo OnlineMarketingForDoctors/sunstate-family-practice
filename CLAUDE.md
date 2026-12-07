@@ -13,6 +13,8 @@ This site must stay out of search results until the owner explicitly says otherw
 
 **The `/sitemap/` page** (`page-sitemap`, "Sitemap" under Pages, linked from the footer after the copyright line) is an ordinary HTML page for visitors, not an XML sitemap. Its Sitemap section (`sitemapSection`) lists every page, service, suburb, doctor and news article automatically, leaving out pages with "Hide from search engines" ticked, the 404 page and the old WordPress category archives (`sitemapGroups()` in `lib/site/pages.js`). Pages containing it are built after all the others.
 
+**`/llms.txt`** (a Markdown guide to the site for AI assistants, https://llmstxt.org) is written at build time by `app/llms.txt/route.js` from `llmsTxt()` in `lib/site/llms.js`: clinic details from Site settings, then the same pages as the `/sitemap/` page (hidden pages left out) with their SEO descriptions, news articles under "Optional". It is not a sitemap and doesn't change the noindex layers.
+
 Don't add `Disallow: /` to `robots.txt`. A crawler that is blocked from fetching a page never sees its noindex header or tag, so the URL can still show up in results. If you add a `robots.txt`, leave crawling allowed.
 
 ## How the site is built
