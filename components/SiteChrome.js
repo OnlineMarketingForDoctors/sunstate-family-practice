@@ -1,5 +1,7 @@
 // The header, footer, back-to-top button and video lightbox shared by every page.
 // Behaviour (menu, sliders, lightbox) comes from /assets/main.js.
+// External links open in a new tab with rel="noopener nofollow" (extLink, lib/site/links.js).
+import {extLink, externalLinks} from '../lib/site/links.js'
 
 const PHONE_ICON =
   'M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z'
@@ -21,13 +23,13 @@ export function SiteHeader({site, section}) {
         <a className="hdr__logo" href="/" aria-label={H.homeLabel}>
           <Pic x={H.logo} />
         </a>
-        <a className="btn btn--green hdr__booknow" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookNow}</a>
+        <a className="btn btn--green hdr__booknow" href={site.HOTDOC} {...extLink(site.HOTDOC)}>{H.bookNow}</a>
 
         <nav className="hdr__nav" id="site-nav" aria-label="Main">
           <ul>
             {site.NAV.map((item) => (
               <li key={item.label + item.href} className={item.children?.length ? 'has-sub' : undefined}>
-                <a href={item.href} {...(section === item.href ? {className: 'is-current', 'aria-current': 'page'} : {})}>{item.label}</a>
+                <a href={item.href} {...extLink(item.href)} {...(section === item.href ? {className: 'is-current', 'aria-current': 'page'} : {})}>{item.label}</a>
                 {item.children?.length > 0 && (
                   <>
                     <button className="sub-toggle" type="button" aria-expanded="false" aria-label={`Show ${item.label} pages`}>
@@ -35,7 +37,7 @@ export function SiteHeader({site, section}) {
                     </button>
                     <ul className="sub">
                       {item.children.map((c) => (
-                        <li key={c.label}><a href={c.href}>{c.label}</a></li>
+                        <li key={c.label}><a href={c.href} {...extLink(c.href)}>{c.label}</a></li>
                       ))}
                     </ul>
                   </>
@@ -44,7 +46,7 @@ export function SiteHeader({site, section}) {
             ))}
           </ul>
           <div className="hdr__nav-cta">
-            <a className="btn btn--green" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookOnline}</a>
+            <a className="btn btn--green" href={site.HOTDOC} {...extLink(site.HOTDOC)}>{H.bookOnline}</a>
             <a className="hdr__nav-phone" href={site.TEL}>{`${H.callPrefix} ${site.PHONE}`}</a>
           </div>
         </nav>
@@ -53,7 +55,7 @@ export function SiteHeader({site, section}) {
           <span className="hdr__phone-label">{H.callLabel}</span>
           <span className="hdr__phone-num">{site.PHONE}</span>
         </a>
-        <a className="btn btn--green hdr__book" href={site.HOTDOC} target="_blank" rel="noopener">{H.bookOnline}</a>
+        <a className="btn btn--green hdr__book" href={site.HOTDOC} {...extLink(site.HOTDOC)}>{H.bookOnline}</a>
 
         <div className="hdr__icons">
           <a className="icon-btn" href={site.TEL} aria-label={`${H.callPrefix} ${site.PHONE}`}>
@@ -86,7 +88,7 @@ export function SiteFooter({site}) {
           <ul className="social">
             {SOCIAL.filter(([key]) => site[key]).map(([key, label, d]) => (
               <li key={key}>
-                <a href={site[key]} target="_blank" rel="noopener" aria-label={label}><Icon d={d} /></a>
+                <a href={site[key]} {...extLink(site[key])} aria-label={label}><Icon d={d} /></a>
               </li>
             ))}
           </ul>
@@ -108,7 +110,7 @@ export function SiteFooter({site}) {
             <h3>{col.title}</h3>
             <ul className="footer__links">
               {(col.links || []).map((l, j) => (
-                <li key={j}><a href={l.href}>{l.label}</a></li>
+                <li key={j}><a href={l.href} {...extLink(l.href)}>{l.label}</a></li>
               ))}
             </ul>
           </div>
@@ -124,12 +126,12 @@ export function SiteFooter({site}) {
       </div>
       <div className="wrap footer__legal">
         <div className="footer__legal-row">
-          <p className="disclaimer" dangerouslySetInnerHTML={{__html: F.disclaimer}} />
+          <p className="disclaimer" dangerouslySetInnerHTML={{__html: externalLinks(F.disclaimer)}} />
           {F.badge?.src && <Pic x={F.badge} className="footer__agpal" loading="lazy" />}
         </div>
         <div className="footer__bottom">
           <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}{F.sitemapLabel && <> · <a href="/sitemap/">{F.sitemapLabel}</a></>}</p>
-          {F.poweredByName && <p className="footer__powered">{F.poweredByIcon?.src && <Pic x={F.poweredByIcon} className="footer__powered-icon" loading="lazy" />}{F.poweredByLabel} <a href={F.poweredByUrl} target="_blank" rel="noopener">{F.poweredByName}</a></p>}
+          {F.poweredByName && <p className="footer__powered">{F.poweredByIcon?.src && <Pic x={F.poweredByIcon} className="footer__powered-icon" loading="lazy" />}{F.poweredByLabel} <a href={F.poweredByUrl} {...extLink(F.poweredByUrl)}>{F.poweredByName}</a></p>}
         </div>
       </div>
     </footer>
