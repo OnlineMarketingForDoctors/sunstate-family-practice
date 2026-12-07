@@ -24,6 +24,7 @@ export default defineType({
     {name: 'cta', title: 'Call to action'},
     {name: 'quick', title: 'Quick links bar'},
     {name: 'form', title: 'Contact form'},
+    {name: 'redirects', title: 'Redirects'},
   ],
   fields: [
     // clinic details (shown on many pages; the header and footer use some of them too)
@@ -135,6 +136,70 @@ export default defineType({
     str('formEmbedId', 'LeadConnector form ID', 'form', {description: 'The form itself (fields, messages, thank-you page) is edited in LeadConnector. The ID is the end of its address, e.g. YJCsXOXktbWowbrkM4sH'}),
     str('formEmbedName', 'Form name', 'form', {description: 'Read out by screen readers'}),
     defineField({name: 'formEmbedHeight', type: 'number', title: 'Starting height (pixels)', description: 'The form resizes itself once it loads', group: 'form'}),
+
+    // redirects (old addresses sent to new ones); the site build turns them into real 301/302 redirects on Vercel
+    defineField({
+      name: 'redirects',
+      title: 'Redirects',
+      description:
+        'Send visitors and search engines from an old address to a new one. Takes effect when the site rebuilds after publishing (a minute or two). To redirect a whole section, end the old address with * (e.g. /old-news/*).',
+      group: 'redirects',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          name: 'redirect',
+          title: 'Redirect',
+          fields: [
+            defineField({
+              name: 'from',
+              title: 'Old address',
+              type: 'string',
+              description: 'The path on this site, e.g. /old-page/ (a full address on sunstatefamilypractice.com.au also works)',
+              validation: (r) =>
+                r.required().custom((v) => {
+                  if (!v) return true
+                  const p = v.trim().replace(/^https?:\/\/(www\.)?sunstatefamilypractice\.com\.au/i, '')
+                  if (!p.startsWith('/')) return 'Start with / (a path on this site)'
+                  if (p === '/' || p === '/*') return 'The homepage can’t be redirected'
+                  if (/^\/studio(\/|$)/.test(p)) return 'The Studio can’t be redirected'
+                  if (/\s/.test(p)) return 'No spaces'
+                  return true
+                }),
+            }),
+            defineField({
+              name: 'to',
+              title: 'New address',
+              type: 'string',
+              description: 'A page on this site, e.g. /fees/, or a full address on another website',
+              validation: (r) =>
+                r.required().custom((v) => (!v || /^(\/|https?:\/\/)/.test(v.trim()) ? true : 'Start with / or https://')),
+            }),
+            defineField({
+              name: 'permanent',
+              title: 'Permanent',
+              type: 'boolean',
+              initialValue: true,
+              description: 'On: a permanent (301) redirect; search engines move the old address’s ranking to the new one. Off: temporary (302).',
+            }),
+          ],
+          preview: {
+            select: {from: 'from', to: 'to', permanent: 'permanent'},
+            prepare: ({from, to, permanent}) => ({title: `${from || '?'} → ${to || '?'}`, subtitle: permanent === false ? 'Temporary (302)' : 'Permanent (301)'}),
+          },
+        },
+      ],
+      validation: (r) =>
+        r.custom((list) => {
+          const seen = new Set()
+          for (const x of list || []) {
+            const k = (x.from || '').trim().replace(/^https?:\/\/(www\.)?sunstatefamilypractice\.com\.au/i, '').replace(/\/?$/, '/')
+            if (seen.has(k)) return `${x.from} is listed twice`
+            seen.add(k)
+          }
+          return true
+        }),
+    }),
   ],
   preview: {prepare: () => ({title: 'Site settings'})},
 })

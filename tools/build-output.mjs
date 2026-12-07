@@ -1,0 +1,40 @@
+// The deployment in Vercel's Build Output API format (.vercel/output), so redirects edited in Sanity become real
+// redirects (lib/site/redirects.js). Run by tools/vercel-build.sh after `next build`:
+//
+//   node tools/build-output.mjs
+//
+// .vercel/output/static is a copy of out/, and .vercel/output/config.json holds the routes: everything in vercel.json
+// (headers, including X-Robots-Tag, trailing slashes, redirects, rewrites) plus the redirects from Site settings saved
+// by the build in .redirects.json. When this folder exists Vercel serves it instead of out/ and vercel.json.
+import fs from 'node:fs'
+import path from 'node:path'
+import {getTransformedRoutes} from '@vercel/routing-utils'
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
+const OUT = path.join(ROOT, '.vercel', 'output')
+const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'))
+const file = path.join(ROOT, '.redirects.json')
+const editor = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : []
+
+// redirects in vercel.json come first, so an editor's redirect can't override one set in code
+const fixed = new Set((vercel.redirects || []).map((r) => r.source))
+const extra = editor.filter((r) => !fixed.has(r.source))
+
+const {routes, error} = getTransformedRoutes({
+  trailingSlash: vercel.trailingSlash,
+  headers: vercel.headers,
+  redirects: [...(vercel.redirects || []), ...extra],
+  rewrites: vercel.rewrites,
+})
+if (error) {
+  console.error('build-output: invalid routes', error)
+  process.exit(1)
+}
+// addresses that match no file get the site's 404 page with a 404 status
+routes.push({handle: 'error'}, {status: 404, src: '^(?!/studio/).*$', dest: '/404.html'})
+
+fs.rmSync(OUT, {recursive: true, force: true})
+fs.mkdirSync(OUT, {recursive: true})
+fs.cpSync(path.join(ROOT, 'out'), path.join(OUT, 'static'), {recursive: true})
+fs.writeFileSync(path.join(OUT, 'config.json'), JSON.stringify({version: 3, routes}, null, 1) + '\n')
+console.log(`build-output: ${routes.length} routes, ${extra.length} redirects from Site settings`)

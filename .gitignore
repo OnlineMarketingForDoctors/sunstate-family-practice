@@ -6,3 +6,5 @@ out/
 tools/sanity/seed.json
 studio/.sanity/
 public/studio/
+.redirects.json
+.vercel/
