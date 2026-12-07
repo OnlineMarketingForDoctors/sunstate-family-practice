@@ -17,12 +17,27 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({params}) {
   const {slug} = await params
-  const page = (await getSite()).pages.get(pathOf(slug))
+  const p = pathOf(slug)
+  const {pages, site} = await getSite()
+  const page = pages.get(p)
   if (!page) return {}
+  // addresses on the live domain: the canonical says which address search engines should list (not this preview's)
+  const abs = (u) => (/^https?:/.test(u) ? u : site.LIVE.replace(/\/+$/, '') + u)
+  const img = page.image
   return {
     title: page.title,
     ...(page.description ? {description: page.description} : {}),
-    openGraph: {title: page.title, ...(page.description ? {description: page.description} : {})},
+    alternates: {canonical: abs(p)},
+    openGraph: {
+      title: page.title,
+      ...(page.description ? {description: page.description} : {}),
+      url: abs(p),
+      siteName: 'Sunstate Family Practice',
+      locale: 'en_AU',
+      type: page.kind === 'post' ? 'article' : 'website',
+      ...(img ? {images: [{url: abs(img.src), width: img.width, height: img.height, ...(img.alt ? {alt: img.alt} : {})}]} : {}),
+    },
+    twitter: {card: img ? 'summary_large_image' : 'summary'},
     // a page hidden from search engines in Sanity stays noindex even when the root layout allows indexing
     ...(page.noindex ? {robots: {index: false, follow: false}} : {}),
   }

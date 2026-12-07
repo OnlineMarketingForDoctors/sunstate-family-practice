@@ -11,9 +11,9 @@ export default function RootLayout({children}) {
   return (
     <html lang="en-AU" suppressHydrationWarning>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,500;0,700;0,800;0,900;1,700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet" />
+        {/* the site's own fonts (@font-face in styles.css), fetched early so text doesn't change font after it shows */}
+        <link rel="preload" href="/assets/fonts/red-hat-display-latin.woff2" as="font" type="font/woff2" crossOrigin="" />
+        <link rel="preload" href="/assets/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossOrigin="" />
         <link rel="stylesheet" href="/assets/styles.css" />
         <script dangerouslySetInnerHTML={{__html: 'document.documentElement.classList.add("js")'}} />
       </head>

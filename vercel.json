@@ -41,6 +41,16 @@
       "permanent": true
     },
     {
+      "source": "/pricing/",
+      "destination": "/fees/",
+      "permanent": true
+    },
+    {
+      "source": "/feed/",
+      "destination": "/news/",
+      "permanent": true
+    },
+    {
       "source": "/author/:slug/",
       "destination": "/news/",
       "permanent": true
