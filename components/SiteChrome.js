@@ -2,6 +2,7 @@
 // Behaviour (menu, sliders, lightbox) comes from /assets/main.js.
 // External links open in a new tab with rel="noopener nofollow" (extLink, lib/site/links.js).
 import {extLink, externalLinks} from '../lib/site/links.js'
+import {srcsetFor} from '../lib/site/images.js'
 
 const PHONE_ICON =
   'M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z'
@@ -13,7 +14,11 @@ const Icon = ({d}) => (
 )
 
 /** A logo or badge image: {src, alt, w, h} (no size attributes when an editor's image has no known size). */
-const Pic = ({x, ...rest}) => <img src={x.src} alt={x.alt || ''} {...(x.w ? {width: x.w, height: x.h} : {})} {...rest} />
+// sizes: how wide the image is shown, so the browser picks a small copy (srcsetFor, lib/site/images.js)
+const Pic = ({x, sizes, ...rest}) => {
+  const srcSet = sizes && srcsetFor(x.src)
+  return <img src={x.src} alt={x.alt || ''} {...(x.w ? {width: x.w, height: x.h} : {})} {...(srcSet ? {srcSet, sizes} : {})} {...rest} />
+}
 
 export function SiteHeader({site, section}) {
   const H = site.HEADER
@@ -21,7 +26,7 @@ export function SiteHeader({site, section}) {
     <header className="site-header" id="top" data-header="">
       <div className="hdr">
         <a className="hdr__logo" href="/" aria-label={H.homeLabel}>
-          <Pic x={H.logo} />
+          <Pic x={H.logo} sizes="130px" />
         </a>
         <a className="btn btn--green hdr__booknow" href={site.HOTDOC} {...extLink(site.HOTDOC)}>{H.bookNow}</a>
 
@@ -84,7 +89,7 @@ export function SiteFooter({site}) {
     <footer className="footer">
       <div className="wrap footer__grid">
         <div className="footer__brand">
-          <Pic x={site.HEADER.logo} loading="lazy" />
+          <Pic x={site.HEADER.logo} sizes="240px" loading="lazy" />
           <ul className="social">
             {SOCIAL.filter(([key]) => site[key]).map(([key, label, d]) => (
               <li key={key}>
@@ -127,7 +132,7 @@ export function SiteFooter({site}) {
       <div className="wrap footer__legal">
         <div className="footer__legal-row">
           <p className="disclaimer" dangerouslySetInnerHTML={{__html: externalLinks(F.disclaimer)}} />
-          {F.badge?.src && <Pic x={F.badge} className="footer__agpal" loading="lazy" />}
+          {F.badge?.src && <Pic x={F.badge} className="footer__agpal" sizes="220px" loading="lazy" />}
         </div>
         <div className="footer__bottom">
           <p>© <span data-year="">{new Date().getFullYear()}</span> {F.copyright}{F.sitemapLabel && <> · <a href="/sitemap/">{F.sitemapLabel}</a></>}</p>

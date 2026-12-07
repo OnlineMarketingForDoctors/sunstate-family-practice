@@ -10,5 +10,7 @@ cp -r studio/dist public/studio
 # the Studio is part of the noindexed site too
 sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' public/studio/index.html
 
+# smaller copies of new or changed photos (responsive images, lib/site/images.js)
+node tools/image-variants.mjs
 npx next build
 echo "out/: $(find out -name index.html | wc -l) pages"

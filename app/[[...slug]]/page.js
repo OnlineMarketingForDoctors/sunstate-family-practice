@@ -38,9 +38,10 @@ export default async function Page({params}) {
 }
 
 /** A built page inside the site's header and footer. */
-export async function SitePage({page, site}) {
+export async function SitePage({page, site, preloadHero = true}) {
   if (!page) notFound()
-  if (page.preload) preload(page.preload, {as: 'image'})
+  const pre = page.preload
+  if (preloadHero && pre) preload(pre.href, {as: 'image', ...(pre.srcSet ? {imageSrcSet: pre.srcSet, imageSizes: pre.sizes || '100vw'} : {})})
   return (
     <>
       {page.jsonld && <script type="application/ld+json" dangerouslySetInnerHTML={{__html: page.jsonld}} />}

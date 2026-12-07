@@ -8,7 +8,8 @@ export async function generateMetadata() {
   return {title: page.title, ...(page.description ? {description: page.description} : {})}
 }
 
+// no hero preload: Next includes this page in every page's build, and its preload would load on every page
 export default async function NotFound() {
   const {pages, site} = await getSite()
-  return <SitePage page={pages.get('/404/')} site={site} />
+  return <SitePage page={pages.get('/404/')} site={site} preloadHero={false} />
 }
