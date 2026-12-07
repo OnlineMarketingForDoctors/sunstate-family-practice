@@ -8,7 +8,7 @@ export default defineType({
   type: 'image',
   options: {hotspot: true},
   fields: [
-    defineField({name: 'alt', type: 'string', title: 'Description for screen readers', description: 'Leave empty for purely decorative photos'}),
+    defineField({name: 'alt', type: 'string', title: 'Alt text', description: 'Describes the photo for screen readers and search engines, wherever it appears on the site. Left empty, the site uses its default description of this photo'}),
     defineField({name: 'localSrc', type: 'string', hidden: true, readOnly: true}),
     defineField({name: 'localRef', type: 'string', hidden: true, readOnly: true}),
   ],

@@ -41,7 +41,7 @@ export default defineType({
       title: 'Image',
       options: {hotspot: true},
       fields: [
-        defineField({name: 'alt', type: 'string', title: 'Description for screen readers'}),
+        defineField({name: 'alt', type: 'string', title: 'Alt text', description: 'Describes the image for screen readers and search engines. Left empty, the site uses its default description of this image'}),
         defineField({name: 'link', type: 'string', title: 'Link (optional)', description: 'Makes the image clickable: a page on this site (e.g. /fees/), a full web address or a PDF'}),
         // set by the import: the site keeps serving its own copy of the photo until it is replaced here
         defineField({name: 'localSrc', type: 'string', hidden: true, readOnly: true}),
