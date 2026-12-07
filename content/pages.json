@@ -2380,7 +2380,19 @@
    "body": [
     {
      "t": "p",
-     "html": "Home visits are conducted within a 2km radius of the practice for patients whose condition prevents them from attending the surgery. Home visits are not bulk billed."
+     "html": "Our preference is to see patients at the practice, where our doctors have access to the equipment, facilities and clinical support needed to provide comprehensive medical care."
+    },
+    {
+     "t": "p",
+     "html": "Home visits may be available for our regular patients who are unable to attend the practice due to their health or medical circumstances. Requests are considered individually by the treating doctor, taking into account the patient’s needs and whether a home visit can be provided safely and appropriately."
+    },
+    {
+     "t": "p",
+     "html": "Home visits are limited and are not routinely available."
+    },
+    {
+     "t": "p",
+     "html": "Outside our usual opening hours, patients can access our after-hours medical service, which may provide home visits where appropriate."
     }
    ],
    "variant": "band",
@@ -2967,7 +2979,19 @@
    "body": [
     {
      "t": "p",
-     "html": "Home visits are conducted within a 2km radius of the practice for patients whose condition prevents them from attending the surgery. Home visits are not bulk billed."
+     "html": "Our preference is to see patients at the practice, where our doctors have access to the equipment, facilities and clinical support needed to provide comprehensive medical care."
+    },
+    {
+     "t": "p",
+     "html": "Home visits may be available for our regular patients who are unable to attend the practice due to their health or medical circumstances. Requests are considered individually by the treating doctor, taking into account the patient’s needs and whether a home visit can be provided safely and appropriately."
+    },
+    {
+     "t": "p",
+     "html": "Home visits are limited and are not routinely available."
+    },
+    {
+     "t": "p",
+     "html": "Outside our usual opening hours, patients can access our after-hours medical service, which may provide home visits where appropriate."
     }
    ],
    "variant": "split",
