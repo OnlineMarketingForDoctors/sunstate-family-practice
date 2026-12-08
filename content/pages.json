@@ -3013,7 +3013,15 @@
    "body": [
     {
      "t": "p",
-     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on <strong>134-100 (Home Doctor)</strong>. After hours care is also available at the Redlands Public Hospital <a href=\"tel:3488 3111\">3488 3111. Private emergency care is available at South Brisbane Mater Private</a><a href=\"tel:3163 8111\">3163 8111</a><a href=\"tel:3488 3111\">and Greenslopes Private Hospital</a><a href=\"tel:3394 7111\">3394 7111</a><a href=\"tel:3488 3111\">.</a>"
+     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on <strong><a href=\"tel:134100\">134-100</a></strong> (Home Doctor)."
+    },
+    {
+     "t": "p",
+     "html": "After hours care is also available at the Redlands Public Hospital <strong><a href=\"tel:+61734883111\">3488 3111</a></strong>."
+    },
+    {
+     "t": "p",
+     "html": "Private emergency care is available at South Brisbane Mater Private <strong><a href=\"tel:+61731638111\">3163 8111</a></strong> and Greenslopes Private Hospital <strong><a href=\"tel:+61733947111\">3394 7111</a></strong>."
     }
    ],
    "variant": "band",
