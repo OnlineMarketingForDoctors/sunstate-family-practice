@@ -42,7 +42,16 @@ export function SiteHeader({site, section}) {
                     </button>
                     <ul className="sub">
                       {item.children.map((c) => (
-                        <li key={c.label}><a href={c.href} {...extLink(c.href)}>{c.label}</a></li>
+                        <li key={c.label}>
+                          <a href={c.href} {...extLink(c.href)}>{c.label}</a>
+                          {c.children?.length > 0 && (
+                            <ul className="sub2">
+                              {c.children.map((g) => (
+                                <li key={g.label}><a href={g.href} {...extLink(g.href)}>{g.label}</a></li>
+                              ))}
+                            </ul>
+                          )}
+                        </li>
                       ))}
                     </ul>
                   </>

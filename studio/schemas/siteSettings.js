@@ -71,7 +71,15 @@ export default defineType({
         fields: [
           defineField({name: 'label', type: 'string', title: 'Text', validation: (r) => r.required()}),
           defineField({name: 'href', type: 'string', title: 'Link', description: 'e.g. /our-services/', validation: (r) => r.required()}),
-          defineField({name: 'children', type: 'array', title: 'Drop-down links', of: [link('menuLink', 'Link')]}),
+          defineField({name: 'children', type: 'array', title: 'Drop-down links', of: [defineArrayMember({
+            type: 'object', name: 'menuLink', title: 'Link',
+            fields: [
+              defineField({name: 'label', type: 'string', title: 'Text', validation: (r) => r.required()}),
+              defineField({name: 'href', type: 'string', title: 'Link', description: 'A page on this site (e.g. /fees/) or a full web address', validation: (r) => r.required()}),
+              defineField({name: 'children', type: 'array', title: 'Links under this one', description: 'Shown indented below this link in the drop-down', of: [link('menuSubLink', 'Link')]}),
+            ],
+            preview: {select: {title: 'label', subtitle: 'href', children: 'children'}, prepare: ({title, subtitle, children}) => ({title, subtitle: children?.length ? `${subtitle} · ${children.length} links under it` : subtitle})},
+          })]}),
         ],
         preview: {select: {title: 'label', subtitle: 'href', children: 'children'}, prepare: ({title, subtitle, children}) => ({title, subtitle: children?.length ? `${subtitle} · ${children.length} drop-down links` : subtitle})},
       })],
