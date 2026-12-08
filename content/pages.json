@@ -5240,7 +5240,7 @@
      "a": [
       {
        "t": "p",
-       "html": "Basal cell carcinoma is not the same as melanoma, and a BCC does not turn into a melanoma. The two cancers start in different skin cells. BCC starts in basal cells, while <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma\">melanoma starts in pigment cells called melanocytes</a>. BCC is far more common and very rarely spreads. Melanoma is less common but can spread to other parts of the body, so finding it early matters more. Both are mainly caused by UV exposure, and people who have had a BCC have a higher risk of other skin cancers, so regular full skin checks are recommended."
+       "html": "Basal cell carcinoma is not the same as melanoma, and a BCC does not turn into a melanoma. The two cancers start in different skin cells. BCC starts in basal cells, while <a href=\"/melanoma-checks-victoria-point/\">melanoma starts in pigment cells called melanocytes</a>. BCC is far more common and very rarely spreads. Melanoma is less common but can spread to other parts of the body, so finding it early matters more. Both are mainly caused by UV exposure, and people who have had a BCC have a higher risk of other skin cancers, so regular full skin checks are recommended."
       }
      ]
     },
@@ -5322,6 +5322,1063 @@
    "_type": "ctaSection",
    "heading": "Book your skin check",
    "text": "Worried about a spot that won’t heal or has changed? Book online or call our friendly reception team. No referral needed.",
+   "image": "/assets/img/family-beach.webp"
+  }
+ ],
+ "/melanoma-checks-victoria-point/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Melanoma Checks in Victoria Point",
+   "pill": "No referral needed",
+   "kicker": "At Sunstate Family Practice & Skin Cancer Clinic",
+   "intro": [
+    {
+     "t": "p",
+     "html": "A mole that looks different or has changed is worth checking, and our Victoria Point GPs can examine it with a dermatoscope and remove it on site if needed, with no referral required."
+    }
+   ],
+   "image": "/assets/img/melanoma-check.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Skin Cancer Checks",
+     "href": "/skin-checks/"
+    },
+    {
+     "label": "Melanoma Checks"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Melanoma is the most serious common type of skin cancer, and when it is found early, around <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/treating-melanoma/early-melanoma\">90% of melanomas can be cured with surgery</a>."
+    }
+   ],
+   "image": "/assets/img/skin-check-exam.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Melanoma checks at Sunstate Family Practice",
+   "flip": false,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "A melanoma check at Sunstate Family Practice in Victoria Point is a skin examination by a GP using a dermatoscope, a magnifying light that helps your doctor see whether a mole or spot shows the features of melanoma. If a mole looks potentially problematic, your GP can monitor it, take a biopsy or remove it at the practice, or refer you on."
+    },
+    {
+     "t": "p",
+     "html": "With some of the <a href=\"https://www.qld.gov.au/health/staying-healthy/preventing-skin-cancer/skin-cancer-explained\">highest rates of skin cancer in the world</a>, Queenslanders should treat a melanoma check as routine health care, like an optometrist check or cholesterol test."
+    },
+    {
+     "t": "p",
+     "html": "Our friendly doctors offer a traditional style of family care, with longer standard appointments and a proactive, patient-centred approach. That means your GP can examine a mole you are worried about and also consider your skin type, sun history, family history and general health at the same visit."
+    },
+    {
+     "t": "p",
+     "html": "If you have a mole that has changed, or a spot that looks different from the others, you do not need to wait for your next routine skin check. Book a melanoma check now."
+    }
+   ],
+   "image": "/assets/img/patient-consult.webp",
+   "sideImage": "/assets/img/dermatoscope-arm.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Melanoma checks at a glance",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Definition",
+       "A GP examination of your moles and skin, using a dermatoscope, to look for the features of melanoma and decide which spots need monitoring, biopsy or removal"
+      ],
+      [
+       "Ideal candidates",
+       "Adults and seniors with a new or changing mole, many moles, fair skin, a history of sunburn, a personal or family history of melanoma, or a weakened immune system"
+      ],
+      [
+       "Who performs it",
+       "GPs at Sunstate Family Practice &amp; Skin Cancer Clinic, several of whom have a special interest in skin cancer detection and management, dermatology and minor skin procedures"
+      ],
+      [
+       "Duration",
+       "A standard skin check typically takes between 15 and 45 minutes, depending on your skin type, the extent of sun damage and the number of spots that need examining"
+      ],
+      [
+       "Recovery time",
+       "None for the check itself. It is a non-invasive visual examination, and you can return to normal activities straight away. If a biopsy is taken, the wound usually heals over one to three weeks, depending on its size and location"
+      ],
+      [
+       "Key benefits",
+       "Earlier detection, when melanoma is thinner and most treatable. Dermoscopy is more accurate than looking with the naked eye alone. Biopsy and removal can be done on site where clinically appropriate"
+      ],
+      [
+       "Referral",
+       "Not needed"
+      ],
+      [
+       "Appointment options",
+       "Skin Spot Check (1 or 2 lesions), Full Skin Check, or Full Skin Check with Total Body Mapping"
+      ],
+      [
+       "Fees",
+       "Skin Spot Check $80 to $109. Full Skin Check $109 to $170. Full Skin Check with Total Body Mapping $219 to $280"
+      ],
+      [
+       "Indicative Medicare rebate",
+       "$20.55 to $45.05 for a Skin Spot Check and $45.05 to $87.10 for a Full Skin Check. The rebate applies to the skin check consultation only"
+      ],
+      [
+       "If a mole looks suspicious",
+       "Monitoring, a biopsy, or removal of the lesion at the practice or via referral"
+      ],
+      [
+       "Location",
+       "127 Link Road, Victoria Point QLD 4165"
+      ],
+      [
+       "How to book",
+       "Book online or call (07) 3207 7744"
+      ]
+     ],
+     "head": false,
+     "side": true
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "What is melanoma?",
+   "flip": true,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Melanoma is a skin cancer that starts in melanocytes, the <a href=\"https://melanoma.org.au/about-melanoma/\">skin’s pigment cells</a>. It is the most dangerous of the common skin cancers because, if it is not found early, it can spread through the blood and lymphatic system to other organs such as the lungs, liver and brain."
+    },
+    {
+     "t": "p",
+     "html": "Melanoma usually <a href=\"https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/check-for-signs-of-skin-cancer\">appears as a new spot, or an existing spot that changes in colour, size or shape</a>. It can also appear on skin that is not normally exposed to the sun, which is why a full skin check covers areas such as the soles of the feet, the scalp and between the toes."
+    }
+   ],
+   "image": "/assets/img/melanoma-magnifier.webp",
+   "sideImage": "/assets/img/freckled-shoulder.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "What a melanoma mole is, and how it differs from an ordinary mole",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "A “melanoma mole” is the everyday term for a melanoma that looks like a mole. Some melanomas develop in an existing mole, but many appear as a new spot on previously clear skin. Most moles are harmless. What matters is whether a spot has the features doctors associate with melanoma, and whether it is changing."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Feature",
+       "Typical ordinary mole",
+       "Feature that may suggest melanoma"
+      ],
+      [
+       "Shape",
+       "Roughly symmetrical, both halves look alike",
+       "Asymmetrical, the two halves look different"
+      ],
+      [
+       "Border",
+       "Smooth, even edge",
+       "Uneven, scalloped or notched edge"
+      ],
+      [
+       "Colour",
+       "One even shade of brown or tan",
+       "Several shades or patches of colour, such as brown, black, blue, red, white or grey"
+      ],
+      [
+       "Size",
+       "Stays the same size",
+       "More than 6 mm across, or smaller but growing"
+      ],
+      [
+       "Surface and feel",
+       "Flat or evenly raised, soft",
+       "Newly raised, firm to the touch, or a lump that is growing quickly"
+      ],
+      [
+       "Change over time",
+       "Stable over months and years",
+       "Changing in size, shape, colour or texture, or starting to itch or bleed"
+      ],
+      [
+       "Compared with your other moles",
+       "Looks like your other moles",
+       "Looks or feels different from your other spots"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "The features in this table are based on the <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/signs-symptoms-risks\">ABCD and EFG signs published by Cancer Council Australia</a>. Having one of these features does not mean a spot is melanoma, but it is a reason to have it checked by a doctor."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "Melanoma symptoms and early warning signs",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "The most common early melanoma symptom is a change in a mole or spot, rather than pain or feeling unwell. Early-stage melanoma usually causes no symptoms at all, which is why looking at your skin, and having it looked at, matters."
+    },
+    {
+     "t": "p",
+     "html": "See your GP if you notice:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A new spot that looks different from your other moles",
+      "A mole or spot that has changed in size, shape, colour or texture",
+      "A spot that has become raised, firm or is growing quickly",
+      "A spot that is itchy, tender, sore or bleeds",
+      "A sore that does not heal within a few weeks"
+     ]
+    }
+   ],
+   "image": "/assets/img/melanoma-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "The ABCD and EFG signs of melanoma compared",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Doctors use two sets of signs when assessing a spot. The <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/signs-symptoms-risks\">ABCD signs</a> describe the most common, flatter melanomas. The EFG signs describe melanomas, such as nodular and desmoplastic melanomas, that do not fit the ABCD pattern."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "ABCD signs (most common melanomas)",
+       "EFG signs (nodular and desmoplastic melanomas)"
+      ],
+      [
+       "A – Asymmetry: are the two halves of the spot different?",
+       "E – Elevated: is it raised?"
+      ],
+      [
+       "B – Border: are the edges uneven, scalloped or notched?",
+       "F – Firm: is it firm to touch?"
+      ],
+      [
+       "C – Colour: are there differing shades and colour patches?",
+       "G – Growing: is it growing quickly?"
+      ],
+      [
+       "D – Diameter: is it more than 6 mm across, or smaller but growing larger?",
+       ""
+      ],
+      [
+       "Tends to grow slowly across the surface of the skin",
+       "Can grow quickly in depth, and may be pink, red or the same colour as your skin rather than dark"
+      ]
+     ],
+     "head": true,
+     "side": false
+    },
+    {
+     "t": "h3",
+     "html": "Why nodular melanoma needs prompt attention",
+     "text": "Why nodular melanoma needs prompt attention"
+    },
+    {
+     "t": "p",
+     "html": "Nodular melanoma often looks like a firm, raised, evenly coloured lump, sometimes pink or red, so it can be mistaken for a pimple or insect bite that does not go away. Cancer Council Australia notes that nodular melanoma <a href=\"https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/check-for-signs-of-skin-cancer\">grows quickly and looks different from common melanomas</a>."
+    },
+    {
+     "t": "p",
+     "html": "In a large study reported by the Medical Journal of Australia, nodular melanomas made up <a href=\"https://insightplus.mja.com.au/2011/36/nodular-melanomas-key-reducing-deaths\">14% of melanomas but 37% of fatal melanomas</a>. If you have a new lump that is firm and growing over several weeks, book an appointment rather than waiting for your next routine check. Smartphone apps cannot reliably detect skin cancer, so they are not a substitute for having a doctor look at your skin."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "What early stage melanoma means",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Early stage melanoma is melanoma that has not spread beyond the skin. Healthdirect describes <a href=\"https://www.healthdirect.gov.au/just-diagnosed-with-skin-cancer\">stages 0 to 2 as early melanoma that has not spread from your skin</a>."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Stage",
+       "What it means"
+      ],
+      [
+       "Stage 0 (melanoma in situ)",
+       "The melanoma is confined to the outermost layer of the skin (epidermis)"
+      ],
+      [
+       "Stage 1",
+       "Has not spread beyond the primary site. Less than 1 mm thick, with or without ulceration, or 1 to 2 mm thick without ulceration"
+      ],
+      [
+       "Stage 2",
+       "Has not spread beyond the primary site, but is thicker than stage 1"
+      ],
+      [
+       "Stage 3",
+       "Has spread to nearby lymph nodes or surrounding tissue"
+      ],
+      [
+       "Stage 4",
+       "Has spread to distant skin, tissue or organs, such as the lungs, brain or bone"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "Staging descriptions are based on <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/diagnosing-melanoma\">Cancer Council Australia’s melanoma diagnosis information</a>. Thickness, called Breslow thickness, is measured by a pathologist after the spot is removed."
+    },
+    {
+     "t": "h3",
+     "html": "Why finding melanoma early changes the outcome",
+     "text": "Why finding melanoma early changes the outcome"
+    },
+    {
+     "t": "p",
+     "html": "The stage at which melanoma is found has a large effect on outcomes. Five-year relative survival in Australia was <a href=\"https://www.aihw.gov.au/reports/australias-health/cancer\">99% for melanoma diagnosed at Stage I, compared with 26% at Stage IV</a>. Cancer Council Australia notes that <a href=\"https://www.cancer.org.au/about-us/policy-and-advocacy/prevention/uv-radiation/related-resources/early-detection-of-skin-cancer\">melanomas detected by doctors tend to be thinner</a> than those people find themselves, and thinner melanomas carry a lower risk of death."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Facts about melanoma in Queensland and Australia",
+   "flip": false,
+   "tone": "mist",
+   "body": [
+    {
+     "t": "ul",
+     "items": [
+      "An estimated <a href=\"https://canceraustralia.gov.au/cancer-types/melanoma/statistics\">17,443 new cases of melanoma</a> were expected to be diagnosed in Australia in 2025.",
+      "There were <a href=\"https://canceraustralia.gov.au/cancer-types/melanoma/statistics\">1,527 deaths from melanoma in Australia in 2023</a>.",
+      "One Australian is <a href=\"https://melanoma.org.au/about-melanoma/melanoma-facts/\">diagnosed with melanoma every 30 minutes</a>, and melanoma is the most common cancer in Australians aged 20 to 39.",
+      "The age-standardised melanoma incidence rate in Australia <a href=\"https://www.aihw.gov.au/news-media/media-releases/2025/october/cancer-outcomes-improving-overall\">rose from 54 to an estimated 63 cases per 100,000 people</a> between 2000 and 2025.",
+      "Melanoma incidence <a href=\"https://canceraustralia.gov.au/cancer-types/melanoma/statistics\">rises with age, up to 80 to 84 years</a>, which is why regular checks matter for older adults and seniors.",
+      "In Queensland, <a href=\"https://www.health.qld.gov.au/newsroom/news/health-experts-the-hot-tip-for-sun-safety-advice\">4,085 people were diagnosed with melanoma in 2021</a>.",
+      "Queensland’s overall cancer incidence was <a href=\"https://www.choreport.health.qld.gov.au/archive/2025/our-health/cancer/annual-cancer-results\">12.7% higher than the national rate in 2020, largely driven by melanoma</a>.",
+      "Queensland is one of the parts of Australia where the <a href=\"https://www.arpansa.gov.au/do-you-still-need-check-uv-index-winter\">UV index stays at 3 or above right through winter</a>, the level at which sun protection is recommended."
+     ]
+    }
+   ],
+   "image": "/assets/img/man-sailing.webp",
+   "sideImage": "/assets/img/woman-sun-hat.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "Who has a higher risk of melanoma?",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "According to <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/signs-symptoms-risks\">Cancer Council Australia</a>, your risk of melanoma is higher if you have:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Had unprotected sun exposure when the UV index is 3 or above, especially short, intense exposure and sunburn",
+      "Had significant UV exposure when young",
+      "Many moles, especially irregularly shaped or unevenly coloured ones",
+      "Pale or freckled skin that burns easily and does not tan",
+      "Fair or red hair, and blue or green eyes",
+      "Had a previous melanoma or other skin cancer",
+      "A strong family history of melanoma",
+      "A weakened immune system from a medical condition or long-term immunosuppressive medicines"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Age is also a factor. Melanoma becomes more common as people get older, so adults and seniors in the Redlands who have spent years outdoors benefit from regular checks."
+    },
+    {
+     "t": "p",
+     "html": "Fewer than 2% of melanomas are linked to an inherited faulty gene. Family history may be more significant if two or more close relatives (a parent, sibling or child) have been diagnosed, especially with more than one melanoma or before age 40. If that applies to you, tell your GP."
+    }
+   ],
+   "image": "/assets/img/life-older.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "steps",
+   "heading": "What happens during a melanoma check at Sunstate Family Practice",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "A melanoma check with a GP at Sunstate Family Practice is straightforward, and it is done carefully. Your GP will:"
+    },
+    {
+     "t": "h3",
+     "html": "Talk through your history",
+     "text": "Talk through your history"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Past skin cancers, melanomas or biopsies",
+      "Family history of melanoma",
+      "Your sun exposure, sunburn history and any solarium use",
+      "Any moles or spots that concern you, and how they have changed"
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "Examine your skin",
+     "text": "Examine your skin"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "This may be a full skin examination or a more focused check, depending on what you are comfortable with",
+      "A full check includes areas that are easy to miss, such as the scalp, behind the ears, the soles of the feet and between the toes",
+      "You will be offered appropriate draping or a gown, and a chaperone if you would like one"
+     ]
+    },
+    {
+     "t": "h3",
+     "html": "Use a dermatoscope",
+     "text": "Use a dermatoscope"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "This is a special magnifying light that lets your GP see structures in the skin that are not visible to the naked eye",
+      "It helps them decide which spots are reassuring and which need closer follow up"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Dermoscopy improves accuracy: a <a href=\"https://doi.org/10.1002/14651858.CD011902.pub2\">Cochrane review of 104 studies</a> found that it diagnoses melanoma more accurately than looking at the skin alone."
+    },
+    {
+     "t": "h3",
+     "html": "Explain what they found and agree next steps",
+     "text": "Explain what they found and agree next steps"
+    },
+    {
+     "t": "p",
+     "html": "Your GP will tell you which spots look reassuring, which should be watched, and whether any need a biopsy or removal."
+    }
+   ],
+   "image": "/assets/img/video-dermatoscope.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "What happens if your GP finds a suspicious mole?",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "If a spot may be melanoma, your GP will discuss next steps, which might include monitoring, a biopsy, or removal of the lesion at the practice or via referral, depending on what is clinically appropriate. For a spot that may be melanoma, the usual approach is to <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/diagnosing-melanoma\">remove the whole spot (an excision biopsy)</a> so a pathologist can examine it."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Next step",
+       "What it involves"
+      ],
+      [
+       "Monitoring",
+       "The spot is watched over time, often with dermoscopic photos taken for comparison at a follow-up visit"
+      ],
+      [
+       "Biopsy",
+       "A sample of the spot, or more often for a suspected melanoma the whole spot, is removed under local anaesthetic and sent to a pathologist"
+      ],
+      [
+       "Removal",
+       "The lesion is removed in our on-site procedure room where clinically appropriate, or via referral, and the tissue is sent to pathology"
+      ],
+      [
+       "Referral",
+       "Your GP may refer you to a dermatologist, skin cancer surgeon or specialist melanoma unit, depending on the result"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "Before any procedure, your GP will explain what is involved, why it is recommended, the risks, the alternatives and the likely cost. Procedures attract additional costs, so please ask reception about the expected cost before proceeding."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "What is the treatment if melanoma is confirmed?",
+   "flip": true,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Surgery is the <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/treating-melanoma/early-melanoma\">most common treatment for early melanoma</a> (stages 0 to 2). After the diagnosis is confirmed, most people need a second procedure called a wide local excision, which removes a margin of normal-looking skin around where the melanoma was."
+    },
+    {
+     "t": "p",
+     "html": "The margin is usually 5 to 10 mm, depending on the type, thickness and location of the melanoma, and may be up to 20 mm for thicker tumours. A wide local excision is often done as a day procedure. Melanomas that have spread may need further tests, such as a sentinel lymph node biopsy or scans, and treatment by a specialist team."
+    }
+   ],
+   "image": "/assets/img/gp-reviewing-images.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Recovery milestones after a melanoma check, biopsy or excision",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "The melanoma check itself needs no recovery time. The timeline below applies if you have a biopsy or removal. Healing times vary with the size and location of the wound, and your GP will give you specific instructions."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Milestone",
+       "Typical timing",
+       "What to expect"
+      ],
+      [
+       "Melanoma check",
+       "Same day",
+       "No recovery. The check is a visual examination and you can return to normal activities straight away"
+      ],
+      [
+       "Excision biopsy",
+       "Same day, under local anaesthetic",
+       "The spot is removed and the wound is usually closed with stitches and covered with a dressing. Most people go home straight afterwards"
+      ],
+      [
+       "First few days",
+       "Days 1 to 3",
+       "The area may feel tight and tender for a few days. Simple pain relief is usually enough. Follow your wound care instructions and avoid straining the area"
+      ],
+      [
+       "Pathology result",
+       "Usually within 1 to 2 weeks",
+       "Your GP will contact you or book a review to explain the result and what happens next"
+      ],
+      [
+       "Stitch removal",
+       "Often 1 to 2 weeks, depending on the site",
+       "Stitches are removed at the practice. Wounds on the face usually heal faster than those on the back or legs"
+      ],
+      [
+       "Wide local excision (if melanoma is confirmed)",
+       "Usually within weeks of the diagnosis",
+       "A second, often day-stay procedure to remove a margin of skin. The tissue is checked by a pathologist for a clear margin"
+      ],
+      [
+       "Scar settling",
+       "Several months",
+       "The scar is usually pink at first and fades and flattens over time"
+      ],
+      [
+       "Ongoing follow-up",
+       "Every 6 to 12 months, as advised",
+       "People who have had melanoma are at higher risk of another one. RACGP guidelines recommend a skin check every six months, supported by total body photography and dermoscopy, for people at very high risk"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "This information is general. Your doctor will tailor your melanoma check, any procedure and your follow-up to your needs and risk factors."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "cards",
+   "heading": "What are the realistic outcomes of a melanoma check?",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "A melanoma check gives you a clear answer about the spots that worry you and a plan for the rest of your skin. Most people leave a check with one of these outcomes."
+    },
+    {
+     "t": "p",
+     "html": "A melanoma check cannot guarantee that you will never develop melanoma, and a new melanoma can appear between checks. That is why it helps to know your own skin and book promptly if something new or changing appears."
+    },
+    {
+     "t": "h3",
+     "html": "Reassurance",
+     "text": "Reassurance"
+    },
+    {
+     "t": "p",
+     "html": "Many moles are benign, and your GP will explain why a spot looks reassuring."
+    },
+    {
+     "t": "h3",
+     "html": "A monitoring plan",
+     "text": "A monitoring plan"
+    },
+    {
+     "t": "p",
+     "html": "A spot that is not clearly benign is photographed and reviewed at a set interval."
+    },
+    {
+     "t": "h3",
+     "html": "A biopsy or removal",
+     "text": "A biopsy or removal"
+    },
+    {
+     "t": "p",
+     "html": "A suspicious spot is removed and sent to pathology for a definite diagnosis."
+    },
+    {
+     "t": "h3",
+     "html": "A personal check schedule",
+     "text": "A personal check schedule"
+    },
+    {
+     "t": "p",
+     "html": "Your GP recommends how often you should be checked, based on your risk."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Melanoma check, self-check and Total Body Mapping compared",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "",
+       "Checking your own skin",
+       "GP melanoma check (Full Skin Check)",
+       "Full Skin Check with Total Body Mapping"
+      ],
+      [
+       "Who does it",
+       "You, or someone helping you",
+       "A GP using a dermatoscope",
+       "A GP using a dermatoscope, plus total body photography"
+      ],
+      [
+       "What it is for",
+       "Noticing new or changing spots between appointments",
+       "Assessing every spot for features of melanoma and other skin cancers",
+       "Creating a photographic baseline so changes can be compared over time"
+      ],
+      [
+       "Often suits",
+       "Everyone",
+       "Most adults as part of regular skin cancer monitoring, and anyone with a new or changing spot",
+       "People with many moles, freckles or sun-damaged skin, a personal or family history of melanoma, or who need closer monitoring"
+      ],
+      [
+       "How often",
+       "Regularly, in good light",
+       "Often annually, depending on your risk",
+       "As recommended by your GP"
+      ],
+      [
+       "Cost",
+       "Free",
+       "$109 to $170 ($63.95 to $82.90 out of pocket)",
+       "$219 to $280 ($173.95 to $192.90 out of pocket)"
+      ]
+     ],
+     "head": true,
+     "side": true
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "kicker": "Introducing our new service",
+   "heading": "How Total Body Mapping helps track moles for melanoma",
+   "flip": false,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Track your skin’s story with precision. If you have fair skin, a history of sunburns, or many moles, Total Body Mapping creates a consistent baseline so your GP can spot changes over time. Because change is one of the most important signs of melanoma, having photos to compare against can make a new or changing mole easier to identify."
+    },
+    {
+     "t": "p",
+     "html": "Total Body Mapping is booked alongside a Full Skin Check. The Total Body Mapping component is $110 including GST, on top of the skin check fee, and the Medicare rebate applies to the skin check consultation only."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"/total-body-mapping-victoria-point/\">Learn more about Total Body Mapping</a>"
+    }
+   ],
+   "image": "/assets/img/tbm-atbm-nurse.webp",
+   "sideImage": "/assets/img/video-mosaic-view.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "When to book a melanoma check",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Book a melanoma check with your GP if any of the following sound familiar:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "You have a new mole, or a mole that has changed in size, shape, colour or feel",
+      "You have a spot that looks different from your other moles",
+      "You have a firm, raised lump that is growing",
+      "You have not had a full skin check in the last 12 months",
+      "You have had melanoma or another skin cancer before",
+      "You have many moles, very fair skin, a family history of melanoma, or you have spent a lot of time outdoors"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "You do not need to wait to see something that is “obviously worrying”. If you are unsure about a mole or freckle, let your GP check it."
+    }
+   ],
+   "image": "/assets/img/woman-sun-hat.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "How to check your own skin for melanoma between appointments",
+   "tone": "white",
+   "body": [
+    {
+     "t": "ul",
+     "items": [
+      "Check your whole body in good light, including your scalp, soles of your feet, palms, between your toes and under your nails",
+      "Use a full-length mirror and a hand mirror, or ask someone to help with your back",
+      "Get to know what your moles normally look like, so you can tell when something changes",
+      "Take a photo of any spot you are unsure about, so you can compare it later",
+      "Book in promptly if you see a new, changing or unusual spot"
+     ]
+    }
+   ],
+   "image": "/assets/img/phone-mole-photo.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Melanoma check fees and Medicare rebates at Sunstate Family Practice",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is a private billing practice. A melanoma check is done as a Skin Spot Check or a Full Skin Check, and the fee depends on how many spots need checking and how long your appointment takes."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Appointment",
+       "Fee",
+       "Indicative Medicare rebate",
+       "Out-of-pocket cost"
+      ],
+      [
+       "Skin Spot Check (1 or 2 lesions)",
+       "$80 to $109",
+       "$20.55 to $45.05",
+       "$59.45 to $63.95"
+      ],
+      [
+       "Full Skin Check",
+       "$109 to $170",
+       "$45.05 to $87.10",
+       "$63.95 to $82.90"
+      ],
+      [
+       "Full Skin Check with Total Body Mapping (TBM)",
+       "$219 to $280",
+       "$45.05 to $87.10",
+       "$173.95 to $192.90"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "A $20 surcharge applies to appointments before 8am and after 5pm Monday to Friday, and to all Saturday appointments."
+    },
+    {
+     "t": "p",
+     "html": "See our <a href=\"/fees/\">fees and bulk billing page</a> for the full schedule of fees."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "Melanoma checks for Victoria Point and surrounding suburbs",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is located at <a href=\"https://maps.app.goo.gl/vVSyy3LcWYrA6RHM7\">127 Link Road, Victoria Point</a>, within easy reach of:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"https://www.google.com/maps/dir/Redland+Bay+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Redland Bay</a>",
+      "<a href=\"https://www.google.com/maps/dir/Thornlands+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Thornlands</a>",
+      "<a href=\"https://www.google.com/maps/dir/Wellington+Point+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Wellington Point</a>",
+      "<a href=\"https://www.google.com/maps/dir/Alexandra+Hills+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Alexandra Hills</a>",
+      "<a href=\"https://www.google.com/maps/dir/Cleveland+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Cleveland</a>",
+      "<a href=\"https://www.google.com/maps/dir/Capalaba+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Capalaba</a>",
+      "<a href=\"https://www.google.com/maps/dir/Sheldon+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Sheldon</a>"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Many of our patients fit a skin check into their usual GP care. Some book a dedicated longer appointment once a year and use that as their yearly “skin audit”."
+    },
+    {
+     "t": "p",
+     "html": "If you live or work anywhere in the Redlands and need a melanoma check, skin cancer check or a mole check, our team is happy to help."
+    },
+    {
+     "t": "p",
+     "html": "Consulting hours are Monday to Thursday 7.30am to 6pm, Friday 7.30am to 5pm and Saturday 8am to 1pm, all by appointment."
+    }
+   ],
+   "image": "/assets/img/jetty-victoria-point.webp"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "faq",
+   "heading": "FAQs",
+   "body": [
+    {
+     "t": "qa",
+     "q": "What are the early symptoms of melanoma?",
+     "a": [
+      {
+       "t": "p",
+       "html": "The early signs of melanoma are usually changes you can see in a mole or spot, rather than pain or feeling unwell. Look for a new spot or an existing mole that changes in size, shape, colour or texture. A spot that looks different from your other moles, has an uneven border or contains several colours should also be checked."
+      },
+      {
+       "t": "p",
+       "html": "Other warning signs include a firm, raised lump that grows quickly, or a spot that itches, bleeds or will not heal. Early melanoma may cause no discomfort, so do not wait for a spot to become painful before showing it to your GP."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "What does a melanoma mole look like?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Melanoma may look like an asymmetrical mole with an uneven or notched border and more than one colour. It may be larger than 6 mm across, although smaller melanomas can also occur. Changes in size, shape or colour are important, regardless of how large the spot is."
+      },
+      {
+       "t": "p",
+       "html": "Not all melanomas follow this pattern. Nodular melanoma can appear as a firm, raised lump that is evenly coloured, pink, red or skin coloured. The EFG signs, meaning elevated, firm and growing, can help identify these changes. Have any new, changing or unusual spots checked rather than relying on appearance alone."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Can early stage melanoma be cured?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Most melanomas found early can be cured with surgery. Cancer Council Australia reports that <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma/treating-melanoma/early-melanoma\">90% of melanomas detected early can be cured with surgery alone</a>, although the treatment needed depends on the melanoma’s thickness and other pathology findings."
+      },
+      {
+       "t": "p",
+       "html": "Early-stage melanoma, covering stages 0 to 2, has not spread beyond the skin. After the initial biopsy, treatment usually involves a wide local excision to remove a margin of skin around the site. Your GP or specialist will also recommend ongoing skin checks, because having had one melanoma increases your risk of developing another."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How is melanoma diagnosed at Sunstate Family Practice?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Assessment begins with your GP examining the spot using a dermatoscope, a handheld instrument that provides a magnified view of the skin. This examination can identify suspicious features, but a biopsy is needed to confirm whether the spot is melanoma."
+      },
+      {
+       "t": "p",
+       "html": "If melanoma is suspected, your GP will usually recommend removing the whole spot through an excision biopsy. This can be performed in our on-site procedure room where clinically appropriate. A pathologist examines the tissue, and the report confirms the diagnosis and records features, including melanoma thickness, that guide further treatment or referral."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Who will do my melanoma check?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Melanoma checks at Sunstate Family Practice are carried out by GPs, several of whom have a special interest in skin cancer detection and management. During the appointment, your GP will examine your skin, assess any spots of concern and explain whether monitoring, a biopsy or further assessment is needed."
+      },
+      {
+       "t": "p",
+       "html": "You can <a href=\"/our-team/\">choose your doctor</a> when booking online or ask reception about booking a GP with an interest in skin cancer. If you would benefit from seeing a dermatologist or skin cancer surgeon, your GP will discuss a referral with you."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How much does a melanoma check cost at Sunstate Family Practice in Victoria Point?",
+     "a": [
+      {
+       "t": "p",
+       "html": "A Skin Spot Check for one or two spots costs $80 to $109, while a Full Skin Check costs $109 to $170. The indicative Medicare rebate ranges from $20.55 to $45.05 for a Skin Spot Check and $45.05 to $87.10 for a Full Skin Check, depending on the consultation and your eligibility."
+      },
+      {
+       "t": "p",
+       "html": "A Full Skin Check with Total Body Mapping costs $219 to $280. A $20 surcharge applies before 8am and after 5pm Monday to Friday, and to all Saturday appointments. Biopsies and excisions attract additional fees. Please check our <a href=\"/fees/\">fees and bulk billing page</a> or contact reception to confirm current charges."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Do I need a referral for a melanoma check in Victoria Point?",
+     "a": [
+      {
+       "t": "p",
+       "html": "You do not need a referral to see a GP for a melanoma check at Sunstate Family Practice. You can book online and select a skin check appointment, or call reception on (07) 3207 7744 if you are unsure which appointment to choose."
+      },
+      {
+       "t": "p",
+       "html": "A Skin Spot Check is intended for one or two specific spots, while a Full Skin Check provides a broader examination. The appropriate appointment depends on your concerns, skin history and personal risk. Mention any new or changing spot when booking so reception can help arrange an appropriate appointment."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How often should adults and seniors have a melanoma check?",
+     "a": [
+      {
+       "t": "p",
+       "html": "The recommended frequency depends on your personal risk, including any previous melanoma, family history and number of unusual moles. <a href=\"https://www.racgp.org.au/clinical-resources/clinical-guidelines/key-racgp-guidelines/view-all-racgp-guidelines/preventive-activities-in-general-practice/cancer/skin-cancer\">RACGP guidance</a> recommends checks at least every 12 months for people at high risk, and six-monthly full skin examinations supported by total body photography and dermoscopy for those at very high risk."
+      },
+      {
+       "t": "p",
+       "html": "Routine screening is not recommended for everyone at average or below-average risk. Your GP can assess your risk and advise whether regular checks are appropriate, including as you get older. Whatever your usual schedule, have a new or changing spot assessed promptly rather than waiting for your next check."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Does a melanoma check hurt?",
+     "a": [
+      {
+       "t": "p",
+       "html": "A melanoma check is a visual examination using a dermatoscope and should not be painful. There are no needles or cuts involved in the check itself, although you should let your GP know if a spot is already sore or tender."
+      },
+      {
+       "t": "p",
+       "html": "If a biopsy or removal is recommended, local anaesthetic is used to numb the area. The injection can briefly sting, but you should not feel sharp pain during the procedure. Some tenderness or tightness may occur afterwards, and your GP will explain how to care for the wound."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How long does it take to recover from a melanoma biopsy?",
+     "a": [
+      {
+       "t": "p",
+       "html": "The wound from a melanoma excision biopsy usually takes around one to three weeks to heal, depending on its size, location and how you heal. Most people go home straight after the procedure and can resume light daily activities soon afterwards, while avoiding strenuous activity or stretching the area as advised."
+      },
+      {
+       "t": "p",
+       "html": "The site may feel tight or tender for a few days, and stitches are usually removed after about one to two weeks. Scar fading continues over several months. Your GP will provide wound care instructions and explain when to expect your pathology results, as further treatment may be needed if melanoma is confirmed."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Is melanoma only found on skin exposed to the sun?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Melanoma can develop on skin that is not normally exposed to sunlight, including the soles of the feet and beneath the nails. A spot should not be dismissed simply because it is in a covered area or somewhere that has never been sunburnt."
+      },
+      {
+       "t": "p",
+       "html": "A full skin examination can include less visible areas such as the scalp, between the toes and the soles of the feet. Tell your GP about any spot beneath your underwear or in another covered area so they can discuss examining it with your consent."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Where can I get a melanoma check near me in Victoria Point and the Redlands?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Sunstate Family Practice &amp; Skin Cancer Clinic provides melanoma checks at 127 Link Road, Victoria Point QLD 4165. The practice serves Victoria Point and surrounding Redlands suburbs, including Redland Bay, Thornlands, Wellington Point, Alexandra Hills, Cleveland, Capalaba and Sheldon."
+      },
+      {
+       "t": "p",
+       "html": "Appointments are available Monday to Thursday from 7.30am to 6pm, Friday from 7.30am to 5pm, and Saturday from 8am to 1pm. You can <a href=\"https://www.hotdoc.com.au/medical-centres/victoria-point-QLD-4165/sunstate-family-practice/doctors\">book online</a> or call (07) 3207 7744, and no referral is required. Choose a Skin Spot Check or Full Skin Check, or ask reception which appointment suits your needs."
+      }
+     ]
+    }
+   ],
+   "image": "/assets/img/dermatoscope-arm.webp",
+   "image2": "/assets/img/melanoma-magnifier.webp"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your melanoma check",
+   "text": "Worried about a mole that has changed or looks different? Book online or call our friendly reception team. No referral needed.",
    "image": "/assets/img/family-beach.webp"
   }
  ]

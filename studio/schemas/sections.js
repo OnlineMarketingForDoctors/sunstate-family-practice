@@ -120,6 +120,7 @@ export const localSection = section('localSection', 'Local area', [
 const SERVICES = [
   {title: 'Skin Cancer Checks', value: '/skin-checks/'}, {title: 'Total Body Mapping', value: '/total-body-mapping-victoria-point/'},
   {title: 'Basal Cell Carcinoma', value: '/basal-cell-carcinoma/'},
+  {title: 'Melanoma Checks', value: '/melanoma-checks-victoria-point/'},
   {title: 'Ear Micro Suction', value: '/ear-micro-suction/'}, {title: 'Iron Infusions', value: '/iron-infusions/'},
   {title: 'Preventive Health', value: '/preventive-health/'}, {title: 'Travel Medicine', value: '/travel-medicine/'},
   {title: 'Chronic Disease Management', value: '/chronic-disease-management/'},

@@ -1557,6 +1557,37 @@
    800
   ]
  },
+ "/assets/img/melanoma-check.webp": {
+  "w": 2000,
+  "h": 1342,
+  "bytes": 105354,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/assets/img/melanoma-magnifier.webp": {
+  "w": 1600,
+  "h": 1073,
+  "bytes": 87062,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
+ "/assets/img/melanoma-mole.webp": {
+  "w": 1600,
+  "h": 1073,
+  "bytes": 62280,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
  "/assets/img/news-40s.webp": {
   "w": 1600,
   "h": 1073,
