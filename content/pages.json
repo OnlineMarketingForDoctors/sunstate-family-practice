@@ -2380,7 +2380,7 @@
    "body": [
     {
      "t": "p",
-     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on 134-100 (Home Doctor)."
+     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on <strong><a href=\"tel:134100\">134-100</a></strong> (Home Doctor)."
     },
     {
      "t": "p",
