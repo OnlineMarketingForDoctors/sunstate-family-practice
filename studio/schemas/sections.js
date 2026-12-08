@@ -7,7 +7,7 @@ import {homeSectionTypes} from './homeSections'
 const VARIANT_TITLES = {
   photo: 'Photo', plain: 'Plain (title only)',
   split: 'Photo beside text', band: 'Text on a photo', checklist: 'Checklist with photo', cards: 'Cards',
-  compare: 'Two-column comparison', steps: 'Numbered steps', faq: 'Questions and answers',
+  compare: 'Two-column comparison', steps: 'Numbered steps', faq: 'Questions and answers', text: 'Text only (full width, for tables)',
 }
 
 /** A section type: its fields plus a list preview of "heading" and "Type · variant". */
@@ -71,8 +71,8 @@ export const contentSection = section('contentSection', 'Content', [
   photo('image2', 'Second photo', {hidden: when('faq')}),
   defineField({name: 'flip', title: 'Photo on the other side', type: 'boolean', hidden: when('split', 'band')}),
   defineField({name: 'tone', title: 'Background', type: 'string', initialValue: 'white', options: {list: [{title: 'White', value: 'white'}, {title: 'Soft grey', value: 'mist'}], layout: 'radio', direction: 'horizontal'},
-    hidden: when('split', 'cards', 'checklist', 'steps')}),
-], {variants: ['split', 'band', 'checklist', 'cards', 'compare', 'steps', 'faq']})
+    hidden: when('split', 'cards', 'checklist', 'steps', 'text')}),
+], {variants: ['split', 'band', 'checklist', 'cards', 'compare', 'steps', 'faq', 'text']})
 
 export const bannerSection = section('bannerSection', 'Banner', [
   heading,
@@ -119,6 +119,7 @@ export const localSection = section('localSection', 'Local area', [
 
 const SERVICES = [
   {title: 'Skin Cancer Checks', value: '/skin-checks/'}, {title: 'Total Body Mapping', value: '/total-body-mapping-victoria-point/'},
+  {title: 'Basal Cell Carcinoma', value: '/basal-cell-carcinoma/'},
   {title: 'Ear Micro Suction', value: '/ear-micro-suction/'}, {title: 'Iron Infusions', value: '/iron-infusions/'},
   {title: 'Preventive Health', value: '/preventive-health/'}, {title: 'Travel Medicine', value: '/travel-medicine/'},
   {title: 'Chronic Disease Management', value: '/chronic-disease-management/'},

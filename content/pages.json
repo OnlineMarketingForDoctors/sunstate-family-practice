@@ -3968,5 +3968,1357 @@
   {
    "_type": "sitemapSection"
   }
+ ],
+ "/basal-cell-carcinoma/": [
+  {
+   "_type": "heroSection",
+   "variant": "photo",
+   "title": "Basal Cell Carcinoma (BCC) Checks and Treatment in Victoria Point",
+   "pill": "No referral needed",
+   "kicker": "At Sunstate Family Practice & Skin Cancer Clinic",
+   "intro": [
+    {
+     "t": "p",
+     "html": "Know the symptoms of basal cell carcinoma, what an early stage BCC looks like and how it’s treated. GP skin checks, biopsy and removal are available at Sunstate Family Practice. No referral needed."
+    }
+   ],
+   "image": "/assets/img/bcc-chest.webp",
+   "trail": [
+    {
+     "label": "Services",
+     "href": "/our-services/"
+    },
+    {
+     "label": "Skin Cancer Checks",
+     "href": "/skin-checks/"
+    },
+    {
+     "label": "Basal Cell Carcinoma"
+    }
+   ],
+   "quickBar": true
+  },
+  {
+   "_type": "statementSection",
+   "body": [
+    {
+     "t": "p",
+     "html": "Basal cell carcinoma (BCC) is the most common type of skin cancer, making up <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/about-skin-cancer\">about 2 in 3 skin cancers in Australia</a>. It grows slowly over months or years and very rarely spreads to other parts of the body, but it can grow deeper into nearby tissue if it is left untreated. Most BCCs are treated with a minor procedure under local anaesthetic."
+    }
+   ],
+   "image": "/assets/img/skin-check-exam.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Checks, biopsy and removal in Victoria Point",
+   "flip": false,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "At Sunstate Family Practice &amp; Skin Cancer Clinic in Victoria Point, a GP can examine a spot with a dermatoscope, take a biopsy and remove a BCC in the on-site procedure room where clinically appropriate, or refer you on. A Skin Spot Check costs $80 to $109 and a Full Skin Check costs $109 to $170 before the Medicare rebate. You don’t need a referral."
+    },
+    {
+     "t": "p",
+     "html": "BCC is not melanoma. It is far more common and far less likely to spread. The same ultraviolet (UV) exposure is the main cause of both, so a spot that turns out to be a BCC is a good reason to have the rest of your skin checked too."
+    },
+    {
+     "t": "p",
+     "html": "If you have a sore that keeps coming back in the same place, or a pearly lump that was not there a year ago, it is worth having a GP look at it."
+    }
+   ],
+   "image": "/assets/img/patient-consult.webp",
+   "sideImage": "/assets/img/dermatoscope-arm.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Basal cell carcinoma at a glance",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Definition",
+       "Basal cell carcinoma (BCC) is a slow-growing skin cancer that starts in the lower layer of the epidermis. It is the most common skin cancer in Australia and very rarely spreads to other parts of the body"
+      ],
+      [
+       "Ideal candidates for a BCC check",
+       "Adults and seniors with a new, changing or non-healing spot, a history of sun exposure or sunburn, fair skin, a previous skin cancer, or no skin check in the last 12 months"
+      ],
+      [
+       "Who performs it",
+       "GPs at Sunstate Family Practice &amp; Skin Cancer Clinic, several of whom have a special interest in skin cancer detection and management, dermatology and minor skin procedures"
+      ],
+      [
+       "Referral",
+       "Not needed"
+      ],
+      [
+       "Duration",
+       "A skin check is a single GP appointment. A biopsy or a simple excision is done under local anaesthetic in one visit. Pathology results usually take about a week"
+      ],
+      [
+       "Treatment options",
+       "Surgical excision (most common), curettage and cautery, cryotherapy, prescription creams, or referral to a specialist for further treatment if required"
+      ],
+      [
+       "Recovery time",
+       "The area may feel tight and tender for a few days. Stitches are usually removed after 5 to 10 days. The wound heals over a few weeks and the scar keeps settling for up to a year"
+      ],
+      [
+       "Key benefits of early treatment",
+       "A smaller procedure, a smaller scar, a lower chance of the BCC coming back and less risk of damage to nearby tissue"
+      ],
+      [
+       "Fees for the check",
+       "Skin Spot Check $80 to $109. Full Skin Check $109 to $170. Biopsies and excisions attract additional costs"
+      ],
+      [
+       "Indicative Medicare rebate",
+       "Skin Spot Check $20.55 to $45.05. Full Skin Check $45.05 to $87.10. These are indicative only; the fee may be higher depending on the time required and the doctor’s assessment. Medicare rebates may also be available for eligible biopsy and excision procedures"
+      ],
+      [
+       "Follow-up",
+       "A full skin check at least once a year after a BCC, or as your GP advises"
+      ],
+      [
+       "Location",
+       "127 Link Road, Victoria Point QLD 4165"
+      ],
+      [
+       "Consulting hours",
+       "Mon to Thurs 7.30am to 6pm. Fri 7.30am to 5pm. Saturday 8am to 1pm. All by appointment"
+      ],
+      [
+       "How to book",
+       "Book online or call (07) 3207 7744"
+      ]
+     ],
+     "head": false,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "Sources for the clinical rows: <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/about-skin-cancer\">Cancer Council Australia, about skin cancer</a>; <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/treatment-for-skin-cancers/surgery-for-skin-cancer\">Cancer Council Australia, surgery for skin cancer</a>; <a href=\"https://www.healthdirect.gov.au/caring-for-your-sutures\">Healthdirect, caring for stitches</a>."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "What is basal cell carcinoma?",
+   "flip": true,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Basal cell carcinoma is a skin cancer that starts in the basal cells, which sit in the lower layer of the epidermis, the outer layer of the skin. Doctors also call it a non-melanoma skin cancer or a keratinocyte cancer."
+    },
+    {
+     "t": "h3",
+     "html": "Facts about basal cell carcinoma in Australia",
+     "text": "Facts about basal cell carcinoma in Australia"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "BCC accounts for <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/about-skin-cancer\">about 2 in 3 skin cancers</a> and about 70% of non-melanoma skin cancers.",
+      "It grows slowly, usually over months or years.",
+      "It very rarely spreads to other parts of the body. Left alone over several months, it can grow deeper and invade nerves and nearby tissue, which makes treatment harder.",
+      "It most often appears on areas that get a lot of sun, such as the head, face, neck, shoulders and back, but it can appear anywhere on the body.",
+      "BCC is <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/cause-symptoms-risks\">more common in people over 40</a>.",
+      "Non-melanoma skin cancer is Australia’s most commonly diagnosed cancer, with <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/cause-symptoms-risks\">more than 1 million treatments given each year</a>.",
+      "An estimated <a href=\"https://doi.org/10.17061/phrp3212203\">69% of Australians will have at least one keratinocyte cancer cut out</a> in their lifetime, according to QIMR Berghofer researchers."
+     ]
+    }
+   ],
+   "image": "/assets/img/freckled-shoulder.webp",
+   "sideImage": "/assets/img/dermatoscope-arm.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Types of basal cell carcinoma and how each one looks",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "The three types of BCC a GP sees most often are nodular, superficial and morphoeic. The type matters because it guides which treatment is suitable."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Type of BCC",
+       "How it usually looks",
+       "Where it usually appears",
+       "What it means for treatment"
+      ],
+      [
+       "Nodular BCC",
+       "A shiny, pink or pearly bump, sometimes with fine blood vessels on the surface or a central dip",
+       "Head and neck",
+       "The most common type. Usually cut out"
+      ],
+      [
+       "Superficial BCC",
+       "A flat, pink, scaly patch with a well-defined edge. It can be mistaken for a rash or eczema",
+       "Trunk, shoulders and limbs",
+       "May suit non-surgical options such as a prescription cream, cryotherapy or curettage"
+      ],
+      [
+       "Morphoeic (sclerosing) BCC",
+       "A firm, pale, waxy or scar-like area with unclear edges",
+       "Head and neck, often mid-face",
+       "Less common and more aggressive. It can extend further than it looks, so referral for Mohs surgery is often considered"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "h3",
+     "html": "Basal cell carcinoma compared with squamous cell carcinoma and melanoma",
+     "text": "Basal cell carcinoma compared with squamous cell carcinoma and melanoma"
+    },
+    {
+     "t": "p",
+     "html": "BCC, squamous cell carcinoma (SCC) and melanoma are the three main types of skin cancer. BCC is the most common and the least likely to spread."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "",
+       "Basal cell carcinoma (BCC)",
+       "Squamous cell carcinoma (SCC)",
+       "Melanoma"
+      ],
+      [
+       "Share of skin cancers",
+       "About 2 in 3",
+       "About 1 in 3",
+       "About 1 in 100"
+      ],
+      [
+       "How it may look",
+       "A pink, pearl-like lump, or a shiny, pale or pink scaly area",
+       "A thick scaly spot, a fast-growing pink lump, or a red, crusted spot",
+       "Often a new spot, or a change in an existing mole"
+      ],
+      [
+       "How fast it grows",
+       "Slowly, over months or years",
+       "Quickly, over weeks or months",
+       "Varies. Some grow slowly for years and others grow quickly"
+      ],
+      [
+       "Risk of spread",
+       "Very rare",
+       "Can spread if left untreated",
+       "Can spread to other parts of the body, so early detection matters most"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "People who have had a BCC also have a <a href=\"https://dermnetnz.org/topics/basal-cell-carcinoma\">higher risk of other skin cancers, including melanoma</a>. That is why a BCC diagnosis usually comes with a recommendation for regular full skin checks."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "BCC symptoms and what basal cell carcinoma looks and feels like",
+   "flip": false,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Basal cell carcinoma often causes no symptoms at all, so the first clue is usually how a spot looks. Cancer Council Australia and Healthdirect list these <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/about-skin-cancer\">signs of BCC</a>:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "A pink or pearly lump, which may be flat or raised",
+      "A scaly, dry area that is shiny and pale, bright pink or dark pink",
+      "A sore that does not heal, or that heals and then comes back",
+      "A spot that bleeds, weeps, oozes or scabs",
+      "A spot that feels itchy or inflamed",
+      "A firm, pale, scar-like area where there has been no injury"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "BCCs are usually painless. A BCC may bleed or break down into a sore without any obvious injury."
+    },
+    {
+     "t": "h3",
+     "html": "What early-stage basal cell carcinoma looks like",
+     "text": "What early-stage basal cell carcinoma looks like"
+    },
+    {
+     "t": "p",
+     "html": "An early stage basal cell carcinoma is usually a small bump or a flat red patch that slowly becomes more noticeable. It may be skin-coloured, pink or pigmented, and only <a href=\"https://dermnetnz.org/topics/basal-cell-carcinoma\">a few millimetres across</a>."
+    },
+    {
+     "t": "p",
+     "html": "Early BCCs are easy to dismiss because they are small, painless and change slowly. A superficial BCC <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">can be mistaken for a rash or eczema</a>. The pattern to watch for is a spot that does not go away, or that seems to heal and then breaks down again."
+    },
+    {
+     "t": "p",
+     "html": "Doctors rarely give a BCC a formal stage number, because almost all are found while they are still confined to the skin. In practice, “early stage” means the BCC is small and has not grown deeply."
+    }
+   ],
+   "image": "/assets/img/bcc-nose.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Early-stage compared with advanced basal cell carcinoma",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "",
+       "Early-stage BCC",
+       "Advanced BCC"
+      ],
+      [
+       "Typical size",
+       "Often only a few millimetres across",
+       "Can be several centimetres wide"
+      ],
+      [
+       "Depth",
+       "Confined to the skin",
+       "May invade deeper tissue and nerves"
+      ],
+      [
+       "Usual treatment",
+       "A minor procedure under local anaesthetic, or a prescription cream for some superficial BCCs",
+       "Larger surgery, sometimes with a skin flap or graft, Mohs surgery, radiation therapy or drug therapy"
+      ],
+      [
+       "Where it is treated",
+       "Usually in a GP or dermatologist’s rooms",
+       "Often by a specialist or in hospital"
+      ],
+      [
+       "Scarring",
+       "Usually a small scar that fades over time",
+       "A larger scar or reconstruction"
+      ]
+     ],
+     "head": true,
+     "side": true
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "When to see a GP about a possible basal cell carcinoma",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "See a GP about any spot, blemish, freckle or mole that:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Looks different from your other spots",
+      "Has changed in size, shape, colour or texture",
+      "Does not heal within a few weeks",
+      "Is itchy or bleeds"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "These are the <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">changes Healthdirect advises having checked</a>. You don’t need to be sure a spot is a problem before you book. A spot check takes one appointment."
+    }
+   ],
+   "image": "/assets/img/skin-check-exam.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Causes and risk factors for basal cell carcinoma in Queensland adults and seniors",
+   "flip": true,
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Ultraviolet (UV) radiation from the sun is the main cause of basal cell carcinoma. Cancer Council Australia states that <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/cause-symptoms-risks\">more than 95% of skin cancers are caused by UV exposure</a>, and that UV damage builds up over time and cannot be reversed."
+    },
+    {
+     "t": "p",
+     "html": "That matters in the Redlands. Queensland has some of the <a href=\"https://www.health.qld.gov.au/newsroom/features/skin-savvy-mastering-the-art-of-skin-cancer-self-checks\">highest rates of skin cancer in the world</a>, and it is one of the parts of Australia where the <a href=\"https://www.arpansa.gov.au/do-you-still-need-check-uv-index-winter\">UV index stays at 3 or above right through winter</a>, the level at which sun protection is recommended."
+    },
+    {
+     "t": "h3",
+     "html": "Why basal cell carcinoma is more common in seniors",
+     "text": "Why basal cell carcinoma is more common in seniors"
+    },
+    {
+     "t": "p",
+     "html": "Basal cell carcinoma becomes more common with age because the UV damage that causes it accumulates over decades. Australian treatment rates for keratinocyte cancers have <a href=\"https://doi.org/10.17061/phrp3212203\">risen most steeply in people aged 55 and older</a>."
+    },
+    {
+     "t": "p",
+     "html": "Many seniors in bayside suburbs grew up before sunscreen and sun-safe habits were routine. A BCC that appears at 70 often reflects sun exposure from decades earlier, so being careful now does not rule one out."
+    },
+    {
+     "t": "h3",
+     "html": "What is the risk of a second basal cell carcinoma?",
+     "text": "What is the risk of a second basal cell carcinoma?"
+    },
+    {
+     "t": "p",
+     "html": "Having one basal cell carcinoma increases the risk of developing another. DermNet reports that <a href=\"https://dermnetnz.org/topics/basal-cell-carcinoma\">about 50% of people develop a second BCC within 3 years</a> of the first."
+    },
+    {
+     "t": "p",
+     "html": "This is the main reason follow-up matters. Cancer Council Australia’s guidance for GPs recommends <a href=\"https://cancer.org.au/assets/pdf/quick-reference-guide-general-practice-management-of-keratinocyte-cancer\">at least an annual full skin examination</a>, preferably with a dermatoscope, for everyone who has had keratinocyte cancer."
+    }
+   ],
+   "image": "/assets/img/man-sailing.webp",
+   "sideImage": "/assets/img/freckled-shoulder.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "Who has a higher risk of basal cell carcinoma?",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Your risk of basal cell carcinoma is higher if you:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Are older, because sun damage adds up over a lifetime",
+      "Have fair or freckled skin that burns easily, light-coloured eyes, or red or fair hair",
+      "Have had repeated sunburn, including in childhood",
+      "Work outdoors or spend a lot of time outside",
+      "Have used a solarium or tanning bed",
+      "Have had a skin cancer before, or have a family history of skin cancer",
+      "Have sunspots, which are a sign of significant past sun damage",
+      "Have a weakened immune system, from a medical condition or from immunosuppressive medicines",
+      "Take certain medicines that make skin more sensitive to UV",
+      "Have been exposed to radiation therapy or arsenic"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "People with darker skin have more natural protection from UV but can still develop skin cancer."
+    }
+   ],
+   "image": "/assets/img/life-older.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "How to lower your risk of basal cell carcinoma",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Protecting your skin from the sun is the most effective way to lower your risk of basal cell carcinoma. Healthdirect <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">recommends</a>:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Limiting sun exposure when the UV index is 3 or above",
+      "Staying in the shade",
+      "Wearing a hat, sunglasses and protective clothing",
+      "Using SPF 30 or higher sunscreen",
+      "Avoiding tanning beds"
+     ]
+    }
+   ],
+   "image": "/assets/img/woman-sun-hat.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "steps",
+   "heading": "How basal cell carcinoma is checked and diagnosed at Sunstate Family Practice",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "A basal cell carcinoma is diagnosed in two stages: a GP examines the spot with a dermatoscope, then a biopsy is sent to a pathologist to confirm it. Both can start at the same appointment. At a BCC check, your GP will:"
+    },
+    {
+     "t": "h3",
+     "html": "Talk through your history",
+     "text": "Talk through your history"
+    },
+    {
+     "t": "p",
+     "html": "This covers how long the spot has been there, whether it has changed or bled, and any past skin cancers or biopsies."
+    },
+    {
+     "t": "h3",
+     "html": "Examine the spot with a dermatoscope",
+     "text": "Examine the spot with a dermatoscope"
+    },
+    {
+     "t": "p",
+     "html": "This is a magnifying light that shows structures in the skin the naked eye can’t see. Cancer Council Australia’s guidance for GPs notes that <a href=\"https://cancer.org.au/assets/pdf/quick-reference-guide-general-practice-management-of-keratinocyte-cancer\">dermatoscopy can improve diagnostic accuracy</a> for keratinocyte cancers."
+    },
+    {
+     "t": "h3",
+     "html": "Check the rest of your skin, if you would like",
+     "text": "Check the rest of your skin, if you would like"
+    },
+    {
+     "t": "p",
+     "html": "People with one BCC often have other sun-damaged areas worth looking at."
+    },
+    {
+     "t": "h3",
+     "html": "Recommend the next step",
+     "text": "Recommend the next step"
+    },
+    {
+     "t": "p",
+     "html": "This may be monitoring, a biopsy, or removing the spot."
+    },
+    {
+     "t": "h3",
+     "html": "Take a biopsy if needed",
+     "text": "Take a biopsy if needed"
+    },
+    {
+     "t": "p",
+     "html": "The area is numbed with local anaesthetic and a sample, or sometimes the whole spot, is sent to a pathology laboratory."
+    },
+    {
+     "t": "h3",
+     "html": "Discuss your results and treatment",
+     "text": "Discuss your results and treatment"
+    },
+    {
+     "t": "p",
+     "html": "The pathology report confirms whether the spot is a BCC and which type, which guides treatment. Before any procedure, your GP will explain what is involved, why it is recommended, the risks, the alternatives and the likely cost."
+    }
+   ],
+   "image": "/assets/img/video-dermatoscope.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Types of skin biopsy used to diagnose basal cell carcinoma",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "",
+       "Shave biopsy",
+       "Punch biopsy",
+       "Excisional biopsy"
+      ],
+      [
+       "What it involves",
+       "A thin slice is shaved from the surface of the spot",
+       "A small circular tool removes a core of skin",
+       "The whole spot is cut out with a border of normal skin"
+      ],
+      [
+       "Often used for",
+       "Flat or scaly patches",
+       "Lumps or firmer areas, where the diagnostic features may sit deeper",
+       "Small spots that can be removed whole, and spots where the diagnosis is uncertain"
+      ],
+      [
+       "Stitches",
+       "Usually none",
+       "Sometimes",
+       "Yes"
+      ],
+      [
+       "Further treatment",
+       "Usually needed if BCC is confirmed",
+       "Usually needed if BCC is confirmed",
+       "May not be needed if the BCC was completely removed"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "h3",
+     "html": "How long does basal cell carcinoma diagnosis and treatment take?",
+     "text": "How long does basal cell carcinoma diagnosis and treatment take?"
+    },
+    {
+     "t": "p",
+     "html": "Cancer Council Australia’s <a href=\"https://cancer.org.au/assets/pdf/basal-and-squamous-cell-carcinoma-english\">guide to best cancer care for BCC and SCC</a> sets out these timeframes:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Step",
+       "Recommended timeframe"
+      ],
+      [
+       "Biopsy",
+       "Within 4 weeks of your first GP visit"
+      ],
+      [
+       "Biopsy results",
+       "Within 2 weeks"
+      ],
+      [
+       "Specialist referral, if needed, for a suspected BCC",
+       "Within 8 weeks"
+      ],
+      [
+       "Surgery",
+       "Within 3 months"
+      ],
+      [
+       "Other treatments",
+       "Within 4 weeks of agreeing to a treatment plan"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "BCCs grow slowly, so a short wait for a procedure appointment is not usually a concern. A long delay is worth avoiding, because a larger BCC means a larger procedure."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Treatment options for basal cell carcinoma",
+   "flip": false,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Basal cell carcinoma can <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">almost always be treated successfully</a>. Surgery to cut the BCC out is the most common treatment, and most small BCCs are <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/treatment-for-skin-cancers/surgery-for-skin-cancer\">removed by a GP or dermatologist in their rooms</a> under local anaesthetic."
+    },
+    {
+     "t": "p",
+     "html": "The right treatment depends on:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "The type of BCC, its size and where it is on your body",
+      "Your age and general health",
+      "Any medicines you take, including blood thinners",
+      "Whether the BCC has been treated before"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "If a biopsy removed the whole BCC, you may not need any further treatment."
+    }
+   ],
+   "image": "/assets/img/gp-reviewing-images.webp",
+   "sideImage": "/assets/img/dermoscopy-mole.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Basal cell carcinoma treatments compared",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Treatment",
+       "How it works",
+       "Usually suits",
+       "Healing"
+      ],
+      [
+       "Surgical excision",
+       "The BCC is cut out with a margin of normal-looking skin under local anaesthetic, and the wound is stitched. A pathologist checks the margin",
+       "Most BCCs, including nodular BCC",
+       "Tight and tender for a few days. Heals over a few weeks and leaves a linear scar"
+      ],
+      [
+       "Curettage and cautery",
+       "The BCC is scooped out with a curette, then low-level heat is applied to stop bleeding and destroy remaining cancer cells",
+       "Some small, well-defined superficial or nodular BCCs",
+       "Heals within a few weeks, leaving a small, flat, round, white scar"
+      ],
+      [
+       "Cryotherapy",
+       "Liquid nitrogen is sprayed on to freeze the BCC and a small area around it",
+       "Some small superficial BCCs",
+       "A crust forms after a few days and falls off 1 to 6 weeks later. The healed skin may look paler"
+      ],
+      [
+       "Imiquimod cream",
+       "A prescription cream that prompts the immune system to attack the BCC. Usually applied at night, 5 days a week for 6 weeks",
+       "Biopsy-proven superficial BCC",
+       "Redness, soreness, peeling and scabbing during treatment. Minimal scarring"
+      ],
+      [
+       "Photodynamic therapy",
+       "A cream is applied and then activated by light. Usually repeated 1 to 2 weeks later",
+       "Superficial BCC",
+       "Redness and swelling that usually ease within a few days"
+      ],
+      [
+       "Mohs micrographic surgery",
+       "The BCC is removed in stages and each layer is checked under a microscope until only healthy tissue remains",
+       "BCCs with poorly defined edges, BCCs near the eye, nose, lips or ears, and BCCs that have come back",
+       "Depends on the size of the wound and how it is closed"
+      ],
+      [
+       "Radiation therapy",
+       "Targeted radiation destroys the cancer over a course of treatments",
+       "BCCs that cannot be removed with surgery",
+       "Skin reaction in the treated area"
+      ],
+      [
+       "Drug therapy",
+       "Tablets called hedgehog pathway inhibitors, prescribed by a specialist",
+       "Rare advanced BCCs that cannot be treated with surgery or radiation therapy",
+       "Ongoing treatment with specialist monitoring"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "h3",
+     "html": "Surgery compared with non-surgical treatment for basal cell carcinoma",
+     "text": "Surgery compared with non-surgical treatment for basal cell carcinoma"
+    },
+    {
+     "t": "p",
+     "html": "Surgery has the lowest chance of a BCC coming back, while creams and light-based treatments avoid a surgical scar but fail more often. A <a href=\"https://doi.org/10.1111/bjd.19809\">Cochrane review of 52 randomised trials</a> reported these results for low-risk BCC:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "",
+       "Surgical excision",
+       "Imiquimod cream"
+      ],
+      [
+       "BCC came back within 3 years",
+       "1.6%",
+       "16.4%"
+      ],
+      [
+       "BCC came back within 5 years",
+       "2.3%",
+       "17.5%"
+      ],
+      [
+       "Cosmetic result rated good or excellent by patients",
+       "92.2%",
+       "91.9%"
+      ],
+      [
+       "Scar",
+       "Line scar",
+       "Minimal scarring"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "The figures come from one trial of 501 people included in the review. Your GP will weigh them against the type and site of your BCC and your own preferences."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "split",
+   "heading": "Basal cell carcinoma treatment at Sunstate Family Practice and treatment by referral",
+   "flip": true,
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "BCC treatment depends on the individual, the type and location of the lesion, and its size. Our doctors will discuss your options and recommend a treatment plan suited to your needs. Depending on the circumstances, treatment may be provided at Sunstate Family Practice or arranged with a specialist."
+    },
+    {
+     "t": "p",
+     "html": "Care may include assessment with a dermatoscope, biopsy, surgical excision or other suitable treatments. Some of our doctors also perform more complex procedures, including larger excisions and repairs using flaps. If specialist care is appropriate, your doctor will explain why and help arrange a referral."
+    }
+   ],
+   "image": "/assets/img/clinic-hallway.webp",
+   "sideImage": "/assets/img/dermatoscope-arm.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "steps",
+   "heading": "What happens during basal cell carcinoma removal",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Removing a basal cell carcinoma by surgical excision is a minor procedure done under local anaesthetic, and you go home straight afterwards. The steps are:"
+    },
+    {
+     "t": "h3",
+     "html": "Consent",
+     "text": "Consent"
+    },
+    {
+     "t": "p",
+     "html": "Your GP explains the procedure, the risks, the alternatives and the likely cost, and answers your questions."
+    },
+    {
+     "t": "h3",
+     "html": "Marking",
+     "text": "Marking"
+    },
+    {
+     "t": "p",
+     "html": "The edges of the BCC are marked, often with the help of a dermatoscope. A margin of normal-looking skin is added, usually a few millimetres for a BCC."
+    },
+    {
+     "t": "h3",
+     "html": "Local anaesthetic",
+     "text": "Local anaesthetic"
+    },
+    {
+     "t": "p",
+     "html": "An injection numbs the area. You stay awake and should feel pressure but not pain."
+    },
+    {
+     "t": "h3",
+     "html": "Excision",
+     "text": "Excision"
+    },
+    {
+     "t": "p",
+     "html": "The BCC is cut out in an oval shape, usually <a href=\"https://www1.racgp.org.au/getattachment/d5cf8cda-0550-4fe5-9c45-061cf612043a/Skin-procedures-in-general-practice.aspx\">about three times as long as it is wide</a> so the skin closes flat. This is why the scar is longer than the spot."
+    },
+    {
+     "t": "h3",
+     "html": "Closure",
+     "text": "Closure"
+    },
+    {
+     "t": "p",
+     "html": "Bleeding is controlled, and the wound is closed with stitches. Dissolving stitches are sometimes placed under the skin to take the tension."
+    },
+    {
+     "t": "h3",
+     "html": "Dressing",
+     "text": "Dressing"
+    },
+    {
+     "t": "p",
+     "html": "A dressing is applied, and you are given written aftercare instructions."
+    },
+    {
+     "t": "h3",
+     "html": "Pathology",
+     "text": "Pathology"
+    },
+    {
+     "t": "p",
+     "html": "The tissue is sent to a pathologist, who confirms the diagnosis and checks that the margin is clear of cancer cells. Results usually take about a week."
+    },
+    {
+     "t": "h3",
+     "html": "Follow-up",
+     "text": "Follow-up"
+    },
+    {
+     "t": "p",
+     "html": "It is essential to attend all follow-up appointments to <a href=\"https://www.healthdirect.gov.au/caring-for-your-sutures\">monitor your recovery</a>. Your wound may require additional healing time or professional support to ensure proper skin closure, which significantly reduces the risk of scarring and complications."
+    },
+    {
+     "t": "p",
+     "html": "Ongoing care may also include regular <a href=\"/skin-checks/\">skin checks</a> and <a href=\"/total-body-mapping-victoria-point/\">Total Body Mapping</a> to ensure your long-term skin health."
+    }
+   ],
+   "image": "/assets/img/hero-skin.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "How to prepare for basal cell carcinoma removal",
+   "tone": "white",
+   "body": [
+    {
+     "t": "ul",
+     "items": [
+      "Tell your GP about all your medicines, especially blood thinners. Do not stop any medicine unless your GP tells you to.",
+      "Mention any allergies, including to local anaesthetic, dressings or tape.",
+      "Wear loose clothing that gives easy access to the area.",
+      "Plan a quiet day afterwards, and ask whether you will be able to drive home.",
+      "Ask reception about the expected cost before the day."
+     ]
+    }
+   ],
+   "image": "/assets/img/patient-consult.webp"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Recovery timeline after basal cell carcinoma excision",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "The wound from a BCC excision heals over a few weeks, and the scar keeps settling for up to a year. Recovery milestones are:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "When",
+       "What to expect",
+       "What to do"
+      ],
+      [
+       "First 48 hours",
+       "The area may feel tight and tender as the anaesthetic wears off",
+       "Keep the wound clean and dry. Paracetamol is usually enough for pain"
+      ],
+      [
+       "After 48 hours",
+       "Tenderness starts to settle",
+       "You can briefly and gently wet the area in the shower, then pat it dry. No baths or swimming"
+      ],
+      [
+       "About 1 week",
+       "Pathology results are usually back",
+       "Your GP will tell you whether the BCC was fully removed"
+      ],
+      [
+       "5 to 10 days",
+       "Stitches are usually removed. Timing depends on where the wound is",
+       "Keep your stitch removal appointment"
+      ],
+      [
+       "First few weeks",
+       "The wound has closed, but the skin is still weaker than normal",
+       "Avoid stretching, knocking or straining the area"
+      ],
+      [
+       "Up to 12 months",
+       "The scar keeps settling and usually becomes less noticeable",
+       "Protect the scar from the sun with sunscreen or clothing for at least a year"
+      ],
+      [
+       "Every 6 to 12 months",
+       "Follow-up skin checks",
+       "Book a full skin check and see your GP sooner about any new or changing spot"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "Recovery is different after non-surgical treatment. Curettage wounds heal within a few weeks, cryotherapy sites take 1 to 6 weeks, and imiquimod causes a skin reaction that lasts for the 6 weeks of treatment."
+    },
+    {
+     "t": "h3",
+     "html": "When to contact your GP after basal cell carcinoma removal",
+     "text": "When to contact your GP after basal cell carcinoma removal"
+    },
+    {
+     "t": "p",
+     "html": "Contact your GP if you notice any of these <a href=\"https://www.healthdirect.gov.au/caring-for-your-sutures\">signs of infection or poor healing</a>:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Redness that spreads or gets worse",
+      "Swelling or warmth around the wound",
+      "Discharge, pus or a bad smell",
+      "Pain that does not improve",
+      "The wound opening or separating",
+      "Fever"
+     ]
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "cards",
+   "heading": "Realistic outcomes after basal cell carcinoma treatment",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Most basal cell carcinomas are cured by treatment, and cure is most likely when the BCC is treated while it is small. This information is general: your doctor will tailor your treatment and follow-up to your needs and risk factors."
+    },
+    {
+     "t": "h3",
+     "html": "Cure",
+     "text": "Cure"
+    },
+    {
+     "t": "p",
+     "html": "In randomised trials, BCC came back within 5 years in <a href=\"https://doi.org/10.1111/bjd.19809\">about 2% to 5% of people after surgical excision</a>, depending on the type and site of the BCC."
+    },
+    {
+     "t": "h3",
+     "html": "Clear margins",
+     "text": "Clear margins"
+    },
+    {
+     "t": "p",
+     "html": "Occasionally, the pathology report shows cancer cells at the edge of the removed tissue. If that happens, you may need a second procedure, radiation therapy or another treatment."
+    },
+    {
+     "t": "h3",
+     "html": "Scarring",
+     "text": "Scarring"
+    },
+    {
+     "t": "p",
+     "html": "Every excision leaves a scar. It usually fades and flattens over time, but it will not disappear completely."
+    },
+    {
+     "t": "h3",
+     "html": "New BCCs",
+     "text": "New BCCs"
+    },
+    {
+     "t": "p",
+     "html": "A new BCC somewhere else on your skin is more likely than the treated one coming back. About half of people develop a second BCC within 3 years."
+    },
+    {
+     "t": "h3",
+     "html": "Limited spread",
+     "text": "Limited spread"
+    },
+    {
+     "t": "p",
+     "html": "BCC very rarely spreads to other parts of the body."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "text",
+   "heading": "Basal cell carcinoma fees and Medicare rebates at Sunstate Family Practice",
+   "tone": "mist",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is a private billing practice. The cost of having a possible basal cell carcinoma checked depends on how many spots need checking and how long your appointment takes. Procedures such as biopsies and excisions attract additional costs."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Appointment",
+       "Fee",
+       "Indicative Medicare rebate",
+       "Out-of-pocket cost"
+      ],
+      [
+       "Skin Spot Check (1 or 2 lesions)",
+       "$80 to $109",
+       "$20.55 to $45.05",
+       "$59.45 to $63.95"
+      ],
+      [
+       "Full Skin Check",
+       "$109 to $170",
+       "$45.05 to $87.10",
+       "$63.95 to $82.90"
+      ],
+      [
+       "Full Skin Check with Total Body Mapping (TBM)",
+       "$219 to $280",
+       "$45.05 to $87.10",
+       "$173.95 to $192.90"
+      ],
+      [
+       "Biopsy",
+       "Depends on the procedure. Ask reception for an estimate",
+       "Medicare rebate applies",
+       "Ask reception for an estimate"
+      ],
+      [
+       "BCC excision",
+       "Depends on the site and size. Ask reception for an estimate",
+       "Medicare rebate applies. The amount depends on the site and size of the excision",
+       "Ask reception for an estimate"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "A $20 surcharge applies to appointments before 8am and after 5pm Monday to Friday, and to all Saturday appointments."
+    },
+    {
+     "t": "p",
+     "html": "See our <a href=\"/fees/\">fees and bulk billing page</a> for the full schedule of fees."
+    },
+    {
+     "t": "h3",
+     "html": "How Medicare rebates work for basal cell carcinoma biopsy and removal",
+     "text": "How Medicare rebates work for basal cell carcinoma biopsy and removal"
+    },
+    {
+     "t": "p",
+     "html": "Medicare pays a rebate for BCC biopsy and removal, and the amount depends on the procedure, where the BCC is on your body and how large the excision is. The Medicare Benefits Schedule (MBS) items a GP most often uses for BCC are:"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Procedure",
+       "MBS item",
+       "What decides the item"
+      ],
+      [
+       "Diagnostic skin biopsy",
+       "30071",
+       "The sample must be sent to pathology"
+      ],
+      [
+       "BCC excision on the nose, eyelid, eyebrow, lip, ear, finger or toe",
+       "31356 or 31358",
+       "Excision diameter under 6 mm, or 6 mm and over"
+      ],
+      [
+       "BCC excision on the face, neck, scalp or distal limb, such as the lower leg or hand",
+       "31361 or 31363",
+       "Excision diameter under 14 mm, or 14 mm and over"
+      ],
+      [
+       "BCC excision on any other part of the body",
+       "31365, 31367 or 31369",
+       "Excision diameter under 15 mm, 15 to 30 mm, or over 30 mm"
+      ],
+      [
+       "Curettage with cautery of a BCC",
+       "30196",
+       "The specimen must be sent to pathology"
+      ],
+      [
+       "Cryotherapy of a BCC",
+       "30202",
+       "The BCC must be confirmed by pathology or a specialist"
+      ]
+     ],
+     "head": true,
+     "side": true
+    },
+    {
+     "t": "p",
+     "html": "Source: <a href=\"https://www.servicesaustralia.gov.au/mbs-billing-for-skin-lesion-treatment-and-biopsy-items\">Services Australia, MBS billing for skin lesion treatment and biopsy items</a>. Current schedule fees and benefits for each item are published on <a href=\"https://www.mbsonline.gov.au/\">MBS Online</a>."
+    },
+    {
+     "t": "p",
+     "html": "The excision diameter includes the BCC and the margin of normal skin around it, so the item is confirmed on the day. Medicare also requires the removed tissue to be sent to pathology. Ask reception for a written estimate before your procedure."
+    }
+   ]
+  },
+  {
+   "_type": "contentSection",
+   "variant": "checklist",
+   "heading": "Basal cell carcinoma checks and treatment for Victoria Point and surrounding suburbs",
+   "tone": "white",
+   "body": [
+    {
+     "t": "p",
+     "html": "Sunstate Family Practice is located at <a href=\"https://maps.app.goo.gl/vVSyy3LcWYrA6RHM7\">127 Link Road, Victoria Point</a>, within easy reach of:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"https://www.google.com/maps/dir/Redland+Bay+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Redland Bay</a>",
+      "<a href=\"https://www.google.com/maps/dir/Thornlands+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Thornlands</a>",
+      "<a href=\"https://www.google.com/maps/dir/Wellington+Point+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Wellington Point</a>",
+      "<a href=\"https://www.google.com/maps/dir/Alexandra+Hills+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Alexandra Hills</a>",
+      "<a href=\"https://www.google.com/maps/dir/Cleveland+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Cleveland</a>",
+      "<a href=\"https://www.google.com/maps/dir/Capalaba+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Capalaba</a>",
+      "<a href=\"https://www.google.com/maps/dir/Sheldon+QLD/Sunstate+Family+Practice,+SHOP+2%2F127+Link+Rd,+Victoria+Point+QLD+4165/\">Sheldon</a>"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Many of our patients fit a check into their usual GP care. Some book a dedicated longer appointment once a year and use that as their yearly “skin audit”."
+    },
+    {
+     "t": "p",
+     "html": "For a possible basal cell carcinoma, that usually means a Skin Spot Check for one or two spots you are worried about, or a Full Skin Check if it has been more than 12 months since your last one. If a spot needs a biopsy or removal, it can often be done in our on-site procedure room, so you don’t have to travel out of the Redlands for a minor procedure."
+    },
+    {
+     "t": "p",
+     "html": "If you live or work anywhere in the Redlands and need a skin cancer check or a mole check, our team is happy to help."
+    },
+    {
+     "t": "p",
+     "html": "Consulting hours are Monday to Thursday 7.30am to 6pm, Friday 7.30am to 5pm and Saturday 8am to 1pm, all by appointment."
+    }
+   ],
+   "image": "/assets/img/jetty-victoria-point.webp"
+  },
+  {
+   "_type": "relatedServicesSection"
+  },
+  {
+   "_type": "contentSection",
+   "variant": "faq",
+   "heading": "FAQs",
+   "body": [
+    {
+     "t": "qa",
+     "q": "What is basal cell carcinoma?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma (BCC) is a slow-growing skin cancer that starts in the basal cells in the lower layer of the epidermis, the outer layer of the skin. It is the most common skin cancer in Australia, making up <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/about-skin-cancer\">about 2 in 3 skin cancers</a>. BCC is mainly caused by UV exposure, usually appears on sun-exposed skin such as the face, neck, shoulders and back, and very rarely spreads to other parts of the body."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "What does early stage basal cell carcinoma look like?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Early stage basal cell carcinoma usually looks like a small pink or pearly bump, or a flat, pink, scaly patch that does not go away. It is often only a few millimetres across and painless. Some early BCCs look like a sore that heals and then breaks down again. A flat, superficial BCC can be mistaken for a patch of eczema or a rash. If a spot like this has not cleared within a few weeks, have a GP look at it with a dermatoscope."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "What are the symptoms of basal cell carcinoma?",
+     "a": [
+      {
+       "t": "p",
+       "html": "The main symptoms of basal cell carcinoma are a pearly or pink lump, a shiny or scaly pink patch, or a sore that does not heal. A BCC may also bleed, weep, scab or itch, and it may seem to heal before becoming inflamed again. Many BCCs cause <a href=\"https://www.cancer.org.au/types-of-cancer/skin-cancer/cause-symptoms-risks\">no symptoms at all</a>, which is why a change in how a spot looks is reason enough to have it checked."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Is basal cell carcinoma dangerous if it is left untreated?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma is rarely life-threatening, but an untreated BCC keeps growing and can damage the skin, nerves and tissue around it. The longer a BCC is left, the larger the procedure needed to remove it and the larger the scar. On the face, a neglected BCC can affect the nose, eyelid or ear. In rare cases, an advanced BCC <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">spreads to lymph nodes or other parts of the body</a>. Treating a BCC while it is small avoids almost all of these problems."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Is basal cell carcinoma the same as melanoma?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma is not the same as melanoma, and a BCC does not turn into a melanoma. The two cancers start in different skin cells. BCC starts in basal cells, while <a href=\"https://www.cancer.org.au/types-of-cancer/melanoma\">melanoma starts in pigment cells called melanocytes</a>. BCC is far more common and very rarely spreads. Melanoma is less common but can spread to other parts of the body, so finding it early matters more. Both are mainly caused by UV exposure, and people who have had a BCC have a higher risk of other skin cancers, so regular full skin checks are recommended."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How is basal cell carcinoma treated?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma is most often treated by cutting it out under local anaesthetic, a procedure called surgical excision. The BCC is removed with a small margin of normal-looking skin, the wound is stitched, and a pathologist checks that the margin is clear. Other options for suitable BCCs include curettage and cautery, cryotherapy, imiquimod cream and photodynamic therapy. Mohs surgery or radiation therapy may be recommended for BCCs in difficult sites. At Sunstate Family Practice, biopsies and excisions are performed in our on-site procedure room where clinically appropriate."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Does basal cell carcinoma removal hurt?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma removal is done under local anaesthetic, so you should feel pressure but not pain during the procedure. The anaesthetic injection stings briefly. Afterwards, the area may feel tight and tender for a few days, and <a href=\"https://www.healthdirect.gov.au/caring-for-your-sutures\">paracetamol or ibuprofen</a> is usually enough to manage it. Tell your GP if pain gets worse rather than better, as this can be a sign of infection."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How long does it take to recover from basal cell carcinoma removal?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Recovery from basal cell carcinoma excision takes a few weeks for the wound to heal, with stitches usually removed after 5 to 10 days. Keep the wound clean and dry for the first 48 hours, and avoid baths and swimming until the stitches are out. Pathology results are usually back in about a week. The scar continues to fade and flatten for up to 12 months, and it should be protected from the sun for at least a year."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Can basal cell carcinoma come back after treatment?",
+     "a": [
+      {
+       "t": "p",
+       "html": "Basal cell carcinoma can come back after treatment, but this is uncommon after surgical excision. However, it may appear on other parts of the body rather than the site of the excision. In randomised trials, BCC returned within 5 years in <a href=\"https://doi.org/10.1111/bjd.19809\">about 2% to 5% of people treated with surgical excision</a>. Recurrence is more likely with creams and other non-surgical treatments, and with aggressive types of BCC. A new BCC somewhere else is more common than a recurrence. About half of people who have had one BCC <a href=\"https://dermnetnz.org/topics/basal-cell-carcinoma\">develop another within 3 years</a>."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How much does a basal cell carcinoma check cost at Sunstate Family Practice, and does Medicare cover it?",
+     "a": [
+      {
+       "t": "p",
+       "html": "A check for basal cell carcinoma at Sunstate Family Practice costs $80 to $109 for a Skin Spot Check of 1 or 2 lesions, or $109 to $170 for a Full Skin Check, with a Medicare rebate on the consultation for eligible patients. The indicative rebate is $20.55 to $45.05 for a Skin Spot Check and $45.05 to $87.10 for a Full Skin Check. Biopsies and excisions attract additional costs, and Medicare rebates apply to these procedures too. A $20 surcharge applies before 8am and after 5pm Monday to Friday, and on Saturdays. DVA Gold Card holders are bulk billed. Our <a href=\"/fees/\">fees and bulk billing page</a> has the full schedule."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "Do I need a referral to have a basal cell carcinoma checked or removed in Victoria Point?",
+     "a": [
+      {
+       "t": "p",
+       "html": "You don’t need a referral to have a possible basal cell carcinoma checked by a GP at Sunstate Family Practice in Victoria Point. You can <a href=\"https://www.hotdoc.com.au/medical-centres/victoria-point-QLD-4165/sunstate-family-practice/doctors\">book online</a> or call (07) 3207 7744. The practice is at 127 Link Road, Victoria Point QLD 4165, within easy reach of Redland Bay, Thornlands, Wellington Point, Alexandra Hills, Cleveland, Capalaba and Sheldon. If your GP thinks you would benefit from seeing a dermatologist or a skin cancer surgeon, they will discuss a referral with you."
+      }
+     ]
+    },
+    {
+     "t": "qa",
+     "q": "How often should I have a skin check after a basal cell carcinoma?",
+     "a": [
+      {
+       "t": "p",
+       "html": "After a basal cell carcinoma, a full skin check at least once a year is recommended, and some people need one every 6 months. Cancer Council Australia’s guidance for GPs advises <a href=\"https://cancer.org.au/assets/pdf/quick-reference-guide-general-practice-management-of-keratinocyte-cancer\">at least an annual full skin examination</a> for anyone who has had a BCC or SCC. Healthdirect suggests <a href=\"https://www.healthdirect.gov.au/conditions/cancer/basal-cell-carcinoma\">skin checks every 6 to 12 months</a>. Your GP will recommend an interval based on how many skin cancers you have had and your other risk factors. Between visits, check your own skin and book in promptly for any new or changing spot."
+      }
+     ]
+    }
+   ],
+   "image": "/assets/img/dermatoscope-arm.webp",
+   "image2": "/assets/img/bcc-nose.webp"
+  },
+  {
+   "_type": "ctaSection",
+   "heading": "Book your skin check",
+   "text": "Worried about a spot that won’t heal or has changed? Book online or call our friendly reception team. No referral needed.",
+   "image": "/assets/img/family-beach.webp"
+  }
  ]
 }

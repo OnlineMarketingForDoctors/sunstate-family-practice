@@ -7,6 +7,27 @@
    480
   ]
  },
+ "/assets/img/bcc-chest.webp": {
+  "w": 2000,
+  "h": 1342,
+  "bytes": 216656,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/assets/img/bcc-nose.webp": {
+  "w": 1600,
+  "h": 1073,
+  "bytes": 92454,
+  "widths": [
+   480,
+   800,
+   1200
+  ]
+ },
  "/assets/img/booking-phone.webp": {
   "w": 1600,
   "h": 893,

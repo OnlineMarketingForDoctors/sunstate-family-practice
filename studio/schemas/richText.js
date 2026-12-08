@@ -83,6 +83,30 @@ export default defineType({
     }),
     defineArrayMember({
       type: 'object',
+      name: 'table',
+      title: 'Table',
+      fields: [
+        defineField({name: 'headerRow', type: 'boolean', title: 'First row is a header', initialValue: true}),
+        defineField({name: 'headerColumn', type: 'boolean', title: 'First column holds row labels', initialValue: true}),
+        defineField({
+          name: 'rows',
+          type: 'array',
+          title: 'Rows',
+          description: 'Each row lists its cells from left to right. Give every row the same number of cells',
+          of: [defineArrayMember({
+            type: 'object',
+            name: 'tableRow',
+            title: 'Row',
+            fields: [defineField({name: 'cells', type: 'array', title: 'Cells', of: [{type: 'text', rows: 2}]})],
+            preview: {select: {cells: 'cells'}, prepare: ({cells}) => ({title: (cells || []).join(' | ')})},
+          })],
+          validation: (r) => r.required().min(1),
+        }),
+      ],
+      preview: {select: {rows: 'rows'}, prepare: ({rows}) => ({title: 'Table', subtitle: ((rows || [])[0]?.cells || []).join(' | ')})},
+    }),
+    defineArrayMember({
+      type: 'object',
       name: 'youtube',
       title: 'YouTube video',
       fields: [

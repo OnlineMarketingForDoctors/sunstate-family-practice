@@ -1074,6 +1074,30 @@ body.has-lightbox { overflow: hidden; }
 blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--green); background: var(--mist); border-radius: 0 var(--r-md) var(--r-md) 0; font-family: var(--f-display); font-weight: 700; color: var(--plum-ink); }
 .prose-table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
 .prose-table td { padding: 10px 14px; border: 1px solid var(--line); }
+/* tables written in Sanity (Table block): header row, row labels, cards on phones */
+.ps-text .table-wrap, .prose .table-wrap { margin: 1.4em 0 1.6em; background: #fff; border-color: var(--line); border-radius: var(--r-md); }
+.prose-table th, .prose-table td { text-align: left; vertical-align: top; padding: 14px 18px; border: 1px solid var(--line); line-height: 1.55; color: #3f3540; font-weight: 400; }
+.prose-table thead th { background: var(--plum); color: #fff; font-family: var(--f-display); font-weight: 700; border-color: var(--plum); }
+.prose-table tbody th { background: var(--mist); color: var(--plum-ink); font-weight: 700; min-width: 10em; }
+.prose-table tbody tr:nth-child(even) td { background: #FCFBFA; }
+.prose-table--head { min-width: 560px; }
+@media (max-width: 640px) {
+  .prose .table-wrap, .ps-text .table-wrap { border: 0; overflow: visible; background: none; }
+  .prose-table, .prose-table tbody, .prose-table tr, .prose-table th, .prose-table td { display: block; width: 100%; min-width: 0; }
+  .prose-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .prose-table tr { border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; margin-bottom: 12px; background: #fff; }
+  .prose-table th, .prose-table td { border: 0; padding: 10px 16px; }
+  .prose-table tbody th { padding: 12px 16px; }
+  .prose-table tbody tr:nth-child(even) td { background: none; }
+  .prose-table td[data-label]::before { content: attr(data-label); display: block; font-size: .8125rem; font-weight: 700; color: var(--green-hover); margin-bottom: 2px; }
+  .prose-table td + td { border-top: 1px solid var(--line); }
+}
+
+/* ---------- Text-only content section (full width, for tables) ---------- */
+.ps-text { max-width: 1000px; }
+.ps-text__body { max-width: none; }
+.ps-text__body > p, .ps-text__body > ul, .ps-text__body > ol, .ps-text__body > h3, .ps-text__body > h4 { max-width: 70ch; }
+.ps-text .h2 { margin-bottom: .6em; }
 
 /* ---------- Statement (opening text + layered photos) ---------- */
 .stmt { padding: calc(var(--sect) - 10px) 0 var(--sect); background: #fff; }
