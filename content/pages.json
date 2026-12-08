@@ -2376,6 +2376,28 @@
   },
   {
    "_type": "contentSection",
+   "heading": "After hours",
+   "body": [
+    {
+     "t": "p",
+     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on 134-100 (Home Doctor)."
+    },
+    {
+     "t": "p",
+     "html": "After hours care is also available at the Redlands Public Hospital <strong>3488 3111</strong> and at the Redlands Satellite Hospital Minor Injuries &amp; Illness clinic located at Redland Bay, <strong>8am – 10pm 7 days a week</strong>."
+    },
+    {
+     "t": "p",
+     "html": "Private emergency care is available at South Brisbane Mater Private <strong>3163 8111</strong> and Greenslopes Private Hospital <strong><a href=\"tel:+61733947111\">3394 7111</a></strong>."
+    }
+   ],
+   "variant": "split",
+   "image": "/assets/img/hands.webp",
+   "flip": true,
+   "tone": "white"
+  },
+  {
+   "_type": "contentSection",
    "heading": "Home visits",
    "body": [
     {
@@ -2398,20 +2420,6 @@
    "variant": "band",
    "image": "/assets/img/reception-question.webp",
    "flip": true
-  },
-  {
-   "_type": "contentSection",
-   "heading": "After hours",
-   "body": [
-    {
-     "t": "p",
-     "html": "Urgent medical attention after hours is provided by the Australian After Hours Doctors on 134-100 (Home Doctor). After hours care is also available at the Redlands Public Hospital <strong>3488 3111 and at the Redlands Satellite Hospital Minor Injuries &amp; Illness clinic located at Redland Bay, 8am – 10pm 7 days a week</strong>. <strong><a href=\"#\">Private emergency care is available at South Brisbane Mater Private 3163 8111 and Greenslopes Private Hospital</a> <a href=\"tel:33947111\">3394 7111</a></strong>."
-    }
-   ],
-   "variant": "split",
-   "image": "/assets/img/hands.webp",
-   "flip": false,
-   "tone": "white"
   },
   {
    "_type": "contentSection",
