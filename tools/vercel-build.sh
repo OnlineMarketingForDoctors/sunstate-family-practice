@@ -14,5 +14,7 @@ sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' public
 node tools/image-variants.mjs
 npx next build
 echo "out/: $(find out -name index.html | wc -l) pages"
+# minified stylesheet and script with content-hashed names, cached for a year (vercel.json)
+node tools/minify-assets.mjs
 # the deployment with its routes, including the redirects from Sanity (Site settings > Redirects)
 node tools/build-output.mjs
