@@ -30,6 +30,18 @@ if (error) {
   console.error('build-output: invalid routes', error)
   process.exit(1)
 }
+// a redirect also catches its address without the trailing slash, and runs before the trailing-slash redirect, so
+// /pricing goes straight to /fees/ in one hop instead of /pricing -> /pricing/ -> /fees/
+const slash = routes.findIndex((r) => r.status === 308 && r.headers?.Location === '/$1/')
+if (slash >= 0) {
+  const sources = new Set(extra.filter((r) => !r.source.includes('(') && !r.source.includes(':')).map((r) => r.source))
+  const exact = routes.filter((r, i) => i > slash && r.headers?.Location && r.src.endsWith('/$') && sources.has(r.src.slice(1, -1)))
+  for (const r of exact) {
+    routes.splice(routes.indexOf(r), 1)
+    r.src = r.src.slice(0, -2) + '/?$'
+  }
+  routes.splice(slash, 0, ...exact)
+}
 // addresses that match no file get the site's 404 page with a 404 status
 routes.push({handle: 'error'}, {status: 404, src: '^(?!/studio/).*$', dest: '/404.html'})
 
