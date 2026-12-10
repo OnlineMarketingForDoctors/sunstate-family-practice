@@ -13,6 +13,9 @@ import {getTransformedRoutes} from '@vercel/routing-utils'
 
 // every address without a trailing slash redirects to the one with it (as `trailingSlash` in next.config.mjs)
 const TRAILING_SLASH = true
+// the live domain: the site is served on www, and the bare domain redirects to it (below)
+const DOMAIN = 'sunstatefamilypractice.com.au'
+const WWW = `https://www.${DOMAIN}`
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const OUT = path.join(ROOT, '.vercel', 'output')
 const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'))
@@ -47,6 +50,22 @@ if (slash >= 0) {
   }
   routes.splice(slash, 0, ...exact)
 }
+// the site's address is https://www.<domain> (S.LIVE in lib/site/sitedata.js): the bare domain redirects there with a
+// 301 in one hop, straight to the final page. Each redirect above gets a copy for the bare domain that points at the
+// www address (so https://domain/pricing goes straight to https://www.domain/fees/, and https://domain/about-us to
+// https://www.domain/about-us/), then everything else on it goes to the same path on www. http:// is turned into
+// https:// by Vercel itself (a 308 it adds ahead of these routes, which can't be turned off).
+const APEX = {type: 'host', value: DOMAIN}
+const first = routes.findIndex((r) => r.headers?.Location)
+const apex = routes
+  .filter((r) => r.headers?.Location && r.status >= 300 && r.status < 400)
+  .map((r) => {
+    const to = r.headers.Location
+    return {...r, has: [APEX], status: 301, headers: {...r.headers, Location: to.startsWith('/') ? WWW + to : to}}
+  })
+apex.push({src: '^/(.*)$', has: [APEX], status: 301, headers: {Location: `${WWW}/$1`}})
+routes.splice(first < 0 ? 0 : first, 0, ...apex)
+
 // addresses that match no file get the site's 404 page with a 404 status
 routes.push({handle: 'error'}, {status: 404, src: '^(?!/studio/).*$', dest: '/404.html'})
 
