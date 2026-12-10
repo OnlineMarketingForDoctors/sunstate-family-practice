@@ -4,12 +4,15 @@
 //   node tools/build-output.mjs
 //
 // .vercel/output/static is a copy of out/, and .vercel/output/config.json holds the routes: everything in vercel.json
-// (headers, including X-Robots-Tag, trailing slashes, redirects, rewrites) plus the redirects from Site settings saved
-// by the build in .redirects.json. When this folder exists Vercel serves it instead of out/ and vercel.json.
+// (headers, including X-Robots-Tag, redirects, rewrites), the trailing-slash redirects and the redirects from Site
+// settings saved by the build in .redirects.json. When this folder exists Vercel serves it instead of out/, and still
+// applies vercel.json's own routing ahead of these routes.
 import fs from 'node:fs'
 import path from 'node:path'
 import {getTransformedRoutes} from '@vercel/routing-utils'
 
+// every address without a trailing slash redirects to the one with it (as `trailingSlash` in next.config.mjs)
+const TRAILING_SLASH = true
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const OUT = path.join(ROOT, '.vercel', 'output')
 const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'))
@@ -21,7 +24,9 @@ const fixed = new Set((vercel.redirects || []).map((r) => r.source))
 const extra = editor.filter((r) => !fixed.has(r.source))
 
 const {routes, error} = getTransformedRoutes({
-  trailingSlash: vercel.trailingSlash,
+  // the trailing-slash redirects live here, not in vercel.json: Vercel runs vercel.json's routing ahead of these routes,
+  // so a trailingSlash there would send /pricing to /pricing/ before the redirect below could send it to /fees/
+  trailingSlash: TRAILING_SLASH,
   headers: vercel.headers,
   redirects: [...(vercel.redirects || []), ...extra],
   rewrites: vercel.rewrites,

@@ -13,7 +13,6 @@
       ]
     }
   ],
-  "trailingSlash": true,
   "rewrites": [
     {
       "source": "/studio/(.*)",
