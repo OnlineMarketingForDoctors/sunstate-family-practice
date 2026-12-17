@@ -1146,6 +1146,8 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 .ps-portrait__caption { margin-top: 20px; color: var(--stone); }
 .ps-portrait__caption > :last-child { margin-bottom: 0; }
 @media (max-width: 900px) { .ps--portrait .ps-split__media { order: 2; justify-self: start; } }
+.team--one { grid-template-columns: 1fr; width: min(100%, 320px); }
+.team--one .mate { opacity: 1; transform: none; }
 @media (max-width: 900px) {
   .ps-split { grid-template-columns: 1fr; }
   .ps--flip .ps-split__media { order: 0; }

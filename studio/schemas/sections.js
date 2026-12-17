@@ -68,6 +68,7 @@ export const contentSection = section('contentSection', 'Content', [
   rich('body', 'Text', {description: 'Cards and comparison columns start at each Subheading (comparison: text after the second column’s list goes under the columns). Numbered steps: each Subheading is a step. Checklist: bulleted lists go in the card beside the photo.'}),
   photo('image', 'Photo', {hidden: when('split', 'band', 'checklist', 'compare', 'steps', 'faq')}),
   photo('sideImage', 'Small overlapping photo', {hidden: when('split')}),
+  defineField({name: 'doctor', title: 'Doctor card', description: 'Shows this doctor\u2019s card (as on the Doctors page) instead of the photo, with the text under the photo in place of their interests', type: 'reference', to: [{type: 'doctor'}], hidden: when('split')}),
   rich('caption', 'Text under the photo', {description: 'Shows the photo small, as a portrait (such as a doctor\u2019s photo), with this text under it', hidden: when('split')}),
   photo('image2', 'Second photo', {hidden: when('faq')}),
   defineField({name: 'flip', title: 'Photo on the other side', type: 'boolean', hidden: when('split', 'band')}),
