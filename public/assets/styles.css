@@ -1108,6 +1108,9 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 .ps-text__body > p, .ps-text__body > ul, .ps-text__body > ol, .ps-text__body > h3, .ps-text__body > h4 { max-width: 70ch; }
 .ps-text .h2 { margin-bottom: .6em; }
 .ps-text .hero__actions { margin-top: 28px; }
+/* a text section without a heading continues the section above it */
+.ps--cont { padding-top: 0; }
+.ps:has(+ .ps--cont) { padding-bottom: clamp(32px, 4vw, 48px); }
 
 /* ---------- Statement (opening text + layered photos) ---------- */
 .stmt { padding: calc(var(--sect) - 10px) 0 var(--sect); background: #fff; }
@@ -1174,6 +1177,11 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 .ps-check__after { color: var(--stone); margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line); }
 .ps-check__after > :last-child { margin-bottom: 0; }
 .ps-check__foot .hero__actions { margin-top: 28px; }
+/* checklist with no photo: the card sits beside the heading, without overlapping anything */
+.ps--check-plain .ps-check__media { padding: 0; }
+.ps--check-plain .ps-check__card { margin: 0; width: 100%; }
+.ps--check-plain .ps-check__copy { align-self: center; }
+.ps-check__card a { color: #fff; }
 @media (max-width: 900px) {
   .ps-check { grid-template-columns: 1fr; grid-template-areas: "copy" "media" "foot"; row-gap: 28px; }
   .ps-check__after { margin-top: 12px; padding-top: 0; border-top: 0; }
@@ -1254,6 +1262,12 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 .rel__body { display: grid; gap: 6px; padding: 18px 20px 22px; }
 .rel__body strong { font-family: var(--f-display); font-size: 1.2rem; color: var(--plum); }
 .rel__body span { font-size: .9375rem; color: var(--stone); line-height: 1.45; }
+/* cards whose text holds links: the title link covers the card */
+.rel__card { position: relative; height: 100%; border-radius: var(--r-lg); overflow: hidden; background: var(--mist); color: var(--plum-ink); transition: transform .3s, box-shadow .3s; }
+.rel__card:hover { transform: translateY(-4px); box-shadow: var(--sh-2); }
+.rel__body strong .rel__link { color: var(--plum); text-decoration: none; }
+.rel__link::after { content: ''; position: absolute; inset: 0; }
+.rel__body span a { position: relative; z-index: 1; color: var(--plum); }
 .mate__link { display: block; height: 100%; color: inherit; text-decoration: none; }
 .drail .mate { opacity: 1; transform: none; }
 .drail .mate:hover { transform: translateY(-6px); }

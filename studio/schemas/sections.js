@@ -73,6 +73,8 @@ export const contentSection = section('contentSection', 'Content', [
   defineField({name: 'tone', title: 'Background', type: 'string', initialValue: 'white', options: {list: [{title: 'White', value: 'white'}, {title: 'Soft grey', value: 'mist'}], layout: 'radio', direction: 'horizontal'},
     hidden: when('split', 'cards', 'checklist', 'steps', 'text')}),
   defineField({name: 'buttons', title: 'Show the Book online and Call buttons below', type: 'boolean', hidden: when('text')}),
+  defineField({name: 'noButtons', title: 'Hide the Book online and Call buttons', type: 'boolean', hidden: when('checklist')}),
+  defineField({name: 'noPhoto', title: 'No photo', description: 'The card sits on its own beside the heading', type: 'boolean', hidden: when('checklist')}),
 ], {variants: ['split', 'band', 'checklist', 'cards', 'compare', 'steps', 'faq', 'text']})
 
 export const bannerSection = section('bannerSection', 'Banner', [
@@ -160,7 +162,13 @@ export const sitemapSection = section('sitemapSection', 'Sitemap', [
 ], {description: 'Lists every page, doctor and news article automatically, except those hidden from search engines'})
 
 export const relatedServicesSection = section('relatedServicesSection', 'More ways we can help', [
-  defineField({name: 'heading', title: 'Heading', type: 'string', readOnly: true, initialValue: 'More ways we can help', description: 'Cards for the other services, from each service page\'s card'}),
+  defineField({name: 'heading', title: 'Heading', type: 'string', placeholder: 'More ways we can help'}),
+  defineField({name: 'picks', title: 'Services shown', description: 'Leave empty to show the first six other services with their own card text', type: 'array', of: [defineArrayMember({
+    type: 'object', name: 'relatedPick',
+    fields: [defineField({name: 'service', title: 'Service', type: 'string', options: {list: SERVICES}, validation: (r) => r.required()}),
+      rich('text', 'Card text', {description: 'Left empty, the service page\'s card text'})],
+    preview: {select: {title: 'service'}},
+  })]}),
 ])
 
 export const teamSection = section('teamSection', 'Doctor list', [
