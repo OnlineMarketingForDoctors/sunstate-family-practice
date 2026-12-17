@@ -1107,7 +1107,7 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 .ps-text__body { max-width: none; }
 .ps-text__body > p, .ps-text__body > ul, .ps-text__body > ol, .ps-text__body > h3, .ps-text__body > h4 { max-width: 70ch; }
 .ps-text .h2 { margin-bottom: .6em; }
-.ps-text .hero__actions { margin-top: 28px; }
+.ps-text .hero__actions, .ps-split__copy .hero__actions { margin-top: 28px; }
 /* a text section without a heading continues the section above it */
 .ps--cont { padding-top: 0; }
 .ps:has(+ .ps--cont) { padding-bottom: clamp(32px, 4vw, 48px); }
