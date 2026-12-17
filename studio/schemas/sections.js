@@ -168,6 +168,7 @@ export const relatedServicesSection = section('relatedServicesSection', 'More wa
   defineField({name: 'picks', title: 'Services shown', description: 'Leave empty to show the first six other services with their own card text', type: 'array', of: [defineArrayMember({
     type: 'object', name: 'relatedPick',
     fields: [defineField({name: 'service', title: 'Service', type: 'string', options: {list: SERVICES}, validation: (r) => r.required()}),
+      defineField({name: 'title', title: 'Card title', type: 'string', description: 'Left empty, the service page\u2019s card title'}),
       rich('text', 'Card text', {description: 'Left empty, the service page\'s card text'})],
     preview: {select: {title: 'service'}},
   })]}),
