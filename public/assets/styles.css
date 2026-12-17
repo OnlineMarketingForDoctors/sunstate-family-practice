@@ -1063,6 +1063,9 @@ body.has-lightbox { overflow: hidden; }
 .ps-head__lead p:last-child { margin-bottom: 0; }
 .ps-head--center { grid-template-columns: 1fr; text-align: center; justify-items: center; }
 .ps-head--center .ps-head__lead { max-width: 44em; }
+/* a longer introduction (several paragraphs, a quote or a small heading) reads left-aligned */
+.ps-head--center .ps-head__lead:has(> * + *) { text-align: left; }
+.ps-head__lead h4 { margin: 1.6em 0 .4em; color: var(--plum-ink); }
 .ps-after { margin-top: 32px; color: var(--stone); }
 .ps-after--center { text-align: center; }
 .ps h3 { font-family: var(--f-display); font-size: 1.3rem; font-weight: 800; color: var(--plum); margin: 1.2em 0 .5em; }
