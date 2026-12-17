@@ -1111,6 +1111,9 @@ blockquote { margin: 1.4em 0; padding: 18px 24px; border-left: 4px solid var(--g
 /* a text section without a heading continues the section above it */
 .ps--cont { padding-top: 0; }
 .ps:has(+ .ps--cont) { padding-bottom: clamp(32px, 4vw, 48px); }
+/* it runs the full width of the section above, with its lists in two columns on wider screens */
+.ps--cont .ps-text { max-width: none; }
+@media (min-width: 901px) { .ps--cont .ps-text__body > ul { max-width: none; grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 4vw, 64px); } }
 
 /* ---------- Statement (opening text + layered photos) ---------- */
 .stmt { padding: calc(var(--sect) - 10px) 0 var(--sect); background: #fff; }
