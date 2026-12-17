@@ -72,6 +72,7 @@ export const contentSection = section('contentSection', 'Content', [
   defineField({name: 'flip', title: 'Photo on the other side', type: 'boolean', hidden: when('split', 'band')}),
   defineField({name: 'tone', title: 'Background', type: 'string', initialValue: 'white', options: {list: [{title: 'White', value: 'white'}, {title: 'Soft grey', value: 'mist'}], layout: 'radio', direction: 'horizontal'},
     hidden: when('split', 'cards', 'checklist', 'steps', 'text')}),
+  defineField({name: 'buttons', title: 'Show the Book online and Call buttons below', type: 'boolean', hidden: when('text')}),
 ], {variants: ['split', 'band', 'checklist', 'cards', 'compare', 'steps', 'faq', 'text']})
 
 export const bannerSection = section('bannerSection', 'Banner', [
