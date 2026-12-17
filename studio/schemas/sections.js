@@ -65,7 +65,7 @@ export const statementSection = section('statementSection', 'Statement', [
 export const contentSection = section('contentSection', 'Content', [
   defineField({name: 'kicker', title: 'Small line above the heading', type: 'string'}),
   heading,
-  rich('body', 'Text', {description: 'Cards and comparison columns start at each Subheading. Numbered steps: each Subheading is a step. Checklist: bulleted lists go in the card beside the photo.'}),
+  rich('body', 'Text', {description: 'Cards and comparison columns start at each Subheading (comparison: text after the second column's list goes under the columns). Numbered steps: each Subheading is a step. Checklist: bulleted lists go in the card beside the photo.'}),
   photo('image', 'Photo', {hidden: when('split', 'band', 'checklist', 'compare', 'steps', 'faq')}),
   photo('sideImage', 'Small overlapping photo', {hidden: when('split')}),
   photo('image2', 'Second photo', {hidden: when('faq')}),
